@@ -1,13 +1,15 @@
 """Zips each translation folder for the launcher: dist/sms-language-build-<code>-<version>.zip, the folder
 <code>/ inside, its files in path order, stored (not compressed) with a fixed date, so the same folder makes
 the same zip byte for byte on any machine. Writes catalog.json: each pack's file and MD5, as the launcher's
-language-packs.json lists them (a pack whose folder didn't change keeps its MD5, so installed ones stay).
+language-packs.json lists them (a pack whose folder didn't change keeps its MD5, so installed ones stay), and
+the builder's (builder/: build.py and the translation kit, dist/sms-language-builder-<version>.zip), which the
+launcher downloads to build them.
 python3 pack.py            make dist/ and catalog.json
 python3 pack.py --check    make dist/ and fail if catalog.json differs (the release workflow)"""
 import hashlib, json, os, sys, zipfile
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-SKIP = {'tools', 'dist', '.git', '.github'}
+SKIP = {'tools', 'builder', 'dist', '.git', '.github'}
 
 
 def packs():
@@ -42,7 +44,9 @@ def main():
     for code in packs():
         name = 'sms-language-build-%s-%s.zip' % (code, version)
         catalog[code] = {'file': name, 'md5': zip_pack(code, os.path.join(ROOT, 'dist', name))}
-    text = json.dumps({'version': version, 'packs': catalog}, indent=2) + '\n'
+    name = 'sms-language-builder-%s.zip' % version
+    builder = {'file': name, 'md5': zip_pack('builder', os.path.join(ROOT, 'dist', name))}
+    text = json.dumps({'version': version, 'builder': builder, 'packs': catalog}, indent=2) + '\n'
     path = os.path.join(ROOT, 'catalog.json')
     if '--check' in sys.argv:
         old = open(path).read() if os.path.exists(path) else ''
@@ -51,7 +55,7 @@ def main():
         print('catalog.json matches %d packs' % len(catalog))
         return
     open(path, 'w').write(text)
-    for code, p in catalog.items():
+    for code, p in [('builder', builder)] + list(catalog.items()):
         print(p['md5'], p['file'])
 
 

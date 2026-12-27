@@ -11,7 +11,12 @@ build takes from that language's Sunshine pack) and `build.txt`. `pl-eclipse/tex
 the game's fonts with the Polish letters, for the HD texture pack.
 
 No game text or pictures are stored here: the launcher fills them in from the player's disc and from the
-Sunshine language packs while it builds a pack (scripts/install-language.py in the launcher).
+Sunshine language packs while it builds a pack.
+
+`builder/` is what builds them: `build.py` and the translation kit (`builder/translation-kit/`). The launcher's
+install-language.py downloads the builder's zip from the same release (its MD5 pinned in the launcher's
+`src/language-packs.json`, as `builder`), and its `build()` downloads the pack's zip, checks it, and builds it
+from the disc into the game's mods/languages/<code>.
 
 ## Releasing
 
@@ -19,8 +24,8 @@ Sunshine language packs while it builds a pack (scripts/install-language.py in t
 2. `python3 pack.py`: makes the zips in `dist/` and writes their MD5s to `catalog.json`. Commit `catalog.json`.
 3. Push to main: the workflow zips the folders again, checks they match `catalog.json`, and releases them as
    `v<VERSION>`.
-4. In the launcher's `src/language-packs.json`, point each changed pack's `buildUrl` at the new release and set
-   its `md5` from `catalog.json`. A pack whose folder didn't change keeps its MD5, so players' installed packs
+4. In the launcher's `src/language-packs.json`, point `builder` and each pack's `buildUrl` at the new release and
+   set their `md5`s from `catalog.json`. A pack whose folder didn't change keeps its MD5, so players' installed packs
    stay; one whose MD5 changed is built again.
 
 The zips are stored, not compressed, with a fixed date, so the same folders make the same zips anywhere.
