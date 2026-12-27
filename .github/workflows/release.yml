@@ -1,0 +1,29 @@
+name: Release
+# A release of every translation folder's zip when VERSION names one that isn't released yet.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Version
+        id: v
+        run: |
+          v=$(tr -d '[:space:]' < VERSION)
+          echo "version=$v" >> "$GITHUB_OUTPUT"
+          if gh release view "v$v" >/dev/null 2>&1; then echo "exists=1" >> "$GITHUB_OUTPUT"; else echo "exists=0" >> "$GITHUB_OUTPUT"; fi
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Zip the packs
+        if: steps.v.outputs.exists == '0'
+        run: python3 pack.py --check
+      - name: Release
+        if: steps.v.outputs.exists == '0'
+        run: gh release create "v${{ steps.v.outputs.version }}" dist/*.zip catalog.json --title "Languages ${{ steps.v.outputs.version }}" --notes-file RELEASE_NOTES.md
+        env:
+          GH_TOKEN: ${{ github.token }}

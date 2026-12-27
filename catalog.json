@@ -1,0 +1,53 @@
+{
+  "version": "1.0.0",
+  "packs": {
+    "da": {
+      "file": "sms-language-build-da-1.0.0.zip",
+      "md5": "9bafe4f7fc45a2d096223a7bc43f165f"
+    },
+    "da-eclipse": {
+      "file": "sms-language-build-da-eclipse-1.0.0.zip",
+      "md5": "70a745579fc5379cc6802ac2d60dd0b2"
+    },
+    "de-eclipse": {
+      "file": "sms-language-build-de-eclipse-1.0.0.zip",
+      "md5": "85deb32d5bdb566d7742412c9cb34eae"
+    },
+    "es-eclipse": {
+      "file": "sms-language-build-es-eclipse-1.0.0.zip",
+      "md5": "79bb4c3a973275f810ea05de19555940"
+    },
+    "fr-eclipse": {
+      "file": "sms-language-build-fr-eclipse-1.0.0.zip",
+      "md5": "2e810f6e985a460319a7345b5fbce939"
+    },
+    "it-eclipse": {
+      "file": "sms-language-build-it-eclipse-1.0.0.zip",
+      "md5": "713ea114ac4e2d9aecc5de49160b4760"
+    },
+    "nb": {
+      "file": "sms-language-build-nb-1.0.0.zip",
+      "md5": "4445d7deceb3815f96580c62c6cfed5e"
+    },
+    "nb-eclipse": {
+      "file": "sms-language-build-nb-eclipse-1.0.0.zip",
+      "md5": "4b3dd63126dd6e4763fb1312536c9bc9"
+    },
+    "pl-eclipse": {
+      "file": "sms-language-build-pl-eclipse-1.0.0.zip",
+      "md5": "fb60b44434b671bb715ab138f9eb1991"
+    },
+    "pt-br-eclipse": {
+      "file": "sms-language-build-pt-br-eclipse-1.0.0.zip",
+      "md5": "4982a5a3ce489cca3578eebac561ad90"
+    },
+    "sv": {
+      "file": "sms-language-build-sv-1.0.0.zip",
+      "md5": "42a33daee7dc48d8aea496edbb575d0b"
+    },
+    "sv-eclipse": {
+      "file": "sms-language-build-sv-eclipse-1.0.0.zip",
+      "md5": "7d07d86796eaa6c814d2722288fd78bf"
+    }
+  }
+}
