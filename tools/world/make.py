@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Suomi, Українська, Русский, 한국어, 日本語, हिन्दी and العربية: text/<lang>.txt (one line a message of source.txt: its
+"""Suomi, Українська, Русский, 한국어, 日本語, 简体中文, हिन्दी and العربية: text/<lang>.txt (one line a message of source.txt: its
 number|the translation, ⏎⏎ between paragraphs) into <lang>/ and <lang>-eclipse/: text.po (its lines fitted to the
 game's boxes by the letters' own widths) and, for the languages whose letters the game's fonts lack, their letters
 (translation-kit/letters.py), drawn from the free fonts in fonts/ (OFL).
@@ -25,9 +25,11 @@ LANGS = {
     'ar': dict(font='arabic-baloo-bhaijaan2', std=(17.0, 14.5), sub=(23.0, 20.5)),
     'ko': dict(font='korean-jua', std=(17.5, 16.6), sub=(24.0, 23.6), two_byte=True),
     'ja': dict(font='japanese-mplus-rounded-1c', std=(17.5, 16.3), sub=(24.0, 23.4), two_byte=True),
+    'zh': dict(font='chinese-noto-sans-sc', std=(16.9, 16.1), sub=(23.4, 23.0), two_byte=True),
     'hi': dict(font='devanagari-baloo2', std=(15.0, 15.2), sub=(21.0, 21.5), two_byte=True),
 }
 SCALE = 6
+NO_SPACES = ('ja', 'zh')                    # written without spaces between words
 
 # ---- letters ---------------------------------------------------------------------------------------------
 
@@ -47,7 +49,7 @@ def letters_in(lang, text):
     return list(text)
 
 
-TRIMMED = '、。，．・：！？…「」『』（）〜'          # Japanese marks: as wide as their ink, not a whole letter
+TRIMMED = '、。，．・：；！？…「」『』（）〜“”‘’《》·'   # Japanese and Chinese marks: as wide as their ink, not a whole letter
 
 
 def drawn(lang, unit):
@@ -68,11 +70,11 @@ def cell_of(lang, unit, face, base, cw, ch, outlined, S=SCALE, kern=None, big_vi
     text, direction = drawn(lang, unit)
     adv = face.getlength(text, direction=direction) / S
     given, moved = kern, 0
-    if lang == 'ja' and unit in TRIMMED:
+    if lang in NO_SPACES and unit in TRIMMED:
         ink = face.getbbox(text, anchor='ls')
         moved = 1.0 - ink[0] / S
         adv = (ink[2] - ink[0]) / S + 2.0
-    elif lang == 'ja' and unit == '\u3000':
+    elif lang in NO_SPACES and unit == '\u3000':
         adv /= 2
     pad = 4 if outlined else 2
     big = Image.new('L', ((cw + 12) * S, (ch + 20) * S), 0)
@@ -194,10 +196,10 @@ class Fit:
         if not a or not b:
             return a + b
         x, y = TAG.sub('', a)[-1:], TAG.sub('', b)[:1]
-        return a + ('' if self.lang == 'ja' and not (x.isascii() and y.isascii() and x and y) else ' ') + b
+        return a + ('' if self.lang in NO_SPACES and not (x.isascii() and y.isascii() and x and y) else ' ') + b
 
     def wrap_ja(self, text, limit, key):
-        """Japanese has no spaces: broken between phrases (budoux); between letters if a phrase is too long for a line, or
+        """Japanese and Chinese have no spaces: broken between phrases (budoux; jieba's words); between letters if a phrase is too long for a line, or
         everywhere when tight. Never before a small letter or closing mark, after an opening one, or in a Latin word."""
         places, plain = [], ''                       # each letter: what is before it that draws nothing, and itself
         lead = ''
@@ -212,14 +214,14 @@ class Fit:
         if not places:
             return [text]
         loose, k = set(), 0
-        for w in japanese_phrases(plain):
+        for w in (japanese_phrases if self.lang == 'ja' else chinese_words)(plain):
             k += len(w)
             loose.add(k)
         def may(i):
             a, b = plain[i - 1], plain[i]
             if a == ' ' or b == ' ':
                 return True
-            return not (b in NOT_FIRST or a in NOT_LAST or (a.isascii() and b.isascii()) or (a == b == '…'))
+            return not (b in NOT_FIRST or a in NOT_LAST or (a.isascii() and b.isascii()) or (a == b and a in '…—'))
         ends = [i for i in range(1, len(plain)) if may(i)]
         phrase = [i for i in ends if i in loose or plain[i - 1] in '。！？…、 \u3000']
         # a tag that closes stays with what is before it
@@ -248,7 +250,7 @@ class Fit:
         return lines
 
     def wrap(self, text, limit, key='std'):
-        if self.lang == 'ja':
+        if self.lang in NO_SPACES:
             return self.wrap_ja(text, limit, key)
         lines, cur = [], ''
         for w in text.split(' '):
@@ -265,8 +267,8 @@ class Fit:
     def pages(self, par, limit, page=3):
         """Lines of 3 a page, a sentence kept on one page when it fits."""
         parts = [s.strip() for s in re.findall(r'.+?(?:[.!?؟।]+(?:\{[^}]*\})*["\')]*(?:\{[^}]*\})*(?=\s|$)|$)', par) if s.strip()]
-        if self.lang == 'ja':
-            parts = [s.strip() for s in re.findall(r'.+?(?:[。！？!?…]+(?:\{[^}]*\})*[」』）]*(?:\{(?:color|speed):0\})*|$)', par) if s.strip()]
+        if self.lang in NO_SPACES:
+            parts = [s.strip() for s in re.findall(r'.+?(?:[。！？!?…]+(?:\{[^}]*\})*[」』）”’]*(?:\{(?:color|speed):0\})*|$)', par) if s.strip()]
         lines, cur = [], ''
         for s in parts:
             both = self.join(cur, s)
@@ -285,8 +287,8 @@ class Fit:
         return lines + (self.wrap(cur, limit) if cur else [])
 
 
-NOT_FIRST = set('、。，．・：；！？…ー〜」』）々ぁぃぅぇぉっゃゅょゎァィゥェォッャュョヮヵヶ,.!?)')
-NOT_LAST = set('「『（(')
+NOT_FIRST = set('”’；》—·、。，．・：；！？…ー〜」』）々ぁぃぅぇぉっゃゅょゎァィゥェォッャュョヮヵヶ,.!?)')
+NOT_LAST = set('「『（(“‘《')
 _phrases = None
 
 
@@ -296,6 +298,12 @@ def japanese_phrases(text):
         import budoux
         _phrases = budoux.load_default_japanese_parser()
     return _phrases.parse(text)
+
+
+def chinese_words(text):
+    import jieba
+    jieba.setLogLevel(60)
+    return jieba.lcut(text)
 
 
 _shaper = None
@@ -420,7 +428,7 @@ def fitted(en, t, refs, fit, problems, i):
                 got += [''] * (-len(got) % 3)
             lines += got
     elif kind in ('info', 'name') or (n == 1 and kind in ('guide', 'save', 'load')):
-        lines = [(' ' if fit.lang != 'ja' else '').join(pars) + choice]
+        lines = [(' ' if fit.lang not in NO_SPACES else '').join(pars) + choice]
         lim = {'info': 1 << 30, 'name': 391}.get(kind, 392)
         if any('stagename' in f for f, _ in refs):
             lim = 274

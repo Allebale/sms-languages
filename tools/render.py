@@ -24,12 +24,13 @@ if __import__('os').environ.get('PACK_LANG') == 'pl':
 # Українська, Русский, 한국어, 日本語, हिन्दी, العربية: other fonts, a capital's height measured by a letter of theirs
 # (world_pictures.py), and letters that join drawn together
 WORLD = None
-if __import__('os').environ.get('PACK_LANG') in ('uk', 'ru', 'ko', 'ja', 'hi', 'ar'):
+if __import__('os').environ.get('PACK_LANG') in ('uk', 'ru', 'ko', 'ja', 'zh', 'hi', 'ar'):
     import world_pictures as _w
     WORLD = __import__('os').environ['PACK_LANG']
     LUCKY, NUNITO, _P = [_w.path(n) for n in _w.STYLE[WORLD][:3]]
     REF, REF_K = _w.STYLE[WORLD][3:]
     DIR = 'rtl' if WORLD == 'ar' else 'ltr'
+BOLD = {_w.path('kuaile'): 0.012} if WORLD == 'zh' else {}      # a light font, made heavier
 K = 1  # the picture's scale: 1 the game's size, 4 an HD texture pack's
 S = 4  # drawn 4x (of K), then scaled down
 
@@ -94,8 +95,8 @@ def world_glyphs(text, font, cap, rnd, jitter, small_caps):
         kw = dict(direction=DIR)
         bb = F.getbbox(u, anchor='ls', **kw)
         g = Image.new('L', (int(bb[2] - bb[0]) + 8 * S, gh), 0)
-        ImageDraw.Draw(g).text((4 * S - bb[0], gh / 2 - mid), u, font=F, fill=255, anchor='ls', **kw)
-        a = rnd.uniform(-5, 5) * jitter * {'uk': 1.0, 'ru': 1.0, 'ko': 0.8, 'ja': 0.8, 'hi': 0.3, 'ar': 0}[WORLD]
+        ImageDraw.Draw(g).text((4 * S - bb[0], gh / 2 - mid), u, font=F, fill=255, anchor='ls', stroke_width=round(fs * BOLD.get(font, 0)), **kw)
+        a = rnd.uniform(-5, 5) * jitter * {'uk': 1.0, 'ru': 1.0, 'ko': 0.8, 'ja': 0.8, 'zh': 0.8, 'hi': 0.3, 'ar': 0}[WORLD]
         out.append((g.rotate(a, resample=Image.BICUBIC), bb, 0 if WORLD == 'ar' else rnd.uniform(-0.8, 0.8) * jitter * S))
     return out, fs * 0.26, gh
 
@@ -128,7 +129,7 @@ def word(text, size, cap_top, cap_bot, stops, outline=(0, 0, 0), r=2.0, shadow=(
         g = g.rotate(a, resample=Image.BICUBIC, center=(g.width / 2, fs // 2 + hb[3] / 2))
         glyphs.append((g, bb, rnd.uniform(-0.8, 0.8) * jitter * S))
     track = -0.3 * S; space = wspace if WORLD else fs * 0.28
-    if WORLD in ('uk', 'ru', 'ko', 'ja'):
+    if WORLD in ('uk', 'ru', 'ko', 'ja', 'zh'):
         track = 0.4 * S
     # lay out on a wide canvas, base line at y0
     total = sum((g[0].width - 8 * S + track) if g else space for g in glyphs)

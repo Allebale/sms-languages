@@ -2,7 +2,7 @@
 
 The translations the SMS Launcher builds from the player's own disc: Super Mario Sunshine in Svenska,
 Dansk and Norsk (bokmål), and Super Mario Eclipse in those and in Français, Deutsch, Español, Italiano,
-Polski and Português (Brasil). Both games also in Suomi, Українська, Русский, 한국어, 日本語, हिन्दी and العربية, with their pictures.
+Polski and Português (Brasil). Both games also in Suomi, Українська, Русский, 한국어, 日本語, 简体中文, हिन्दी and العربية, with their pictures.
 
 Each folder is one pack, named as the game plays it (`<code>` for Sunshine, `<code>-eclipse` for Eclipse):
 `text.po` (the lines, in the game's places), `pictures/` (pictures drawn in the language, with an HD version
@@ -33,10 +33,10 @@ Their `textures/` hold the HD pictures of those letters (`tools/world/hd_letters
 
 The zips are stored, not compressed, with a fixed date, so the same folders make the same zips anywhere.
 
-`uk`, `ru`, `ar`, `ko`, `ja` and `hi` have letters the game's fonts lack: `letters.json`, `standard.letters` and
-`demo.letters` are theirs (builder/translation-kit/letters.py). Korean, Japanese and Hindi make the game's fonts two-byte ones, as
+`uk`, `ru`, `ar`, `ko`, `ja`, `zh` and `hi` have letters the game's fonts lack: `letters.json`, `standard.letters` and
+`demo.letters` are theirs (builder/translation-kit/letters.py). Korean, Japanese, Chinese and Hindi make the game's fonts two-byte ones, as
 the Japanese game's are. These languages and `fi` are made by `tools/world/make.py` from `tools/world/text/<code>.txt`
-(Japanese lines are broken between phrases by budoux: `pip install budoux`).
+(Japanese lines are broken between phrases by budoux, Chinese ones between words by jieba: `pip install budoux jieba`).
 
 ## Tools
 
@@ -44,8 +44,8 @@ the Japanese game's are. These languages and `fi` are made by `tools/world/make.
 pal_eclipse.py, render.py, tex.py), the HD Polish fonts (hd_polish_font.py), and the text (eclipse/, nordic/,
 eclipse-languages/). See tools/README.md.
 
-Letters: Balsamiq Sans, Jua, M PLUS Rounded 1c, Baloo 2 and Baloo Bhaijaan 2 (SIL Open Font License).
+Letters: Balsamiq Sans, Jua, M PLUS Rounded 1c, Noto Sans SC, Baloo 2 and Baloo Bhaijaan 2 (SIL Open Font License).
 Fonts used for the pictures: Luckiest Guy, Nunito and Fredoka, and in tools/world_pictures.py Rubik, Bagel Fat One, Nanum
-Gothic, Mochiy Pop One, M PLUS Rounded 1c, Baloo 2, Noto Sans Devanagari, Lalezar and Cairo (SIL Open Font License). The words on them are there too.
+Gothic, Mochiy Pop One, M PLUS Rounded 1c, ZCOOL KuaiLe, Noto Sans SC, Baloo 2, Noto Sans Devanagari, Lalezar and Cairo (SIL Open Font License). The words on them are there too.
 The Polish HD fonts are made from the Super Mario Eclipse HiRes Texture Pack's fonts
 (https://github.com/iZePlayzYT/SuperMarioEclipse-TexturePacks).

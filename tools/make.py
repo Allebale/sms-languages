@@ -88,7 +88,7 @@ WORDS = {
                  spettro='KASYNO SPETTRO', starglow='GWIEZDNA DROGA', warship='WYSPA OKRĘTU', waterpark='PARK WODNY',
                  yoshi_v='WIOSKA YOSHI')),
 }
-if LANG in ('fi', 'uk', 'ru', 'ko', 'ja', 'hi', 'ar'):
+if LANG in ('fi', 'uk', 'ru', 'ko', 'ja', 'zh', 'hi', 'ar'):
     os.environ['PACK_LANG'] = LANG
     import world_pictures
     WORDS[LANG] = world_pictures.words(LANG)
@@ -176,7 +176,7 @@ def colour_field(o, k):
     col = Image.fromarray(np.uint8(a[..., :3] * m[..., None]))
     msk = Image.fromarray(np.uint8(m * 255))
     out = None
-    for r in (4, 10, 30) + ((90,) if LANG in ('fi', 'uk', 'ru', 'ko', 'ja', 'hi', 'ar') else ()):
+    for r in (4, 10, 30) + ((90,) if LANG in ('fi', 'uk', 'ru', 'ko', 'ja', 'zh', 'hi', 'ar') else ()):
         c = np.asarray(col.filter(ImageFilter.GaussianBlur(r))).astype(np.float32)
         w = np.asarray(msk.filter(ImageFilter.GaussianBlur(r))).astype(np.float32)[..., None] / 255
         f = c / np.maximum(w, 1e-3)

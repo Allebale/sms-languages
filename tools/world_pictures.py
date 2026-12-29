@@ -1,13 +1,13 @@
-"""The words on the pictures in Suomi, Українська, Русский, 한국어, 日本語, हिन्दी and العربية (make.py's WORDS, for PACK_LANG=fi,
-uk, ru, ko, ja, hi or ar). The places' names are the text's own (world/text/<lang>.txt), so the pictures and the text say the
+"""The words on the pictures in Suomi, Українська, Русский, 한국어, 日本語, 简体中文, हिन्दी and العربية (make.py's WORDS, for PACK_LANG=fi,
+uk, ru, ko, ja, zh, hi or ar). The places' names are the text's own (world/text/<lang>.txt), so the pictures and the text say the
 same. Letters (SIL Open Font License, npm @fontsource): Rubik Black and Nunito (Cyrillic), Bagel Fat One and Nanum
-Gothic (Korean), Mochiy Pop One and M PLUS Rounded 1c (Japanese), Baloo 2 and Noto Sans Devanagari (Hindi), Lalezar and Cairo (Arabic); Luckiest Guy, Nunito and Fredoka
+Gothic (Korean), Mochiy Pop One and M PLUS Rounded 1c (Japanese), ZCOOL KuaiLe and Noto Sans SC (Chinese), Baloo 2 and Noto Sans Devanagari (Hindi), Lalezar and Cairo (Arabic); Luckiest Guy, Nunito and Fredoka
 for Suomi as for Swedish. Each family's parts are merged by fonts() into $WORLD_FONTS (default /tmp/fk/full)."""
 import glob, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FONTS = os.environ.get('WORLD_FONTS', '/tmp/fk')       # the families' parts: ttf/<family>/*.ttf; merged: full/
-CODES = ('fi', 'uk', 'ru', 'ko', 'ja', 'hi', 'ar')
+CODES = ('fi', 'uk', 'ru', 'ko', 'ja', 'zh', 'hi', 'ar')
 SHAPED = ('hi', 'ar')                                   # their letters join: drawn a word (hi), a line (ar) at once
 
 # (display, plain, place names) and the letter whose height is a capital's, and how big it is beside one
@@ -16,6 +16,7 @@ STYLE = {
     'ru': ('rubik-900', 'nunito-800', 'rubik-800', 'Н', 1.0),
     'ko': ('bagel', 'nanum-800', 'bagel', '마', 1.08),
     'ja': ('mochiy', 'mplus-800', 'mochiy', '日', 1.06),
+    'zh': ('kuaile', 'noto-sc-700', 'kuaile', '日', 1.12),
     'hi': ('baloo2-800', 'noto-700', 'baloo2-700', 'क', 0.86),
     'ar': ('lalezar', 'cairo-700', 'lalezar', 'ا', 0.98),
 }
@@ -69,6 +70,15 @@ OWN = {
         guide2=['美しい入江、なだらかな丘、かわいい村…', 'たくさんの楽しみがお待ちしています。', 'ご旅行の計画はドルピックツアーズへ！'],
         click='カチッ！', total='合計', score='スコア', episode='エピソード', restart='やり直す', players='プレイヤーを選んでね',
         press_start='STARTを押してね', starglow='星あかりの道', waterpark='ウォーターパーク'),
+    'zh': dict(
+        menu=dict(start='开始', copy='复制', erase='删除', score='分数', new='新游戏', options='选项', yes='是', no='否',
+                  quit='退出', rumble='震动', sound='声音', subtitles='字幕', on='开', off='关', total='合计'),
+        press='请按', water='水', juice='果汁', life='体力', time='时间', resume='继续', save='存档',
+        exit='离开关卡', yes='是', no='否', end='剧终', holiday='祝您假期愉快！',
+        guide1=['欢迎来到南海上闪耀的宝石——', '德尔菲诺岛！这里永远阳光灿烂，', '快来这座人间乐园吧！'],
+        guide2=['美丽的海湾、翠绿的山丘、可爱的村庄……', '还有更多乐趣等着您。', '请到德尔菲诺旅行社规划您的假期！'],
+        click='咔嚓！', total='合计', score='分数', episode='章节', restart='重新开始', players='请选择玩家',
+        press_start='请按START', starglow='星光之路', waterpark='水上乐园'),
     'hi': dict(
         menu=dict(start='शुरू', copy='कॉपी', erase='मिटाएँ', score='स्कोर', new='नया', options='विकल्प', yes='हाँ', no='नहीं',
                   quit='बंद करें', rumble='कंपन', sound='आवाज़', subtitles='सबटाइटल', on='चालू', off='बंद', total='कुल'),
@@ -125,6 +135,7 @@ def fonts():
     # Korean and Japanese come in 120 slices: the ones with the letters used
     used = {c for v in OWN['ko'].values() for c in repr(v)} | set(open(os.path.join(HERE, 'world', 'text', 'ko.txt'), encoding='utf-8').read()[:0])
     used |= {c for v in words('ko').values() for c in repr(v)}
+    used |= {c for v in words('zh').values() for c in repr(v)}
     used |= {c for v in words('ja').values() for c in repr(v)}
     def slices(fam, pat='*'):
         out = []
@@ -138,6 +149,7 @@ def fonts():
         'nunito-800': part('nunito/nunito-cyrillic-800-normal.ttf', 'nunito/nunito-latin-800-normal.ttf'),
         'bagel': slices('bagel-fat-one'), 'nanum-800': slices('nanum-gothic'),
         'mochiy': slices('mochiy-pop-one'), 'mplus-800': [os.path.join(HERE, 'world', 'fonts', 'japanese-mplus-rounded-1c.ttf')],
+        'kuaile': slices('zcool-kuaile'), 'noto-sc-700': [os.path.join(HERE, 'world', 'fonts', 'chinese-noto-sans-sc.ttf')],
         'baloo2-800': part('baloo-2/baloo-2-devanagari-800-normal.ttf', 'baloo-2/baloo-2-latin-800-normal.ttf'),
         'baloo2-700': part('baloo-2/baloo-2-devanagari-700-normal.ttf', 'baloo-2/baloo-2-latin-700-normal.ttf'),
         'noto-700': part('noto-sans-devanagari/noto-sans-devanagari-devanagari-700-normal.ttf', 'noto-sans-devanagari/noto-sans-devanagari-latin-700-normal.ttf'),
