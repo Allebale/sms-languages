@@ -1,0 +1,9816 @@
+# Super Mario Sunshine in ko. Made by tools/world/make.py: change tools/world/text/ko.txt, not this file.
+# Each msgid is the MD5 of the English line it translates.
+msgid ""
+msgstr ""
+"Last-Translator: Allebale\n"
+"Language: ko\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+#: common/sys_message:0
+msgid "md5:2c84c7e51d1de3b4cf8bf9d0fd0e6d6b"
+msgstr ""
+"안녕! 나한테 동전을 던져 주면, 널{choice1:네}{choice2:아니요}\n"
+"하늘 높이 던져 줄게!"
+
+#: common/sys_message:1
+msgid "md5:8033a339a9e04c46d0a72ef4eaac68c0"
+msgstr ""
+"{close}이야아아! 날아가라아아!{speed:50} {speed:0}"
+
+#: common/sys_message:2
+msgid "md5:1132975d378f10d73c513110650343ac"
+msgstr ""
+"동전 하나가 운명을 바꿀 수도\n"
+"있지..."
+
+#: common/sys_message:3
+msgid "md5:0ac278ef52847ad5d5ae4b2b22d7fbc0"
+msgstr ""
+"!!!오류!!! 메시지를 불러올 수\n"
+"없습니다."
+
+#: common/sys_message:4
+msgid "md5:e885dfb7b16b71f09b71ef5b0d2c3a43"
+msgstr ""
+"!!!오류!!! 메시지 ID가 지정되지\n"
+"않았습니다."
+
+#: common/sys_message:5
+msgid "md5:442ca97f3abb3ca5a076c59e6b1f2674"
+msgstr ""
+"안녕하세요오오! 잠깐 저를\n"
+"도와주실래요? 과일을 좀\n"
+"가져다주시면 정말 좋겠어요.\n"
+"제가 먹고 싶은 건요..."
+
+#: common/sys_message:6 common/sys_message:14
+msgid "md5:460ff5583220ddb74618d1ba94a4a39f"
+msgstr ""
+"...바나나예요! {value:4:0}개\n"
+"가져다줄래요?"
+
+#: common/sys_message:7 common/sys_message:15
+msgid "md5:c7f85233cd1b46ec4740e8726873ae52"
+msgstr ""
+"...코코넛이에요! {value:4:1}개\n"
+"가져다줄래요?"
+
+#: common/sys_message:8 common/sys_message:16
+msgid "md5:fcbaafd052fdc2edb8efd821a9969b41"
+msgstr ""
+"...파인애플이에요! {value:4:2}개\n"
+"가져다줄래요?"
+
+#: common/sys_message:9 common/sys_message:17
+msgid "md5:dc4ec14d7147e56ac7baafd5d9d0a949"
+msgstr ""
+"...두리안이에요! {value:4:3}개\n"
+"가져다줄래요?"
+
+#: common/sys_message:10
+msgid "md5:d0f77a2be1e13f3f67c910804aed1fcd"
+msgstr ""
+"과일을 여기로 가져와서 이 바구니에\n"
+"넣어 주세요, 알았죠?"
+
+#: common/sys_message:11
+msgid "md5:fd4d6cb6f2aabf8c2ce4aceff14e021d"
+msgstr ""
+"어때요? 할 거예요, 말 거예요?\n"
+"저한테 필요한 건요..."
+
+#: common/sys_message:12
+msgid "md5:ba02317abb45b2e7cbe21283d996b880"
+msgstr ""
+"잘했어요! 자, 여기 보수예요!"
+
+#: common/sys_message:13
+msgid "md5:397ebc002cd912982181a46ed03b4ab1"
+msgstr ""
+"또 도움을 부탁할지도 몰라요..."
+
+#: common/sys_message:18
+msgid "md5:af2f7487d1bf9d1844cd761697edb31a"
+msgstr ""
+"30초 안에 상자를 모두 부수면{choice1:네}{choice2:아니요}\n"
+"상품을 줄게. 해 볼래?"
+
+#: common/sys_message:19
+msgid "md5:58443768ef498e316518e7a64f9451cf"
+msgstr ""
+"연습하고 나중에 다시 와."
+
+#: common/sys_message:20
+msgid "md5:c7796b61749311856a7c75148543ec40"
+msgstr ""
+"굉장했어! 네가 최고야!"
+
+#: common/sys_message:21
+msgid "md5:1395058e45cd0b3ea9184789243fe489"
+msgstr ""
+"아아, 아까워라..."
+
+#: common/sys_message:22
+msgid "md5:64e9f90616c1f99471f3fcd93da1cc65"
+msgstr ""
+"{value:2}초 안에 상자를 모두 부수면{choice1:네}{choice2:아니요}\n"
+"상품을 줄게."
+
+#: common/sys_message:23
+msgid "md5:c4d8046ad559126611dcff1d94b8dcc1"
+msgstr ""
+"이게 뭐지, 응? 10개도 안 돼?\n"
+"그럼 아무것도 못 줘! 그렇게까지\n"
+"싸게는 못 하지. 말도 안 돼!\n"
+"미안하지만 다시 와야겠어. 또\n"
+"보자고."
+
+#: common/sys_message:24 common/sys_message:29
+msgid "md5:832e4b83a0ef626fa1e6c7a526b48791"
+msgstr ""
+"그걸 샤인으로 바꿔 줄 수 있어.{choice1:네}{choice2:아니요}\n"
+"{value:3}개 줄게, 어때? 바꿀래?"
+
+#: common/sys_message:25
+msgid "md5:1aa5501d6cb21084907c245ed6b4cd0c"
+msgstr ""
+"정말? 진심이지?{choice1:네}{choice2:아니요}\n"
+"\n"
+"\n"
+"환불은 없어!"
+
+#: common/sys_message:26
+msgid "md5:ebc1775b27032202f2862d2fb4bc1f9a"
+msgstr ""
+"도움이 못 돼서 정말 미안하군.\n"
+"다음에 또 보자고."
+
+#: common/sys_message:27
+msgid "md5:141b45ddcf95599bb5b77bf9e9f5cb1d"
+msgstr ""
+"이런... 다 떨어진 것 같네.\n"
+"창피해라! 이제 난 뭘 먹고 살지,\n"
+"응?"
+
+#: common/sys_message:28
+msgid "md5:cabe2316c6588071f5503660a39e77a2"
+msgstr ""
+"어서 와! 어서 와!\n"
+"\n"
+"\n"
+"'그것' 때문에 왔겠지, 응? 좋아,\n"
+"아주 좋아. 그럼 파란 동전\n"
+"10개가 필요해."
+
+#: common/sys_message:30
+msgid "md5:2f3adab6c534652a21df393f03f5ca2a"
+msgstr ""
+"시간이 다 되기 전에 빨간 동전\n"
+"8개를 모아라!\n"
+"\n"
+"행운을 빈다!\n"
+
+#: common/sys_message:31
+msgid "md5:393c148c141f40f59a86bbdb50730bb5"
+msgstr ""
+"햇빛은 참 좋은데, 으윽! 너무\n"
+"눈부셔! 자, 꼬마 친구. 내 특제\n"
+"선글라스를 써 봐. 멋지다고!"
+
+#: common/sys_message:32
+msgid "md5:2f93cd9dbaf146dca3c57ea85ade0f2b"
+msgstr ""
+"이제 됐어?"
+
+#: common/sys_message:33
+msgid "md5:538757b5ef26fbabbad963e15a0fd8da"
+msgstr ""
+"그래, 헤헤... 이제 폼 난다!\n"
+"\n"
+"\n"
+"필요 없어지면 다시 나한테 말\n"
+"걸어.\n"
+
+#: common/sys_message:34
+msgid "md5:f6d6d647ff63cd88072516d39af84c67"
+msgstr ""
+"너무 눈부시면 언제든지 들러,\n"
+"알았지, 꼬마 친구?"
+
+#: common/sys_message:35
+msgid "md5:fce07590170fe1c7f00fc6c40f544434"
+msgstr ""
+"이봐! 내 특제 선글라스가 필요해\n"
+"보이는데... 음, 아니... 아직 이른\n"
+"것 같군.\n"
+"여기 델피노섬에서 좀 더 지내 봐야\n"
+"해. 쓸 준비가 됐다 싶으면 다시\n"
+"와. 또 보자!"
+
+#: common/sys_message:36
+msgid "md5:2d6a461a0b3763a356b135550c3d8aa7"
+msgstr ""
+"이봐! 선글라스만으로는 부족해.\n"
+"그럼! 내가 만든 열대 셔츠도\n"
+"있어야지. 자, 여기!"
+
+#: common/sys_message:37
+msgid "md5:379b5a8570104e43f1187fe1b0f4621b"
+msgstr ""
+"이야, 이야!\n"
+"\n"
+"\n"
+"내 옷이 이렇게 잘 어울리는 사람은\n"
+"정말 오랜만이야! 돌려주고 싶으면\n"
+"다시 와, 알았지?"
+
+#: common/sys_message:38
+msgid "md5:3a26503bfad377756e78a56fe052a677"
+msgstr ""
+"다 썼어?"
+
+#: common/sys_message:39
+msgid "md5:4e480ff6e40e54ee27ffc0fb9f165841"
+msgstr ""
+"또 빌리고 싶으면 불러, 알았지?"
+
+#: common/sys_message:40
+msgid "md5:754177ef4cd2d263e4e46c099c26e6ca"
+msgstr ""
+"휴! 살았다! 정말 고마워!"
+
+#: common/sys_message:41
+msgid "md5:19dba5550e424f6925f2d056fe72b816"
+msgstr ""
+"정말 고마워, 마리오! 덕분에\n"
+"살았어!"
+
+#: common/sys_message:42
+msgid "md5:6b586705ea1176beea0c9adda65b1cff"
+msgstr ""
+"고마워, 마리오!"
+
+#: common/sys_message:43
+msgid "md5:dea80313f2fa5189e022192f659a5ecb"
+msgstr ""
+"부르르! 퉤퉤! 우와! 이제 끝장인\n"
+"줄 알았어! 어라... 잠깐! 너잖아!\n"
+"이 난장판은 다 네 탓이야!"
+
+#: common/sys_message:44
+msgid "md5:01d342ab4eb0fd652f2e2118b63d3666"
+msgstr ""
+"고마워, 자기야!"
+
+#: common/sys_message:45
+msgid "md5:c3a0e4301385e47d3c04f7b4db8540ce"
+msgstr ""
+"날 구해 줬군. 정말 고맙네, 친구."
+
+#: common/sys_message:46 common/sys_message:49
+msgid "md5:4fdb52d5a6346d58b982d0b4c515e5c1"
+msgstr ""
+"도와줘서 고마워!"
+
+#: common/sys_message:47
+msgid "md5:9daf7f9f1c7275168f798f70130c1835"
+msgstr ""
+"야호! 정말 고마워!"
+
+#: common/sys_message:48
+msgid "md5:8bbf6d9989e3f4ec261d4e28e0da52a7"
+msgstr ""
+"이런, 이런... 도와줘서 고맙구나,\n"
+"얘야."
+
+#: common/sys_message:50
+msgid "md5:1cde836263821e7aa893ce4429bbaf7f"
+msgstr ""
+"이야호! 고마워!"
+
+#: common/balloon:0
+msgid "md5:dfa688dfcfef729a6f48e1020ae40ec5"
+msgstr ""
+"저 진흙을 조심하세요!\n"
+"물을 뿌리세요!"
+
+#: common/balloon:1 common/balloon:57
+msgid "md5:d125f5bc996dc4276ccf250b97834e0c"
+msgstr ""
+"점프 중 {L}을 눌러\n"
+"엉덩이 찍기!"
+
+#: common/balloon:2
+msgid "md5:602505c138e78d58b98587d028a2f22c"
+msgstr ""
+"움직이는 동안엔 펌프가\n"
+"안 통합니다!"
+
+#: common/balloon:3
+msgid "md5:51c44ac6bc780e08f011bc882d025341"
+msgstr ""
+"싸울 방법을 찾아야\n"
+"합니다!"
+
+#: common/balloon:4
+msgid "md5:a72bb3fe2f81dcc7701185c182165ec4"
+msgstr ""
+"{B}를 눌러 잡아당겨\n"
+"보세요!"
+
+#: common/balloon:5
+msgid "md5:60526eb428bfaa9ed73b2b202634afe7"
+msgstr ""
+"점프로 피하세요!\n"
+"타이밍을 잘 보고..."
+
+#: common/balloon:6
+msgid "md5:1ae10c3e1b7f680dba770fec846c007a"
+msgstr ""
+"물만으로는 뒤집을 수\n"
+"없습니다!"
+
+#: common/balloon:7
+msgid "md5:84cb8749bb9fc034d23e84fc03dc0f06"
+msgstr ""
+"지금이 기회입니다!\n"
+"엉덩이 찍기!"
+
+#: common/balloon:8
+msgid "md5:c3a0ef5ed79e710e3e36ab2ed533ffb2"
+msgstr ""
+"맡겨 주세요! 뭔가\n"
+"보이면 알리겠습니다!"
+
+#: common/balloon:9
+msgid "md5:4e06a8d836e23aa8d2cb1d7092d90fa6"
+msgstr ""
+"뒤에서 킬러가\n"
+"다가옵니다!"
+
+#: common/balloon:10
+msgid "md5:23793ca7860843e51f61bd12c25c61ed"
+msgstr ""
+"물 로켓을 얻었습니다!\n"
+"어서 메카쿠파에게\n"
+"쏘세요!"
+
+#: common/balloon:11
+msgid "md5:eac365681e59a72fda586fe9edc9a5df"
+msgstr ""
+"위험! 물로 불을\n"
+"끄세요!"
+
+#: common/balloon:12
+msgid "md5:6c3738d4c1baee3be24ba7fafb0d2d77"
+msgstr ""
+"물을 뿌리면\n"
+"갈라집니다!"
+
+#: common/balloon:13
+msgid "md5:92b7b3fa31b5291a7a6155c3452fbfc3"
+msgstr ""
+"작게 갈라지고\n"
+"있습니다!"
+
+#: common/balloon:14
+msgid "md5:ab5189a452a4e1b033c2e761fa019fff"
+msgstr ""
+"모두 쫓아옵니다!\n"
+"조심하세요!"
+
+#: common/balloon:15
+msgid "md5:7be6a3b2a1f9188c829e8e466678bdca"
+msgstr ""
+"소용없습니다. 비웃고\n"
+"있네요..."
+
+#: common/balloon:16
+msgid "md5:dc595ed7cd87de3edfba4ca78406eeb3"
+msgstr ""
+"저 큰 혀를 어떻게든\n"
+"해야 합니다!"
+
+#: common/balloon:17
+msgid "md5:faddde692bcfebaf61a54aff0b9c05d2"
+msgstr ""
+"매운 걸 싫어하나\n"
+"봅니다! 지금입니다!"
+
+#: common/balloon:18
+msgid "md5:f930956d228188352230cd413d406997"
+msgstr ""
+"맹독 물질이 다가오고\n"
+"있습니다."
+
+#: common/balloon:19
+msgid "md5:fa7d8fba28d9c0b060e176a9f2600293"
+msgstr ""
+"치석균의 공격을 받고\n"
+"있는 듯합니다..."
+
+#: common/balloon:20
+msgid "md5:adb90f2d29322230ccceeebab1a3fc6d"
+msgstr ""
+"이를 잘 관리하는 것을\n"
+"잊지 마세요!"
+
+#: common/balloon:21
+msgid "md5:2a39d5fb64796f61fc7b50ccdd7658c6"
+msgstr ""
+"어둡습니다...\n"
+"무섭습니다..."
+
+#: common/balloon:22
+msgid "md5:6f12237512e480adbbcc26ba42449e47"
+msgstr ""
+"훈련이 부족한 분이\n"
+"계신 듯합니다..."
+
+#: common/balloon:23
+msgid "md5:c62bc28c30d0752cd6a07b290e5520f4"
+msgstr ""
+"꼬리를 잡아 튕겨 보는\n"
+"건 어떨까요?"
+
+#: common/balloon:24
+msgid "md5:886a1396e3c709dae4445b69abbbf59e"
+msgstr ""
+"머리를 식혀 주세요!"
+
+#: common/balloon:25
+msgid "md5:2fa51c35164698bba49a721814436b9a"
+msgstr ""
+"애완동물에게는 늘\n"
+"다정하게..."
+
+#: common/balloon:26
+msgid "md5:d62767b382e9f292a5d7e5ec266798f1"
+msgstr ""
+"목욕을 싫어하는 것\n"
+"같습니다..."
+
+#: common/balloon:27
+msgid "md5:a89f1b99f305dd319d81440d5c58e0e0"
+msgstr ""
+"과열되면 화가 나서\n"
+"날뜁니다!"
+
+#: common/balloon:28
+msgid "md5:28cfc76afa5f9b8c67a1c6ada31a522a"
+msgstr ""
+"당신을 피하는 것\n"
+"같습니다, 마리오!"
+
+#: common/balloon:29
+msgid "md5:598fb001e4ea6df3aa20a95a48c6eaea"
+msgstr ""
+"마리오, 물이 든 통을\n"
+"써 봤나요?"
+
+#: common/balloon:30
+msgid "md5:64610947748cc846a2440abf659f5ebc"
+msgstr ""
+"온탕을 기울여 보면\n"
+"어떨까요..."
+
+#: common/balloon:31
+msgid "md5:bf285c42ad5dcc07a9d89f69e6bacc27"
+msgstr ""
+"먼저 저를 써서 높이\n"
+"올라가 보세요..."
+
+#: common/balloon:32
+msgid "md5:81bd412603ca0e4a8825c455d73f4992"
+msgstr ""
+"효과가 있습니다! 네\n"
+"번만 더!"
+
+#: common/balloon:33
+msgid "md5:9851736be32f0cb15570a5c20f2a9a7a"
+msgstr ""
+"세 번 더!"
+
+#: common/balloon:34
+msgid "md5:69fbf62ca7f22831a00e697435253afb"
+msgstr ""
+"두, 두 번만 더,\n"
+"마리오!"
+
+#: common/balloon:35
+msgid "md5:f48f1a1fcb7deaacfbe902451e7b3fc2"
+msgstr ""
+"해... 냈... 습니다..."
+
+#: common/balloon:36
+msgid "md5:9b320c3754a4600eee3415ccaf7cb17c"
+msgstr ""
+"명중!"
+
+#: common/balloon:37
+msgid "md5:f65ecc4ee0be2d586cf25ac8d6e55e07"
+msgstr ""
+"먹물 때문에 손이\n"
+"미끄러집니다!"
+
+#: common/balloon:38
+msgid "md5:02b3075db3f529f5f01d8e0d6faf5514"
+msgstr ""
+"물 로켓을 얻었습니다!\n"
+"풍선을 터뜨리세요!"
+
+#: common/balloon:39
+msgid "md5:1621de1e6100407c042384f9c2d67fb9"
+msgstr ""
+"두 바퀴 남았습니다!\n"
+"힘내세요, 마리오!"
+
+#: common/balloon:40
+msgid "md5:43034fa5c8b924ef1583fd3587ada218"
+msgstr ""
+"마지막 바퀴인데 아직\n"
+"많이 남았습니다..."
+
+#: common/balloon:41
+msgid "md5:68f334e6e844b8461e5505ef9314d947"
+msgstr ""
+"마지막 바퀴! 조금\n"
+"남았습니다! 다\n"
+"터뜨리세요!"
+
+#: common/balloon:42
+msgid "md5:e7922746e8e38e91e5b86802a8fee90a"
+msgstr ""
+"풍선을 모두\n"
+"터뜨렸습니다!\n"
+"대단합니다!"
+
+#: common/balloon:43
+msgid "md5:866c6cf1a838c70da19d9af2f227991a"
+msgstr ""
+"공격이 안 통합니다!\n"
+"타이밍을 바꿔\n"
+"보세요..."
+
+#: common/balloon:44
+msgid "md5:9ff66b62d76525599345bfca6b6de616"
+msgstr ""
+"전설의 모래새입니다!\n"
+"탑을 돌며 올라갑니다.\n"
+"발밑 조심!"
+
+#: common/balloon:45
+msgid "md5:1a4434ba3496f1c47844e576b6be7d35"
+msgstr ""
+"이제... 한... 고, 고,\n"
+"곳... 남았습니다."
+
+#: common/balloon:46
+msgid "md5:32808f1cd0a3f44dba46cf4786dee884"
+msgstr ""
+"물을 뿌려 보세요!"
+
+#: common/balloon:47
+msgid "md5:f7a9c4f1f77ca4d8cd8271dc494d9e6d"
+msgstr ""
+"물을 뿌려 균형을\n"
+"무너뜨리세요!"
+
+#: common/balloon:48
+msgid "md5:9ea5bbc9a28400f08bae122fe420b05b"
+msgstr ""
+"균형이 무너졌습니다!\n"
+"기회입니다!"
+
+#: common/balloon:49
+msgid "md5:f926c62354e5bb3efa43a1e620184e3d"
+msgstr ""
+"안 됩니다! 끝으로\n"
+"몰고 반대쪽을\n"
+"찍으세요!"
+
+#: common/balloon:50
+msgid "md5:170a3bba0b3a12bd2a2c2f43e6c70975"
+msgstr ""
+"잘했습니다! 두 곳\n"
+"남았습니다!"
+
+#: common/balloon:51
+msgid "md5:5844d374d65e5b9dae6060498ef3c80e"
+msgstr ""
+"훌륭합니다! 이제 한\n"
+"곳 남았습니다!"
+
+#: common/balloon:52
+msgid "md5:bacdad5c9bbcee321bbd6942510340f2"
+msgstr ""
+"제 펌프를 쓰세요!\n"
+"겨냥하고 {R}로 발사!"
+
+#: common/balloon:53
+msgid "md5:c0be4a63baff0076b544e05bdae98019"
+msgstr ""
+"{X}를 누르면 호버\n"
+"노즐! 잠시 떠 있을 수\n"
+"있습니다!"
+
+#: common/balloon:54
+msgid "md5:a532f7d1048839f5030689953ff053d5"
+msgstr ""
+"물이 있는 곳에서 {R}을\n"
+"누르면 채워집니다."
+
+#: common/balloon:55
+msgid "md5:c35909f3ada1327ba725518ae7734dfa"
+msgstr ""
+"벽 쪽으로 점프해 {A}를\n"
+"누르면 벽 차기를 할\n"
+"수 있습니다!"
+
+#: common/balloon:56
+msgid "md5:d3d0d36adaf4be48fda7145ac9674333"
+msgstr ""
+"컨트롤 스틱을 뒤로\n"
+"하고 {A}를 누르면 백\n"
+"텀블링!"
+
+#: common/balloon:58
+msgid "md5:7f0a96842bccc47394a4eb1423e36cc6"
+msgstr ""
+"물에서는 스틱으로\n"
+"헤엄칩니다. {A}로\n"
+"빠르게!"
+
+#: common/balloon:59
+msgid "md5:2ace2ccf095b5aaa44b28cad53bc07ab"
+msgstr ""
+"통 앞에서 {B}를 누르면\n"
+"들 수 있습니다!"
+
+#: common/balloon:60
+msgid "md5:43ec9d914d5f754989034575cec95f0a"
+msgstr ""
+"달리며 {B}를 누르면\n"
+"배로 미끄러집니다!\n"
+"젖은 곳에서 해 보세요!"
+
+#: common/balloon:61
+msgid "md5:c7d79465d42218935cff958756c73fed"
+msgstr ""
+"물속에서 {B}를 누르면\n"
+"잠수! 라이프에\n"
+"주의하세요!"
+
+#: common/balloon:62
+msgid "md5:a7c9bb2be576dfd7c035d08ea0273664"
+msgstr ""
+"낙서 속으로\n"
+"도망쳤습니다! 마리오!\n"
+"물을 뿌리세요!"
+
+#: common/balloon:63
+msgid "md5:103ee0c35e46ed31f71cb2f89b788674"
+msgstr ""
+"물에서 가만히 {A}를\n"
+"누르면 뛰어오릅니다!"
+
+#: common/balloon:64
+msgid "md5:fe619cf7662f911898ff2419b2e58e38"
+msgstr ""
+"{B}로 던질 수\n"
+"있습니다! 점프하면서도\n"
+"해 보세요!"
+
+#: common/balloon:65
+msgid "md5:cc8c9a54417725320bf97a4aeb1a0a91"
+msgstr ""
+"나무 쪽으로 점프하면\n"
+"잡고 오를 수\n"
+"있습니다!"
+
+#: common/balloon:66
+msgid "md5:4dc905dce4cd450f11466f178d21e964"
+msgstr ""
+"이 과일은 {B}로 들 수\n"
+"있습니다!"
+
+#: common/balloon:67
+msgid "md5:69f5539727a392d330a2cce7158845b2"
+msgstr ""
+"이 과일은 꼭 축구공\n"
+"같습니다!"
+
+#: common/balloon:68
+msgid "md5:4ddb3fd100bed60bc0a4b9ca4c59015f"
+msgstr ""
+"{Y}를 누르면 앞을\n"
+"자세히 볼 수\n"
+"있습니다!"
+
+#: common/balloon:69
+msgid "md5:c7fefe0ac8fdbc1c3099c85d4e25c899"
+msgstr ""
+"컨트롤 스틱으로 둘러볼\n"
+"수 있습니다!"
+
+#: common/balloon:70
+msgid "md5:618432146606aff7f6e38bc800972cb4"
+msgstr ""
+"{A}를 때맞춰 두 번\n"
+"누르면 더 높이\n"
+"점프합니다!"
+
+#: common/balloon:71
+msgid "md5:b8a2d46e73b5f0e0814674bae53938c2"
+msgstr ""
+"구석에서 두 벽을 차면\n"
+"삼각 점프!"
+
+#: common/balloon:72
+msgid "md5:6ca7a9c1d9a6485d98e5219745f8d64e"
+msgstr ""
+"스틱을 돌리고 {A}를\n"
+"누르면 스핀 점프!"
+
+#: common/balloon:73
+msgid "md5:15ac9c84c6197c4993f938c2954eed48"
+msgstr ""
+"앞이 잘 안 보일 때는\n"
+"{L}을 누르세요!"
+
+#: common/balloon:74
+msgid "md5:4629172a367351f6cf176971ac952d19"
+msgstr ""
+"{R}을 끝까지 누르면\n"
+"멈춰 서서 물을\n"
+"뿌립니다!"
+
+#: common/balloon:75
+msgid "md5:a3213f52a56ed37197858be030fefefd"
+msgstr ""
+"{R}을 꾹 눌러 로켓\n"
+"노즐의 힘을 모아\n"
+"발사!"
+
+#: common/balloon:76
+msgid "md5:976b7f31d4b342e563f155dde25c44c7"
+msgstr ""
+"{R}을 꾹 눌러 터보\n"
+"노즐로 슈퍼 대시!"
+
+#: common/balloon:77
+msgid "md5:3f0d408c44d37947cd81c521e32a4c7d"
+msgstr ""
+"요시가 배고픈가\n"
+"봅니다! 과일 근처에서\n"
+"{B}를 눌러 먹이세요."
+
+#: common/balloon:78
+msgid "md5:69ee8e42e111ff44689986c6e322cab9"
+msgstr ""
+"{R}을 누르면 물을\n"
+"쏩니다!"
+
+#: common/balloon:79
+msgid "md5:b8bdf21296989c71ee3a0f3fba85c6c8"
+msgstr ""
+"{R}을 눌러 제 탱크를\n"
+"채워 주세요!"
+
+#: common/balloon:80
+msgid "md5:bbd7eba39172ecf59ef601ddc1a5631f"
+msgstr ""
+"위험! 어서 동전을\n"
+"모아 체력을\n"
+"회복하세요!"
+
+#: common/balloon:81
+msgid "md5:bd19f682f4956f01a2959d0a13aabb84"
+msgstr ""
+"이곳은 너무\n"
+"더럽습니다! 물로\n"
+"청소합시다!"
+
+#: common/balloon:82
+msgid "md5:36db2fdd1e01ae0e07a376aa0f2deb70"
+msgstr ""
+"납치입니다! 물로\n"
+"범인을 멈추세요!"
+
+#: common/balloon:83
+msgid "md5:b068862142c8422c90e199dcb2106cab"
+msgstr ""
+"광장으로 가고\n"
+"있습니다! 쫓아가세요!"
+
+#: common/balloon:84
+msgid "md5:63afb4b47831da55a1050f7807b2e972"
+msgstr ""
+"움직이며 물을 쏘려면\n"
+"{R}을 살짝 누르세요!"
+
+#: common/balloon:85
+msgid "md5:7ce8843cf2444f8c575e375018e1e031"
+msgstr ""
+"마리오! 여기서 호버\n"
+"노즐을 써 보세요!"
+
+#: common/balloon:86
+msgid "md5:86b35646f83f827f45a653d9161d1e70"
+msgstr ""
+"저 \"M\"을 씻어 내\n"
+"실력을 보여 주세요!\n"
+"{R}로 물 발사!"
+
+#: common/balloon:87
+msgid "md5:d0f47424f48b2bf2ad9a051a5f2e5f7d"
+msgstr ""
+"{B}로 이 문을\n"
+"뒤집으세요!"
+
+#: common/balloon:88
+msgid "md5:b746542389db0f96950db1048efc54c5"
+msgstr ""
+"엉덩이 찍기로 이 문을\n"
+"통과하세요!"
+
+#: common/balloon:89
+msgid "md5:0929496763b975c49d151b9b47b7a45b"
+msgstr ""
+"이건 제 노즐인... 아,\n"
+"아직 못 씁니다.\n"
+"홀로그램일 뿐입니다."
+
+#: common/balloon:90
+msgid "md5:4e66aaac69495b80f25fb58db841880e"
+msgstr ""
+"이건 제 노즐,\n"
+"아라과학의 호버\n"
+"노즐입니다!"
+
+#: common/balloon:91
+msgid "md5:2f8fca8495d399fe8539396f15bda6f2"
+msgstr ""
+"위험! 다리가\n"
+"끊겼습니다! 호버\n"
+"노즐로 건너세요!"
+
+#: common/balloon:92
+msgid "md5:6c0e226175d9599069588cdaafdb45aa"
+msgstr ""
+"매달려 있을 때 {A}로\n"
+"문을 뒤집으세요!"
+
+#: common/infomess:0
+msgid "md5:35827ac1b67f0fda1888d1b98696f2da"
+msgstr ""
+"...D.E.B.S. 속보... 비앙코 광장의 대형 피안타 동상 근처에서 여러 명이 실종된 것으로 보입니다..."
+
+#: common/infomess:1
+msgid "md5:96cd210233427d394ac1487b6309354b"
+msgstr ""
+"...D.E.B.S. 속보... 버섯 왕국의 피치공주가 납치된 것으로 보입니다. 용의자는 동쪽 과일 시장을 지나 도주하는 모습이 마지막으로 목격되었습니다..."
+
+#: common/infomess:2
+msgid "md5:5be0b9e184ddc416797d4bc08d8b1554"
+msgstr ""
+"...D.E.B.S. 속보... 출항하지 못하던 과일 화물선이 임시로 운항을 재개했습니다..."
+
+#: common/infomess:3
+msgid "md5:0297dfdfe4d009a72fed04c8fd8f32dd"
+msgstr ""
+"...D.E.B.S. 속보... 태풍으로 파손된 서쪽 해안 배수구의 수리가 끝났습니다. 곧 핀나섬 조사가 시작될 예정입니다..."
+
+#: common/infomess:4 common/infomess:17
+msgid "md5:e24e3e768aa18d52926e2dd06c6bef97"
+msgstr ""
+"...D.E.B.S. 속보... 샤인 학자들에 따르면 델피노섬의 전설적인 샤인 게이트에서 샤인들이 사라졌다고 합니다. 섬에 나타난 낙서가 단서로 꼽히지만, 당국은 결론을 내리는 데 신중한 태도입니다..."
+
+#: common/infomess:5
+msgid "md5:9212f7a50d5abf2835a5790c7498c070"
+msgstr ""
+"...D.E.B.S. 속보... 버섯 왕국의 피치공주가 납치된 것으로 보입니다... 또다시. 용의자는 공주를 데리고 서쪽으로 도주하는 모습이 마지막으로 목격되었습니다..."
+
+#: common/infomess:6
+msgid "md5:40e2c90dfae198b7b893de222737fa4c"
+msgstr ""
+"...D.E.B.S. 속보... 목격자에 따르면 서쪽 배수구 부근에 수수께끼의 \"거북\"이 나타났습니다. 경찰은 최근의 납치 사건과 관련이 있다고 보고 철저히 조사 중입니다...\n"
+
+#: common/infomess:7
+msgid "md5:9cf24b15b8c11e68d5c666d96640fb0c"
+msgstr ""
+"...D.E.B.S. 속보... 수수께끼의 콧수염 사나이가 알처럼 생긴 물건을 들고 마을을 뛰어다니는 모습이 목격되었습니다. 이 사나이는 버섯 왕국 피치공주 납치 사건의 유력한 용의자이기도 합니다..."
+
+#: common/infomess:8
+msgid "md5:ac867992e2684bd864a819e94bf462d7"
+msgstr ""
+"...D.E.B.S. 속보... 수수께끼의 콧수염 사나이가 어떤 기계를 들고 마을을 뛰어다니는 모습이 목격되었습니다. 이 사나이는 버섯 왕국 피치공주 납치 사건의 유력한 용의자이기도 합니다..."
+
+#: common/infomess:9
+msgid "md5:1246de759078ef0f1e501746022e7b1d"
+msgstr ""
+"...D.E.B.S. 속보... 델피노섬 경찰은 최근의 낙서 사건과 비앙코 언덕, 리코 항구의 연락 두절 사이에 관련이 있는지 조사하고 있습니다..."
+
+#: common/infomess:10
+msgid "md5:07370e4e438eb4dc94c0c19373fc752a"
+msgstr ""
+"...D.E.B.S. 속보... 델피노 광장 전역에 폭포 같은 비가 쏟아졌습니다. 주민 여러분은 불어나는 물을 피해 지붕 위로 대피하시기 바랍니다..."
+
+#: common/infomess:11
+msgid "md5:2ef6bea0456a66b5b44d58f1ac7947fb"
+msgstr ""
+"...D.E.B.S. 속보... 샤인 게이트 뒤 동굴을 막던 울타리가 홍수로 떠내려간 것으로 보입니다. 위험할 수 있으니 동굴 입구에 가까이 가지 말라고 경찰은 당부했습니다..."
+
+#: common/infomess:12
+msgid "md5:b615754fea1bd3a89c5a50393c27f033"
+msgstr ""
+"...D.E.B.S. 속보... 기록적인 폭우로 생긴 홍수가 물러가고 수위가 정상으로 돌아왔습니다. 샤인 게이트도 열렸습니다..."
+
+#: common/infomess:13
+msgid "md5:704b995ae94425b9c43a3b0cd1e2491a"
+msgstr ""
+"...D.E.B.S. 속보... 샤인 학자들에 따르면 최근 거의 사라졌던 샤인들이 본래의 보금자리인 샤인 게이트로 빠르게 돌아오고 있습니다. 델피노섬을 덮고 있던 안개도 걷히며 햇빛이 예전의 힘을 되찾고 있습니다. 앞으로 맑겠으며 비 올 확률은 0퍼센트입니다..."
+
+#: common/infomess:14
+msgid "md5:a2e5dd15e13552e425ee3142dd097a76"
+msgstr ""
+"...D.E.B.S. 속보... 어느 지붕 위에서 요시의 알이 목격되었다는 소식입니다. 아직 확인되지 않은 정보입니다..."
+
+#: common/infomess:15
+msgid "md5:3b76be7c25d960ca5eb70debdd0d9621"
+msgstr ""
+"...D.E.B.S. 속보... 델피노 광장의 대형 피안타 동상 분수 근처에서 수수께끼의 상자가 목격되었습니다..."
+
+#: common/infomess:16
+msgid "md5:3e5a6cfbbaced877737212ba23faad8e"
+msgstr ""
+"...D.E.B.S. 속보... 도시 중앙 부두 부근에 수수께끼의 빛줄기가 나타났습니다. 주민들이 신기한 듯 하늘을 올려다보고 있습니다..."
+
+#: common/infomess:18
+msgid "md5:1b3a549e49875cf49979fb55b4142d19"
+msgstr ""
+"...D.E.B.S. 속보... 방금 들어온 소식입니다. 마을 서쪽의 보트 창고가 사라졌습니다. 델피노섬 경찰은 잇따른 괴사건으로 일손이 모자라 조사에 시간이 걸릴 것이라고 밝혔습니다..."
+
+#: common/infomess:19
+msgid "md5:ac38b99e1589463a50bd06a5b0af27d4"
+msgstr ""
+"...D.E.B.S. 속보... 새로운 정보에 따르면 동쪽 해안의 등대가 사라졌습니다. 현재 조사가 진행 중입니다..."
+
+#: common/stagename:0
+msgid "md5:41d9744c94cd5c32bb8adabda820d38a"
+msgstr ""
+"델피노 비행장"
+
+#: common/stagename:1
+msgid "md5:b447671d17a05a4a6a0f7ac32fefea8a"
+msgstr ""
+"델피노 광장"
+
+#: common/stagename:2
+msgid "md5:eca867b2992f3053f0609dd9fea54a1e"
+msgstr ""
+"비앙코 언덕"
+
+#: common/stagename:3
+msgid "md5:416c1f85c2337f51a15f277534b2ee6d"
+msgstr ""
+"리코 항구"
+
+#: common/stagename:4
+msgid "md5:c48492cbdc312266b1e8885644d47eaa"
+msgstr ""
+"젤라토 해변"
+
+#: common/stagename:5
+msgid "md5:8892dfe2353cbcd4267b122d9df22409"
+msgstr ""
+"핀나 파크"
+
+#: common/stagename:6
+msgid "md5:0e8fe4b4c50f543a99da439dfda3e951"
+msgstr ""
+"시레나 해변"
+
+#: common/stagename:7
+msgid "md5:af7b79b3137ff01f06c506912d61c9b4"
+msgstr ""
+"피안타 마을"
+
+#: common/stagename:8
+msgid "md5:f4df2fbdc6528e84e1e6b211948f1993"
+msgstr ""
+"노키만"
+
+#: common/stagename:9
+msgid "md5:88e03844eb2225bfd90e6b00882a93a8"
+msgstr ""
+"코로나산"
+
+#: common/stagename:10
+msgid "md5:d502870d4a7b233a7f2e6a2295355a9b"
+msgstr ""
+"축척 지도"
+
+#: common/stagename:11
+msgid "md5:68607128c0b901731228fe6a37d217ba"
+msgstr ""
+"테스트 맵 1"
+
+#: common/stagename:12
+msgid "md5:a4b5209792f8eb82915f9eea9f0ed516"
+msgstr ""
+"테스트 맵 2"
+
+#: common/stagename:13
+msgid "md5:7f005c3fa691e77c52d3297cc2699072"
+msgstr ""
+"예약됨"
+
+#: common/stagename:14
+msgid "md5:054b4f3ea543c990f6b125f41af6ebf7"
+msgstr ""
+"옵션"
+
+#: common/scenarioname:0
+msgid "md5:42c9c1be447365cd5b50a27e2b2610af"
+msgstr ""
+"큰 풍차로 가는 길"
+
+#: common/scenarioname:1
+msgid "md5:bf9f2d2a4e2ea6d5ab87fa350627a965"
+msgstr ""
+"뻐끔왕을 쓰러뜨려라!"
+
+#: common/scenarioname:2
+msgid "md5:1113afdf5f1f217224be6375a85ac2f1"
+msgstr ""
+"언덕 동굴의 비밀"
+
+#: common/scenarioname:3
+msgid "md5:14fd5c969f22a944c09189117e6f158d"
+msgstr ""
+"풍차 마을의 빨간 동전"
+
+#: common/scenarioname:4
+msgid "md5:c6b325e40e53c8100002dc5d2c724962"
+msgstr ""
+"뻐끔왕의 역습"
+
+#: common/scenarioname:5
+msgid "md5:e68c510a3e8e88855cd8aa7d739bf161"
+msgstr ""
+"더러운 호수의 비밀"
+
+#: common/scenarioname:6
+msgid "md5:417b83b0c763c7afc6278b6c76dba7b1"
+msgstr ""
+"섀도 마리오가 나타났다"
+
+#: common/scenarioname:7
+msgid "md5:452fb56eed2055ae7c1abffb942b3f06"
+msgstr ""
+"호수의 빨간 동전"
+
+#: common/scenarioname:10 common/scenarioname:50 common/scenarioname:60 common/scenarioname:70
+msgid "md5:01e4e47238999edc271f51d3dbdbab65"
+msgstr ""
+"빨간 동전 수수께끼 1"
+
+#: common/scenarioname:11 common/scenarioname:61 common/scenarioname:71
+msgid "md5:b9ff084b8974e3d534b6fb48bab96d95"
+msgstr ""
+"빨간 동전 수수께끼 2"
+
+#: common/scenarioname:12
+msgid "md5:0a1435c60422514d7ffda017ac48b71d"
+msgstr ""
+"모래꽃 모래성의 비밀"
+
+#: common/scenarioname:13
+msgid "md5:4d13a235b23600337f0af5717b6536ad"
+msgstr ""
+"거울 소동! 기울여서 쾅!"
+
+#: common/scenarioname:14
+msgid "md5:1e8ca805a1f8576c05d19247d671ea23"
+msgstr ""
+"꽃충이 출현! 전속력으로!"
+
+#: common/scenarioname:15
+msgid "md5:3b92c6a87b7b0da6e99caa778fbbc215"
+msgstr ""
+"모래새의 탄생"
+
+#: common/scenarioname:16
+msgid "md5:58d84f87e50e4be8aab3ac72b9192b82"
+msgstr ""
+"몬테맨의 모래밭 달리기"
+
+#: common/scenarioname:17
+msgid "md5:99ce33dc6cf5d5def54a4fa0082c6a78"
+msgstr ""
+"산호초의 빨간 동전"
+
+#: common/scenarioname:18
+msgid "md5:ff34e1c140b59d9d69fdd35d612c6a97"
+msgstr ""
+"섀도 마리오다! 쫓아라!"
+
+#: common/scenarioname:19
+msgid "md5:1c32727f1c8bc6f2439965e36703e68e"
+msgstr ""
+"수박 축제"
+
+#: common/scenarioname:20 common/scenarioname:30 common/scenarioname:40
+msgid "md5:2c4556992a8dd56f306caa9304da424e"
+msgstr ""
+"빨간 동전 수수께끼"
+
+#: common/scenarioname:22
+msgid "md5:2757575eae205e09c068d187c5f9609c"
+msgstr ""
+"폭포의 마개를 뽑아라"
+
+#: common/scenarioname:23
+msgid "md5:c17ddfd9b9bd8333d3a6c52ecb742098"
+msgstr ""
+"함정 유적의 보스"
+
+#: common/scenarioname:24
+msgid "md5:a6c367104bffca1cc9091d5fed8dd1ae"
+msgstr ""
+"병 속의 빨간 동전"
+
+#: common/scenarioname:25
+msgid "md5:d0e120943735dfcce03b18b2bc2aa15c"
+msgstr ""
+"대왕장어의 치과 의사"
+
+#: common/scenarioname:26
+msgid "md5:8d1968ce6e9d24e4d9d9e18b2a8efdd4"
+msgstr ""
+"몬테맨의 바다 수영"
+
+#: common/scenarioname:27
+msgid "md5:b4862d2f0605ce248e0ad28b2a9a5213"
+msgstr ""
+"조개의 비밀"
+
+#: common/scenarioname:28
+msgid "md5:25c66a3a681e457be89963f3d5d4b36b"
+msgstr ""
+"거기 서라, 섀도 마리오!"
+
+#: common/scenarioname:29
+msgid "md5:b62fe02cf4136500cc7c23ce187cdca0"
+msgstr ""
+"빨간 동전 물고기"
+
+#: common/scenarioname:32
+msgid "md5:2fdab52fa7ce9e339873cbf5c078efa2"
+msgstr ""
+"풀려난 새끼 멍멍이"
+
+#: common/scenarioname:33
+msgid "md5:dc2a271fbe40d0c0d0c4ffa5043ec883"
+msgstr ""
+"몬테맨의 아찔한 등반"
+
+#: common/scenarioname:34
+msgid "md5:e84a1d0154076c631b1453c32bf2d716"
+msgstr ""
+"끈적끈적 불지옥"
+
+#: common/scenarioname:35
+msgid "md5:f5bc470cbcf90d5c1228b5e604c40ca5"
+msgstr ""
+"멍멍이의 목욕"
+
+#: common/scenarioname:36
+msgid "md5:6541c8abd4d1c11ed686000e24ce4a7f"
+msgstr ""
+"마을 뒷면의 비밀"
+
+#: common/scenarioname:37
+msgid "md5:1f1fd21b15b66ac3f098a48537f12887"
+msgstr ""
+"피안타들을 구하라"
+
+#: common/scenarioname:38
+msgid "md5:6ac2427fdfa9e23b6c14d2d2851a7cef"
+msgstr ""
+"날뛰는 섀도 마리오"
+
+#: common/scenarioname:39
+msgid "md5:3def526e90a1cf887f1852e5a7dab321"
+msgstr ""
+"솜털 축제 동전 찾기"
+
+#: common/scenarioname:42
+msgid "md5:d4e4da4ccafa332b25c7c9d7418c0a72"
+msgstr ""
+"메카쿠파 등장!"
+
+#: common/scenarioname:43
+msgid "md5:ace1e14e67bc7000e9da2b3838b816a6"
+msgstr ""
+"해변 대포의 비밀"
+
+#: common/scenarioname:44
+msgid "md5:975afb3685075db69dd26445fc73e388"
+msgstr ""
+"해적선의 빨간 동전"
+
+#: common/scenarioname:45
+msgid "md5:3a75f00191168d1673a5ea51f6936624"
+msgstr ""
+"시든 해바라기들"
+
+#: common/scenarioname:46
+msgid "md5:0eeeaa9cb45e8af98fbb63698a40822f"
+msgstr ""
+"폭주하는 대관람차"
+
+#: common/scenarioname:47
+msgid "md5:305225e7486aa3772b5e28b92ebf04b4"
+msgstr ""
+"요시 회전목마의 비밀"
+
+#: common/scenarioname:48
+msgid "md5:a2751956224fb144190ed70e976f4cf3"
+msgstr ""
+"놀이공원의 섀도 마리오"
+
+#: common/scenarioname:49
+msgid "md5:e4727884336e4ff37ec91587fb39abc5"
+msgstr ""
+"롤러코스터 풍선"
+
+#: common/scenarioname:51
+msgid "md5:e22d036c96a05212399eb8c4523081ae"
+msgstr ""
+"빨간 동전 수수께끼 2\n"
+
+#: common/scenarioname:52
+msgid "md5:ad2e736c80a71b3a15f5f4166c265952"
+msgstr ""
+"대왕징오징오의 탈출"
+
+#: common/scenarioname:53
+msgid "md5:010914dc6ddb6c72c48b039eac69de60"
+msgstr ""
+"징오징오 서핑 사파리"
+
+#: common/scenarioname:54
+msgid "md5:a0501f588fcb9e41813945b0f70464a6"
+msgstr ""
+"우리에 갇힌 샤인"
+
+#: common/scenarioname:55
+msgid "md5:94359b0c10e82abca882a2d1230bc971"
+msgstr ""
+"리코 타워의 비밀"
+
+#: common/scenarioname:56
+msgid "md5:fa7df0cbaf5aff1b3b19775c01417b85"
+msgstr ""
+"대왕징오징오의 귀환"
+
+#: common/scenarioname:57
+msgid "md5:2fd9bb7796ab03ca5e0765fe74bbe0c1"
+msgstr ""
+"물 위의 빨간 동전"
+
+#: common/scenarioname:58
+msgid "md5:8cae3eb212595f06d946a9a9d63e3da1"
+msgstr ""
+"다시 나타난 섀도 마리오"
+
+#: common/scenarioname:59
+msgid "md5:00484c0a43663278cbd8d85f33e17ab6"
+msgstr ""
+"요시의 과일 모험"
+
+#: common/scenarioname:62
+msgid "md5:13a5503e0a4bcba71df74f35ea2e5982"
+msgstr ""
+"만타 폭풍"
+
+#: common/scenarioname:63
+msgid "md5:c61ad28191612399b74aa0a5295db0a4"
+msgstr ""
+"호텔 로비의 비밀"
+
+#: common/scenarioname:64
+msgid "md5:0cb51906f065818b1b59f48a99b1b117"
+msgstr ""
+"신비한 호텔 델피노"
+
+#: common/scenarioname:65
+msgid "md5:cf3ba275c50168263e91aed51c38237d"
+msgstr ""
+"카지노 델피노의 비밀"
+
+#: common/scenarioname:66
+msgid "md5:e03841f66f9800bf831c2b54811e2d6c"
+msgstr ""
+"지하의 킹부끄"
+
+#: common/scenarioname:67
+msgid "md5:b87fbf10ff86554a7fc252581e6bcbf8"
+msgstr ""
+"시레나 해변 대청소"
+
+#: common/scenarioname:68
+msgid "md5:0229aa540768f085c0f904a85deae91a"
+msgstr ""
+"섀도 마리오 체크인"
+
+#: common/scenarioname:69
+msgid "md5:101df90930395438f3151406b12eb189"
+msgstr ""
+"호텔의 빨간 동전"
+
+#: common/savemessage:0 option/loadmessage:0
+msgid "md5:6e25aa27fcd893613fac13b0312fe36d"
+msgstr ""
+"손상됨"
+
+#: common/savemessage:1
+msgid "md5:fc81fbadbbcbfdf13f544b8bcdae637c"
+msgstr ""
+"슬롯 A에 사용 가능한 메모리 카드를 꽂아 주세요."
+
+#: common/savemessage:2
+msgid "md5:fb3b0f33e6954ad6b5ee4052cf40715b"
+msgstr ""
+"슬롯 A의 메모리 카드에 게임 파일을 만들까요?"
+
+#: common/savemessage:3
+msgid "md5:275f5ed2d00d42ea6a917e33e99fb5a2"
+msgstr ""
+"데이터가 손상되었습니다. 삭제할까요?"
+
+#: common/savemessage:4
+msgid "md5:02db90a5523c6c93d1890313e71ac77d"
+msgstr ""
+"데이터가 손상되었습니다. 이 데이터를 삭제하고\n"
+"저장할까요?"
+
+#: common/savemessage:5 option/loadmessage:5
+msgid "md5:dfe0a52033fc641005f5f1ea4a895de4"
+msgstr ""
+"슬롯 A의 메모리 카드 데이터가 손상되어 포맷해야\n"
+"합니다. 지금 포맷할까요?"
+
+#: common/savemessage:6
+msgid "md5:a5ea3eae8d5ce33e0c067ce32ebc405f"
+msgstr ""
+"슬롯 A의 메모리 카드는 다른 지역용으로 포맷되어\n"
+"있습니다. 지금 포맷할까요?"
+
+#: common/savemessage:7 option/loadmessage:7
+msgid "md5:127442d2f9397f705cc40b72d5c325c6"
+msgstr ""
+"포맷하면 메모리 카드의 모든 파일이 지워집니다.\n"
+"괜찮습니까?"
+
+#: common/savemessage:8
+msgid "md5:48ca50bdb7ebd1ef3c100571d22a8340"
+msgstr ""
+"설명을 다시 들을래요?"
+
+#: common/savemessage:9
+msgid "md5:bbb5a232381158978f21e64a894a683a"
+msgstr ""
+"저장할까요?"
+
+#: common/savemessage:10
+msgid "md5:84973fc6df228893b34dcce9c86311f7"
+msgstr ""
+"샤인을 모두 모았습니다! 저장할까요?"
+
+#: common/savemessage:11
+msgid "md5:d65db857e3bb3e68f43e02eae149e78e"
+msgstr ""
+"파일을 만드는 중... 메모리 카드와 전원 버튼을\n"
+"만지지 마세요."
+
+#: common/savemessage:12
+msgid "md5:f330a04a59c8573b4d706640bf288941"
+msgstr ""
+"저장하지 않고 계속하려면 A 버튼을 누르세요."
+
+#: common/savemessage:13
+msgid "md5:9cf2a696593dd223167f5e0b1071653a"
+msgstr ""
+"슬롯 A의 메모리 카드가 파손되어 사용할 수\n"
+"없습니다. 다른 메모리 카드를 꽂거나, A 버튼을\n"
+"눌러 저장하지 않고 계속하세요."
+
+#: common/savemessage:14
+msgid "md5:165178e786ddebbbd13fb5b42dfb6c94"
+msgstr ""
+"저장하지 못했습니다.\n"
+"\n"
+"슬롯 A에 메모리 카드가 없습니다."
+
+#: common/savemessage:15 common/savemessage:16
+msgid "md5:bd2711633129f4083db21a0fe9de2e7e"
+msgstr ""
+"슬롯 A의 메모리 카드에 공간이 부족합니다. 슈퍼\n"
+"마리오 선샤인을 저장하려면 파일 1개와 7블록이\n"
+"필요합니다. 다른 메모리 카드를 꽂거나, A 버튼을\n"
+"눌러 저장하지 않고 계속하세요."
+
+#: common/savemessage:17
+msgid "md5:ed5a887c1d4bdcbf45ba60b8633904d7"
+msgstr ""
+"슬롯 A의 기기는 지원되지 않습니다.\n"
+
+#: common/savemessage:18
+msgid "md5:923bffd74842f9f3b462cf39953f291e"
+msgstr ""
+"저장하지 못했습니다.\n"
+"\n"
+"슬롯 A의 메모리 카드에 이 게임의 저장 파일이\n"
+"없습니다."
+
+#: common/savemessage:19
+msgid "md5:9423733661a7575387eeb949947cd458"
+msgstr ""
+"슬롯 A의 메모리 카드에 저장할 수 없습니다. 원래의\n"
+"메모리 카드를 꽂거나, A 버튼을 눌러 저장하지 않고\n"
+"계속하세요."
+
+#: common/savemessage:20
+msgid "md5:306cc0d4061b7a2540358d9449796607"
+msgstr ""
+"슬롯 A의 메모리 카드는 슈퍼 마리오 선샤인 저장\n"
+"파일과 호환되지 않습니다. 다른 메모리 카드를\n"
+"꽂거나, A 버튼을 눌러 저장하지 않고 계속하세요."
+
+#: common/savemessage:21
+msgid "md5:2feed202348c0fbb4bb884a0db4b076a"
+msgstr ""
+"\n"
+"오류... 파일을 만들지 못했습니다."
+
+#: common/savemessage:22
+msgid "md5:2fd150f11bf706ff3e4923964d8ff9f3"
+msgstr ""
+"\n"
+"오류... 포맷에 실패했습니다."
+
+#: common/savemessage:23
+msgid "md5:213a9b2bfa8fad5117f87343d20505c5"
+msgstr ""
+"저장에 실패했습니다."
+
+#: common/savemessage:24 option/loadmessage:26
+msgid "md5:56797fcab04cc5f2c636aa59d392249a"
+msgstr ""
+"포맷 중... 메모리 카드와 전원 버튼을 만지지\n"
+"마세요."
+
+#: common/savemessage:25 option/loadmessage:27
+msgid "md5:03c2e7e41ffc181a4e84080b4710e81e"
+msgstr ""
+"새 파일"
+
+#: common/savemessage:26
+msgid "md5:aac427bc44ad636d7c06a581428a967b"
+msgstr ""
+"저장 중... 메모리 카드와 전원 버튼을 만지지\n"
+"마세요."
+
+#: common/savemessage:27
+msgid "md5:dea8455cdd96f1d0f55f018497bf20fd"
+msgstr ""
+"어느 파일에 저장할까요?"
+
+#: common/savemessage:28
+msgid "md5:efeceef2eb6e378f4b566be538580d6b"
+msgstr ""
+"저장하고 계속"
+
+#: common/savemessage:29 common/savemessage:31
+msgid "md5:a0bfb8e59e6c13fc8d990781f77694fe"
+msgstr ""
+"계속"
+
+#: common/savemessage:30
+msgid "md5:1595edae4e1c59523b6228582f0d4862"
+msgstr ""
+"저장하고 종료"
+
+#: common/savemessage:32
+msgid "md5:60c1125d0ff7342238947b7f47bf3c4b"
+msgstr ""
+"타이틀 화면으로"
+
+#: common/savemessage:33 option/loadmessage:32
+msgid "md5:add32cd3d079d4b744156737aa9fa906"
+msgstr ""
+"파일을 만들었습니다."
+
+#: common/savemessage:34
+msgid "md5:b3789bf82a99768e81e4d8f9b141d8ae"
+msgstr ""
+"포맷했습니다."
+
+#: common/savemessage:35
+msgid "md5:c9a14d3f4d1404491e6ff9cbc8476c68"
+msgstr ""
+"저장했습니다. 계속할까요?"
+
+#: common/savemessage:36
+msgid "md5:c6d2800c970a83c092f3b2bb80a78a55"
+msgstr ""
+"파란 동전을 얻었다!\n"
+"\n"
+"열 개를 모아 델피노 광장의 보트 창고로 가자."
+
+#: common/savemessage:37
+msgid "md5:e3e8ead7a09558f71069d1dfa229869e"
+msgstr ""
+"호버 노즐을 얻었다!\n"
+"\n"
+"{R}을 꾹 누르면 하늘을 난다."
+
+#: common/savemessage:38
+msgid "md5:4499326ce4038a1b205bd47ad33b0c12"
+msgstr ""
+"로켓 노즐을 얻었다!\n"
+"\n"
+"{R}로 힘을 모아 발사!"
+
+#: common/savemessage:39
+msgid "md5:d8b9ee0f982e8565d223cb2bfef0c781"
+msgstr ""
+"터보 노즐을 얻었다!\n"
+"\n"
+"{R}을 꾹 누르면 씨이이잉!"
+
+#: common/savemessage:40
+msgid "md5:8d8e7c87ea093fd305d149b8024ba385"
+msgstr ""
+"요시와 친구가 되었다!\n"
+"\n"
+"{B}로 먹이를 먹이자."
+
+#: common/savemessage:41
+msgid "md5:18b32666632bd672ffca1fca3a02fea7"
+msgstr ""
+"샤인! 저장할까요?"
+
+#: option/loadmessage:1 option/loadmessage:3
+msgid "md5:54e28cf73c4149b63cb0346a3ea5371e"
+msgstr ""
+"이 데이터는 손상되었습니다. 삭제할까요?"
+
+#: option/loadmessage:2
+msgid "md5:63525f8337dc6531d6ef2662c82232c7"
+msgstr ""
+"슬롯 A의 메모리 카드에 이 게임의 파일을\n"
+"만들까요?"
+
+#: option/loadmessage:4
+msgid "md5:f348c0a38bf96801d5ebfe32cdd7613f"
+msgstr ""
+"이 데이터를 지울까요?"
+
+#: option/loadmessage:6
+msgid "md5:734e17cca0573890cf9b02ea65ae5df4"
+msgstr ""
+"슬롯 A의 메모리 카드는 다른 지역용으로\n"
+"포맷되어 있습니다. 지금 포맷할까요?"
+
+#: option/loadmessage:8
+msgid "md5:d74f422be1c86f5dcf95d0b9bae3e36c"
+msgstr ""
+"저장하지 못했습니다. 그래도 시작할까요?"
+
+#: option/loadmessage:9
+msgid "md5:5ada508f7aafce3768f4e0b5e8275707"
+msgstr ""
+"데이터를 덮어쓸까요?"
+
+#: option/loadmessage:10
+msgid "md5:e72ab854df2b86c0f18bff038e0f1f84"
+msgstr ""
+"복사 중... 메모리 카드와 전원 버튼을 만지지\n"
+"마세요."
+
+#: option/loadmessage:11
+msgid "md5:96973d3d820fb8033ad9a0b912f77e48"
+msgstr ""
+"파일을 만드는 중... 메모리 카드와 전원 버튼을\n"
+"만지지 마세요."
+
+#: option/loadmessage:12
+msgid "md5:98b880a85fe8bd68672350e401c969a4"
+msgstr ""
+"지우는 중... 메모리 카드와 전원 버튼을 만지지\n"
+"마세요."
+
+#: option/loadmessage:13
+msgid "md5:b99e96a11d7448cfddf752436fb9540c"
+msgstr ""
+"파일 관리는 메모리 카드 화면에서 할 수\n"
+"있습니다."
+
+#: option/loadmessage:14
+msgid "md5:0b2a9d2fd5df15b460e3461cd7d166fe"
+msgstr ""
+"저장하지 않고 계속하려면 아무 파일이나\n"
+"고르세요.\n"
+
+#: option/loadmessage:15
+msgid "md5:e3b283eb51eb221ee51877515067349d"
+msgstr ""
+"슬롯 A의 메모리 카드가 파손되어 사용할 수\n"
+"없습니다."
+
+#: option/loadmessage:16
+msgid "md5:b0deadbcaca07aededf55282a3a8db16"
+msgstr ""
+"슬롯 A에 메모리 카드가 없습니다."
+
+#: option/loadmessage:17 option/loadmessage:19
+msgid "md5:e0b2471967218f31832cae00e0d015e7"
+msgstr ""
+"슬롯 A의 메모리 카드에 공간이 부족합니다.\n"
+"슈퍼 마리오 선샤인을 저장하려면 파일 1개와\n"
+"7블록이 필요합니다."
+
+#: option/loadmessage:18
+msgid "md5:c84426199761092df72a9b8a994ba3cd"
+msgstr ""
+"슬롯 A의 메모리 카드에 이 게임의 저장\n"
+"파일이 없습니다."
+
+#: option/loadmessage:20
+msgid "md5:1359b51ba96dee06476bbc2219f2ff32"
+msgstr ""
+"슬롯 A의 기기는 지원되지 않습니다."
+
+#: option/loadmessage:21
+msgid "md5:52f99436d90bbc5b8f895eedb026259d"
+msgstr ""
+"슬롯 A의 메모리 카드는 슈퍼 마리오 선샤인과\n"
+"호환되지 않습니다."
+
+#: option/loadmessage:22 option/loadmessage:23 option/loadmessage:24 option/loadmessage:25
+msgid "md5:383f2aae2cd8bfbb5790037418422ab0"
+msgstr ""
+"슬롯 A의 메모리 카드가 파손되어 사용할 수\n"
+"없습니다."
+
+#: option/loadmessage:28
+msgid "md5:726ad02cd4fbd9ef1ee8c81382526e86"
+msgstr ""
+"저장 중... 메모리 카드와 전원 버튼을 만지지\n"
+"마세요."
+
+#: option/loadmessage:29
+msgid "md5:02001aa846fecca50d5f8ce5e5e69e66"
+msgstr ""
+"데이터를 고르세요."
+
+#: option/loadmessage:30
+msgid "md5:a32026d30a10b1ec2616e01653d47f84"
+msgstr ""
+"이 데이터를 어디로 복사할까요?"
+
+#: option/loadmessage:31
+msgid "md5:4dbc980bcf8712ef24763968e49bf852"
+msgstr ""
+"복사했습니다."
+
+#: option/loadmessage:33
+msgid "md5:7cc2edc825ecc9345007ca228633fd8c"
+msgstr ""
+"지웠습니다."
+
+#: option/loadmessage:34
+msgid "md5:cc404de1d99ce806cd69fe28904ce33d"
+msgstr ""
+"포맷을 마쳤습니다."
+
+#: guide/guidemess:0
+msgid "md5:721ced2bd60f2900730967313f3e39da"
+msgstr ""
+"델피노 광장 앞바다의 작은 섬들\n"
+"위에 만든 소박한 비행장.\n"
+"본섬까지는 작은 배로 오간다."
+
+#: guide/guidemess:1
+msgid "md5:cc9d59243c6019fc3c86b0461697ac82"
+msgstr ""
+"관광객이 페리에서 내리는\n"
+"델피노섬 최대의 도시. 샤인\n"
+"게이트와 대형 피안타 동상이\n"
+"볼거리다."
+
+#: guide/guidemess:2
+msgid "md5:7e1cb2db70cbbe8aaf922d8fec7aa8ee"
+msgstr ""
+"코로나산 기슭에 자리한 푸르른\n"
+"별장 마을. 이름난 풍차들이\n"
+"부드러운 바닷바람에 한가로이\n"
+"돈다."
+
+#: guide/guidemess:3
+msgid "md5:3d243a9075730c94def64090507a86ec"
+msgstr ""
+"델피노섬의 항구 도시. 크고 작은\n"
+"배와 관광객으로 북적인다.\n"
+"어시장에는 이 일대에서 가장\n"
+"신선한 해산물이 있다."
+
+#: guide/guidemess:4
+msgid "md5:554a73cd3c5e23f47dac7ea63ddcae97"
+msgstr ""
+"새파란 하늘 아래 펼쳐진 섬에서\n"
+"가장 큰 해변. 헤엄치고, 유명한\n"
+"스무디를 마시고, 샤인 타워의\n"
+"빛을 즐겨 보자.\n"
+
+#: guide/guidemess:5
+msgid "md5:39a70ead3ba50902f1b30ea75f368cb3"
+msgstr ""
+"롤러코스터부터 조개 컵까지 없는\n"
+"게 없는 놀이공원. 대관람차에서\n"
+"보는 경치가 일품이다."
+
+#: guide/guidemess:6
+msgid "md5:9f94e8b23c57202a33889ef780086ba7"
+msgstr ""
+"잔잔한 파도 소리와 함께하는\n"
+"눈부신 노을, 별빛 아래의\n"
+"낭만적인 저녁. 별 네 개짜리\n"
+"호텔 델피노에 모두 있다."
+
+#: guide/guidemess:7
+msgid "md5:935263bee0aa0d7c5b0df409e9a2c59d"
+msgstr ""
+"피안타족의 옛 터전. 사나운\n"
+"짐승을 피해 거대한 나무 위에\n"
+"지었다. 마을 아래에는 커다란\n"
+"버섯이 자란다."
+
+#: guide/guidemess:8
+msgid "md5:69407a8e2b35309a7c0a9f4e8d7c48a7"
+msgstr ""
+"노키족의 고향은 가파른 절벽과\n"
+"바다 밑. 거대한 폭포와 우뚝\n"
+"솟은 세 탑에는 신비한 역사가\n"
+"서려 있다."
+
+#: guide/guidemess:9
+msgid "md5:b6ff331413287d1086a63fde1a80814c"
+msgstr ""
+"산기슭의 온천은 피로를 풀기에\n"
+"그만이지만, 광장으로 이어진 용암\n"
+"동굴은 안전을 위해 출입이\n"
+"금지되어 있다."
+
+#: guide/guidemess:10
+msgid "md5:6e4fe6b06fd3bc53932561aeddbd5340"
+msgstr ""
+"델피노섬이 떠받드는 상징.\n"
+"평소에는 샤인 게이트에 모이며,\n"
+"그 힘을 합쳐 섬을 지탱한다."
+
+#: guide/guidemess:11
+msgid "md5:32ac8a55dc240a38bc773468a5a3d10a"
+msgstr ""
+"힘세고 사교적이며 호기심 많은\n"
+"산사람들. 머리 위의 나무가 섬의\n"
+"더위를 식혀 준다."
+
+#: guide/guidemess:12
+msgid "md5:4cc560b18e278f773330ae91bc1ad48f"
+msgstr ""
+"산호초에 살던 시절을 떠올리게\n"
+"하는 화려한 조개를 몸에 걸친다.\n"
+"수줍음이 많지만 아주 영리하다."
+
+#: guide/guidemess:13
+msgid "md5:f9fb9ab1bf07c4a7da4895e8d9f9d73b"
+msgstr ""
+"델피노 비행장"
+
+#: guide/guidemess:14
+msgid "md5:c8546a85ed772aeadcea63924ffb78a4"
+msgstr ""
+"델피노 광장"
+
+#: guide/guidemess:15
+msgid "md5:335bd892c1cfb582df1aa426caa7b8fc"
+msgstr ""
+"비앙코 언덕"
+
+#: guide/guidemess:16
+msgid "md5:347ad321a32ad5e363a4b3e713f17470"
+msgstr ""
+"리코 항구"
+
+#: guide/guidemess:17
+msgid "md5:ae667142ef4debc588f83580157a26a2"
+msgstr ""
+"젤라토 해변"
+
+#: guide/guidemess:18
+msgid "md5:6f1d0654b37cadc11a2eabf3618c30d9"
+msgstr ""
+"핀나 파크"
+
+#: guide/guidemess:19
+msgid "md5:1fc383c29ee2e2cd5fcddf9dbc571142"
+msgstr ""
+"시레나 해변"
+
+#: guide/guidemess:20
+msgid "md5:fb6ce2c36a7cf1cfcde99d3d270ea21e"
+msgstr ""
+"피안타 마을"
+
+#: guide/guidemess:21
+msgid "md5:9fb469d5153560f490934ac77dc4e253"
+msgstr ""
+"노키만"
+
+#: guide/guidemess:22
+msgid "md5:d47c0ba963d52febf9f6acb2e27625c0"
+msgstr ""
+"코로나산"
+
+#: guide/guidemess:23
+msgid "md5:22e1d1b650a11248f43d8edc4de41241"
+msgstr ""
+"힘의 근원: 샤인"
+
+#: guide/guidemess:24
+msgid "md5:22f8e543e4b971f0f2010e66caeb82e7"
+msgstr ""
+"피안타: 산의 민족"
+
+#: guide/guidemess:25
+msgid "md5:48d681249e2ebaeefb21d16f438a8134"
+msgstr ""
+"노키: 바다의 민족"
+
+#: subtitle/bath:0
+msgid "md5:d4f7ffd95870d2b348b4b20cd4840233"
+msgstr ""
+"크하하하! 물이 참 좋구나, 그렇지, 주니어?\n"
+
+#: subtitle/bath:1
+msgid "md5:37215ef678303c36841c07e5437ea6db"
+msgstr ""
+"네, 아빠!\n"
+
+#: subtitle/bath:2
+msgid "md5:8572ba156ea72f39a6504a2a0a06c990"
+msgstr ""
+"엄마 피치도 들어와요!"
+
+#: subtitle/bath:3
+msgid "md5:21873ec0903368acf4d2a053530a35bc"
+msgstr ""
+"저기...\n"
+
+#: subtitle/bath:4
+msgid "md5:8b93ffa77cc0c0d507ee4e790ae75edb"
+msgstr ""
+"사양할게요."
+
+#: subtitle/bath:5 subtitle/bath:7
+msgid "md5:e2f49311e84b59b6aa0ac07e8655ffa5"
+msgstr ""
+"마리오!"
+
+#: subtitle/bath:6
+msgid "md5:65fa08cc640b99f404f31256eedc6e0c"
+msgstr ""
+"또 너냐?! 포기를 모르는 녀석이군!"
+
+#: subtitle/bath:8
+msgid "md5:2aa89a95c9490167991a6e8b21944422"
+msgstr ""
+"감히 우리 가족 휴가를 방해하다니?!"
+
+#: subtitle/entrance:0
+msgid "md5:44f1a6f00f781a4ce2f5c5db4721dd0f"
+msgstr ""
+"우와, 저것 좀 봐!"
+
+#: subtitle/entrance:1
+msgid "md5:10bd653a0e228575ad0ca6db08e8b790"
+msgstr ""
+"햇살 가득한 열대의 낙원, 델피노섬에 오신 것을 환영합니다!"
+
+#: subtitle/entrance:2
+msgid "md5:82332ca5388d95bf67e3967672de5d82"
+msgstr ""
+"아름다운 우리의 고향에서 여러분을 맞이하게 되어 정말 기쁩니다!"
+
+#: subtitle/entrance:4
+msgid "md5:6a429f72834381a8770a0199f523a0e0"
+msgstr ""
+"놀라운 자연 속에서 즐기는\n"
+
+#: subtitle/entrance:5
+msgid "md5:d27625b16fdc326df94125dbd7b223fe"
+msgstr ""
+"세계 최고의 휴양 시설과 환상적인 놀이공원,\n"
+"\n"
+
+#: subtitle/entrance:6
+msgid "md5:fe91a7cfae5e30f799c7ba685bf87769"
+msgstr ""
+"그리고 싱싱한 해산물!"
+
+#: subtitle/entrance:7
+msgid "md5:9343f788885a8af06f359027c39ae632"
+msgstr ""
+"이 모든 것이 델피노섬에서 여러분을 기다립니다!\n"
+"\n"
+
+#: subtitle/entrance:8
+msgid "md5:7aac836d63474a63d7bb5cac4bd646c8"
+msgstr ""
+"편히 쉬며 몸과 마음을 새롭게 하세요."
+
+#: subtitle/entrance:10
+msgid "md5:98517d39eed367cfd75235d2d6e0dc63"
+msgstr ""
+"마리오...!?"
+
+#: subtitle/entrance:11
+msgid "md5:40e64891665b93dec63b188ae9d6e124"
+msgstr ""
+"저... 저 그림자는...?"
+
+#: subtitle/entrance:12
+msgid "md5:202a04bde343dc14140a318fe076ec67"
+msgstr ""
+"키노할아범, 보셨나요...?"
+
+#: subtitle/epilogue:0
+msgid "md5:8b95f3cb2751ff41d9a1da429252dfea"
+msgstr ""
+"마리오..."
+
+#: subtitle/epilogue:1
+msgid "md5:dff6d458f5ed66b1099793e38d364728"
+msgstr ""
+"제가... 도움이... 되었나요?\n"
+
+#: subtitle/epilogue:2
+msgid "md5:d4c6871f51f87650fa9b7d974a51d7d0"
+msgstr ""
+"마리오, 저기 봐요!"
+
+#: subtitle/epilogue:3
+msgid "md5:e454b394b5feb5c7d7cf441d78c0b05a"
+msgstr ""
+"주니어, 말하기... 어려운... 이야기가 있단다"
+
+#: subtitle/epilogue:4
+msgid "md5:7d444c75f376acf29a33eca5a42af763"
+msgstr ""
+"피치공주는..."
+
+#: subtitle/epilogue:5
+msgid "md5:d156dd903b817653f2421b4d92e45930"
+msgstr ""
+"진짜 엄마가 아니라는 거 알아요..."
+
+#: subtitle/epilogue:6
+msgid "md5:e44828106068cc7eca62cd16bd65ff46"
+msgstr ""
+"언젠가... 더 크면..."
+
+#: subtitle/epilogue:7
+msgid "md5:461c1e18ebc9f4a3b66afbe8a1b7c1b7"
+msgstr ""
+"마리오랑 또 싸우고 싶어요!"
+
+#: subtitle/epilogue:8
+msgid "md5:d74dcc5f4211afe91491f2bdc19a7e54"
+msgstr ""
+"과연 내 아들이다! 말 한번 잘했다!"
+
+#: subtitle/epilogue:9
+msgid "md5:325c0183e42b77f07ada896d64d2a925"
+msgstr ""
+"쿠파 왕가는 여전히 강하다!"
+
+#: subtitle/epilogue:10
+msgid "md5:cdf099b1fcc38704dc08f249814272f0"
+msgstr ""
+"하지만 지금은... 잠깐 쉬자꾸나.\n"
+
+#: subtitle/epilogue:11
+msgid "md5:5027a69bff031ee73a9acef2b4780798"
+msgstr ""
+"이제 진짜 휴가 시작이에요!\n"
+
+#: subtitle/kagemario:0
+msgid "md5:2428af6ced5eb355e030624d5ee6d9cc"
+msgstr ""
+"공주님, 보세요! 동상 머리 위를!"
+
+#: subtitle/kagemario:2
+msgid "md5:2bc6c8be5fe4adbbf174376fb8075170"
+msgstr ""
+"...네?\n"
+
+#: subtitle/kagemario:3
+msgid "md5:3f1fb55c588ff1a9836e4d3164548ba2"
+msgstr ""
+"...마리오?"
+
+#: subtitle/kuppajr:0 subtitle/stolenpeach:0
+msgid "md5:4078e8c5ef63650c70a8913ef0723425"
+msgstr ""
+"마리오!!\n"
+
+#: subtitle/kuppajr:1
+msgid "md5:a790747059453f3327b693382de7eb67"
+msgstr ""
+"앗!"
+
+#: subtitle/kuppajr:2
+msgid "md5:eb3c4d2120b9b323edefc099f76e9fb4"
+msgstr ""
+"우리 엄마 건드리지 마, 이 나쁜 놈아!"
+
+#: subtitle/kuppajr:3
+msgid "md5:dbaee5012d2bf78def03f3b4e093f69d"
+msgstr ""
+"피치 엄마를 데려가게 두지 않을 거야!"
+
+#: subtitle/kuppajr:4
+msgid "md5:514bf101c02f6c472948d287c3dfc3ec"
+msgstr ""
+"엄마?\n"
+"\n"
+
+#: subtitle/kuppajr:5
+msgid "md5:458bee530fc41cc7982c52f9fa7ab90b"
+msgstr ""
+"피치 엄마?"
+
+#: subtitle/kuppajr:6
+msgid "md5:e1e30967bc836ab8588bf722c9e8b99b"
+msgstr ""
+"내가... 네 엄마라고?\n"
+
+#: subtitle/kuppajr:7
+msgid "md5:077efb76045949a4d10b4230bd2ced8c"
+msgstr ""
+"응, 아빠가 다 얘기해 줬어."
+
+#: subtitle/kuppajr:8
+msgid "md5:4ba4c8eb1035cb766e3e94b354e7dde8"
+msgstr ""
+"마리오라는 나쁜 놈이 엄마를 납치했다고...\n"
+
+#: subtitle/kuppajr:9
+msgid "md5:3c84e4521dee66b4d68ff6ea582651e6"
+msgstr ""
+"그럼 네가 쿠파의 아들..."
+
+#: subtitle/kuppajr:10
+msgid "md5:611df539856af698bd05937222e06c0e"
+msgstr ""
+"그래서 엄마를 구하러 온 거야!"
+
+#: subtitle/kuppajr:11
+msgid "md5:66c779f705742eec968a110c9b9d1d7d"
+msgstr ""
+"그럼 그 낙서들은..."
+
+#: subtitle/kuppajr:12
+msgid "md5:ae3e9c5776bac548266ffcf3419664d3"
+msgstr ""
+"네가 한 거니?"
+
+#: subtitle/kuppajr:13
+msgid "md5:41bd61582eeca94857a4381230799424"
+msgstr ""
+"이건... 내 마법의 붓이야."
+
+#: subtitle/kuppajr:14
+msgid "md5:99f039e34e48242eccc22df73c9569e8"
+msgstr ""
+"이걸로 그리면 소원이 다 이루어져!"
+
+#: subtitle/kuppajr:15
+msgid "md5:710fdf15a63a6818441a4ea7e7ab6661"
+msgstr ""
+"하얀 가운을 입은 이상한 할아버지가 줬어...\n"
+
+#: subtitle/kuppajr:16
+msgid "md5:9e71ef94badf3a97da8d45b4c62b5172"
+msgstr ""
+"하얀 가운을 입은... 이상한 할아버지...?\n"
+
+#: subtitle/kuppajr:17
+msgid "md5:3398c19670f666a97af9317a316f1fa5"
+msgstr ""
+"그런데 왜 마리오인 척했니?\n"
+
+#: subtitle/kuppajr:19
+msgid "md5:437e485e34c50f4efcad0a386936bc99"
+msgstr ""
+"아빠가 다 말해 줬어. \"마리오는 못된 녀석이라 절대 정정당당하게\n"
+"안 싸운다!\"\n"
+
+#: subtitle/kuppajr:20
+msgid "md5:53e4d18e3865606bdff45ae807b806fc"
+msgstr ""
+"\"주니어, 머리를 써서 마리오를 이겨야 한다.\"\n"
+
+#: subtitle/kuppajr:21
+msgid "md5:6d628471e0b5193a7425c1276414d578"
+msgstr ""
+"그래서 마리오를 감옥에 보내려 했는데"
+
+#: subtitle/kuppajr:22
+msgid "md5:72effaf059ae2d13b1901cd4c9112c93"
+msgstr ""
+"가두질 않았고,"
+
+#: subtitle/kuppajr:23
+msgid "md5:a2115b6af2c00c252e5696c7bae67b4a"
+msgstr ""
+"이제 또 피치 엄마를 훔치러 온 거야!\n"
+
+#: subtitle/kuppajr:24
+msgid "md5:2105d7eafff77ebf0a1a72ecbe3ce58f"
+msgstr ""
+"이... 이 귀찮은 녀석! 그만 따라와!\n"
+
+#: subtitle/kuppajr:25
+msgid "md5:501f1a62a7a2df4f0b8cf96cbff3e0c3"
+msgstr ""
+"안 돼! 마리오!\n"
+
+#: subtitle/kuppajr:26
+msgid "md5:eb3cd166bb24df76fe2986e085fb5b44"
+msgstr ""
+"안 돼! 또 이러다니!"
+
+#: subtitle/kuppajr:27
+msgid "md5:dd176ba47a15261bf1365a0f3734174b"
+msgstr ""
+"코로나산으로 향하는 것 같습니다!\n"
+
+#: subtitle/mechakuppa:0 subtitle/openinga:0
+msgid "md5:fa692d85f08c92a585ed8b3fed7f1d52"
+msgstr ""
+"무슨 일입니까?"
+
+#: subtitle/mechakuppa:1
+msgid "md5:0dbec3e45c26bf515c101fffca9fcf08"
+msgstr ""
+"범인이 도망갔습니까?"
+
+#: subtitle/nozurua:0
+msgid "md5:8ee5e004b7b0d0b47297d8299cb65c4f"
+msgstr ""
+"기동 완료."
+
+#: subtitle/nozurua:1
+msgid "md5:868d0971e2d98527064f10d0e22eb0b6"
+msgstr ""
+"아라과학 주식회사의 제품을 구입해 주셔서 감사합니다.\n"
+"\n"
+
+#: subtitle/nozurua:3
+msgid "md5:5b7e18380ed07a371b12342e4af42ec7"
+msgstr ""
+"고객 정보 등록을 준비합니다."
+
+#: subtitle/nozurua:4
+msgid "md5:9f6998e8a3c86655d7889242eb31ee64"
+msgstr ""
+"대상 데이터를 분석하여 분류 중... 대상 확인: 마리오,"
+
+#: subtitle/nozurua:5
+msgid "md5:df81131c2d26ebf18409b0e0db7b3afb"
+msgstr ""
+"버섯 왕국 주민. 데이터 저장 완료."
+
+#: subtitle/nozurua:6
+msgid "md5:a042dbfdded0558ecae34164937c2a26"
+msgstr ""
+"저는 물을 뿌려 씻고 불을 끄는 만능 펌프, 플러드입니다.\n"
+
+#: subtitle/nozurua:7
+msgid "md5:129b41394b96fb170da5784a7b2b082e"
+msgstr ""
+"도움이 되었으면 합니다."
+
+#: subtitle/nozurua:8
+msgid "md5:01eb20b7e570ab987ebffa2147c85f03"
+msgstr ""
+"사용 설명을 시작합니다.\n"
+
+#: subtitle/nozurub:0
+msgid "md5:7f5f1107e51da6636e3b4e73272aa29b"
+msgstr ""
+"R 버튼으로 제 탱크의 물을 쏩니다."
+
+#: subtitle/nozurub:2
+msgid "md5:b037f334a78d08f61345e70ced1c5bda"
+msgstr ""
+"R 버튼을 끝까지 누르면 멈춰 서서 쏠 수 있습니다.\n"
+
+#: subtitle/nozurub:4
+msgid "md5:d87190a03112183f1aa0c67556ad41e7"
+msgstr ""
+"그때 컨트롤 스틱으로 어느 방향이든 겨눌 수 있습니다.\n"
+
+#: subtitle/nozurub:5
+msgid "md5:38884104df2d885c6c596ed643d1c2ca"
+msgstr ""
+"X 버튼을 누르면 호버 노즐로 바뀝니다."
+
+#: subtitle/nozurub:6
+msgid "md5:62b4760612c442ea22db2461b9fd6178"
+msgstr ""
+"그다음 R 버튼을 누르면 잠시 공중에 떠 있을 수 있습니다.\n"
+
+#: subtitle/nozurub:7
+msgid "md5:7e2dd58d3bb140b9a77ca0309fb173d0"
+msgstr ""
+"탱크가 비면 물을 쏠 수 없습니다."
+
+#: subtitle/nozurub:8
+msgid "md5:fb881dde167c22d34bd47c8dc2378d6c"
+msgstr ""
+"탱크를 채우려면 물에 들어가 R 버튼을 누르세요.\n"
+
+#: subtitle/nozurub:10
+msgid "md5:a219cf833345b69a0b7cbde3d1b409be"
+msgstr ""
+"설명을 마칩니다. 출발하세요!"
+
+#: subtitle/openinga:1
+msgid "md5:21fa1737e84e1372ba98181d0e2096ce"
+msgstr ""
+"이 끈적끈적한 페인트 같은 건 뭐지?"
+
+#: subtitle/openinga:2
+msgid "md5:336650e5afc670220ee6aae13fda5a35"
+msgstr ""
+"이거... 움직여!"
+
+#: subtitle/openinga:3
+msgid "md5:a7dfefabdc72a23f9b2e11bbea0b1f86"
+msgstr ""
+"자, 자, 얘들아! 그건 만지지 마라!"
+
+#: subtitle/openinga:4
+msgid "md5:70dfaf21caaaebe98e795919bf683709"
+msgstr ""
+"저, 실례합니다만..."
+
+#: subtitle/openinga:5
+msgid "md5:91d5fdc53554d7ff02093ab90a33e208"
+msgstr ""
+"이 무더위에 공주님의"
+
+#: subtitle/openinga:6
+msgid "md5:ca4b25d5b851d98ba7ae682a8e8c46a6"
+msgstr ""
+"건강이 몹시 걱정됩니다."
+
+#: subtitle/openinga:7
+msgid "md5:ff40ee61399300e12ae6ff4277c0614b"
+msgstr ""
+"마리오 님, 부디"
+
+#: subtitle/openinga:8
+msgid "md5:22bba656208b1165b73d2b194be1a776"
+msgstr ""
+"저쪽 물가로 건너가 도움을 청해 주십시오.\n"
+"\n"
+
+#: subtitle/openingba:0
+msgid "md5:5ff7c38782a1c4937dbe631809fd6020"
+msgstr ""
+"훌륭해요, 마리오!"
+
+#: subtitle/openingba:1
+msgid "md5:efafcf980b2aa6f22784336599c562bf"
+msgstr ""
+"흠, 참 별난 장치로군요...\n"
+"\n"
+
+#: subtitle/openingba:2
+msgid "md5:f3d9086bf1c562d73f9a26248cd35cd6"
+msgstr ""
+"펌프 같은 것일까요?"
+
+#: subtitle/openingba:3
+msgid "md5:91ebd733dad76d15d5b39937cc2bb672"
+msgstr ""
+"저는 플러드입니다. 만나서 반갑습니다.\n"
+
+#: subtitle/openingba:4
+msgid "md5:5104ee4becf74d4ec6b29eb853c87843"
+msgstr ""
+"어, 누가 온다!\n"
+
+#: subtitle/openingba:5
+msgid "md5:32886d67fcf3f0d6584f460d7be39645"
+msgstr ""
+"지금부터 재판을 시작합니다!\n"
+
+#: subtitle/openingba:6
+msgid "md5:3664377dfccce807a16b526c5df97c19"
+msgstr ""
+"다들 아시다시피, 누군가가 몰지각하게도"
+
+#: subtitle/openingba:7
+msgid "md5:d570ccdce4f262fb664da36e23d240ed"
+msgstr ""
+"페인트 같은 물질로 아름다운 델피노섬을 더럽히고 있습니다."
+
+#: subtitle/openingba:8
+msgid "md5:707e2523735e47e6843a3ba529eb8f33"
+msgstr ""
+"피고는 우리의 아름다운 고향을 더럽히고\n"
+
+#: subtitle/openingba:9
+msgid "md5:1e5a20b98d4bca484cfa93ebebdb806f"
+msgstr ""
+"우리의 생활까지 위협한 혐의를 받고 있습니다.\n"
+
+#: subtitle/openingba:10
+msgid "md5:a69fe1e2f912faff67b717c320ea843c"
+msgstr ""
+"지금 벌어지는 일을 모르는 이가 있겠습니까?\n"
+
+#: subtitle/openingba:11
+msgid "md5:9a9d2c795e63994bfc39ce5134a0a1ed"
+msgstr ""
+"델피노 광장은 한낮인데도\n"
+
+#: subtitle/openingba:12
+msgid "md5:e22c71af768ec0a5364fdd6668f3af8e"
+msgstr ""
+"가엾은 주민들은 어둠의 장막 아래 떨고 있습니다."
+
+#: subtitle/openingba:13
+msgid "md5:8116049eaaf7e26f4555243d4bd976b3"
+msgstr ""
+"샤인 학자들은 이 어둠의 원인을 밝혀냈습니다.\n"
+"\n"
+
+#: subtitle/openingba:14
+msgid "md5:f464ac84f394692e9e896013c427dde1"
+msgstr ""
+"우리의 수호자인 샤인들이 모두\n"
+"\n"
+
+#: subtitle/openingba:15
+msgid "md5:b1e3edca281371376869dd30436d8ded"
+msgstr ""
+"샤인 게이트에서 사라졌기 때문입니다.\n"
+
+#: subtitle/openingba:17
+msgid "md5:d5d98e27eee57285456eade8d4cfd494"
+msgstr ""
+"그 이유는?"
+
+#: subtitle/openingba:18
+msgid "md5:75649299a1be77cdb15f181100add709"
+msgstr ""
+"너무나 뻔합니다.\n"
+
+#: subtitle/openingba:19
+msgid "md5:865dbf4a0cde3f7f1178cbe99b0e3c3f"
+msgstr ""
+"바로 이 끔찍한 낙서 탓입니다!"
+
+#: subtitle/openingba:20
+msgid "md5:eb433b8989b615f2205f54ac806db03e"
+msgstr ""
+"목격자의 증언으로 그린 범인의 몽타주를 보십시오.\n"
+
+#: subtitle/openingba:21
+msgid "md5:fd3ac0f2b70a1c1dc73276c19c8b3283"
+msgstr ""
+"진실은 분명합니다.\n"
+
+#: subtitle/openingba:22
+msgid "md5:30cac42dcab01e7c47a3e0d715fa76ed"
+msgstr ""
+"범인은 바로 이 자리에 있습니다. 다름 아닌 마리오입니다!\n"
+
+#: subtitle/openingba:24
+msgid "md5:fc40742e8bf231998e49b75b8467bd83"
+msgstr ""
+"이의 있습니다!\n"
+
+#: subtitle/openingba:25
+msgid "md5:cfdbbbf3d8c73c81d1fb765c85477eec"
+msgstr ""
+"기각합니다!"
+
+#: subtitle/openingba:26
+msgid "md5:ed9f008176c9d8942aa169946da5a2c7"
+msgstr ""
+"피고에게 유죄를 선고합니다!"
+
+#: subtitle/openingba:27
+msgid "md5:d9635b891e18b2c877b632e694358f34"
+msgstr ""
+"피고는 이 섬 전체를 청소할 것을 명합니다.\n"
+"\n"
+"\n"
+
+#: subtitle/openingba:28
+msgid "md5:edb5762c55cb6ee2f477f89ef2c27446"
+msgstr ""
+"피고의 못된 짓이 델피노섬에서 말끔히 사라질 때까지\n"
+
+#: subtitle/openingba:29
+msgid "md5:d2b566121f24bd37ee310750127754a5"
+msgstr ""
+"마리오는 섬을 떠날 수 없습니다!\n"
+
+#: subtitle/openingba:30
+msgid "md5:7146b9b832c0de85f1061b2477d9bf73"
+msgstr ""
+"이상, 폐정합니다."
+
+#: subtitle/openingbb:0
+msgid "md5:254faa70d853e610d87d81294a43f29f"
+msgstr ""
+"곤란한 상황인 것 같습니다, 마리오.\n"
+
+#: subtitle/openingbb:1
+msgid "md5:7f28b077a79652d05b08432ab7ef9e28"
+msgstr ""
+"데이터 분석 결과,\n"
+
+#: subtitle/openingbb:2
+msgid "md5:1284a9f48f06ad2ebd5c406b6b9e5dd8"
+msgstr ""
+"섬 주민들이 오염으로 고생하는 것은 사실입니다."
+
+#: subtitle/openingbb:4
+msgid "md5:74d49d2844a7382666bf32fa9ba84047"
+msgstr ""
+"하지만 진짜 문제는 오염 자체가 아닙니다."
+
+#: subtitle/openingbb:5
+msgid "md5:2e5d1bac19a74094b1f02cbc82b7c1da"
+msgstr ""
+"마리오, 비행장에서 이 물체를 보셨지요?"
+
+#: subtitle/openingbb:6
+msgid "md5:7a9732748244e787a7498d2377096d31"
+msgstr ""
+"이것이 샤인입니다."
+
+#: subtitle/openingbb:7
+msgid "md5:ebb5be3c0399dd28b31719d4716228c9"
+msgstr ""
+"샤인은 델피노섬의 힘의 근원입니다.\n"
+
+#: subtitle/openingbb:8
+msgid "md5:f7e958be797346e4324354b70a69377f"
+msgstr ""
+"예전에는 샤인 게이트에 많이 모여 있었습니다.\n"
+
+#: subtitle/openingbb:9
+msgid "md5:0c9d348b8769193f5d05d1db79c3cb63"
+msgstr ""
+"하지만 낙서로 섬이 오염되자"
+
+#: subtitle/openingbb:10
+msgid "md5:95d98d026ba39b82aeecd217fe5d7929"
+msgstr ""
+"대부분의 샤인이 달아났습니다. 이제 주민들의"
+
+#: subtitle/openingbb:12
+msgid "md5:a3fc5e1ecdb28110b9f89f8b4e861706"
+msgstr ""
+"평화로운 생활을 지탱할 힘이 없습니다.\n"
+
+#: subtitle/openingbb:13
+msgid "md5:df17386f8e16422705706e11549a8390"
+msgstr ""
+"참으로 안타까운 일입니다."
+
+#: subtitle/openingbb:14
+msgid "md5:d248af2fefb4637a08017f03dbc1cc34"
+msgstr ""
+"샤인을 되돌아오게 할 유일한 방법은\n"
+
+#: subtitle/openingbb:15
+msgid "md5:0291d8de85bcab3e8f56957f508715d4"
+msgstr ""
+"섬이 더 더러워지지 않게 하는 것입니다."
+
+#: subtitle/openingbb:16
+msgid "md5:c49f9ee0453754aa3e5dffed13e4bce5"
+msgstr ""
+"범인은 지금 이 순간에도 움직이고 있을 것입니다."
+
+#: subtitle/openingbb:18
+msgid "md5:51450c68e9782f2a4dc7571c21867ce9"
+msgstr ""
+"그리고 마리오, 당신은"
+
+#: subtitle/openingbb:19
+msgid "md5:12df0ead14d1672aae086cd14da2735f"
+msgstr ""
+"범인 취급을 받고 있습니다.\n"
+
+#: subtitle/openingbb:20
+msgid "md5:8a92a06b6fd7ec83f15784707aa8f090"
+msgstr ""
+"내일은 온 힘을 다해 이 상황을 해결합시다.\n"
+
+#: subtitle/openingbc:0
+msgid "md5:db19f2b1702d98533e1ef3554dd5acbb"
+msgstr ""
+"저쪽으로 곧장 가. 난장판이라 못 보고 지나칠 수가 없지, 친구!\n"
+"\n"
+
+#: subtitle/openingbc:1
+msgid "md5:22125568dc2e0aa670b2fbfbf30819a7"
+msgstr ""
+"첫 번째 일은 저 흉한 것들을 없애는 거야."
+
+#: subtitle/openingbc:2
+msgid "md5:bd508ad0ca6b00e8922ac6398554cc88"
+msgstr ""
+"명심해, 우리가 지켜보고 있다고, 친구.\n"
+"\n"
+
+#: subtitle/openingbc:3
+msgid "md5:9bf99f5ea4a654bfca38582c318b05cd"
+msgstr ""
+"농땡이 부리면 바로 알 수 있어."
+
+#: subtitle/stolenpeach:1
+msgid "md5:d4dc370c36494f491084205b04881c9c"
+msgstr ""
+"저기가 핀나섬입니다."
+
+#: subtitle/stolenpeach:2
+msgid "md5:0a048b3f4c2c28c50f5cca91c0feb88a"
+msgstr ""
+"악당의 비밀 기지는 분명 저기입니다!"
+
+#: scene/airport0:0 scene/airport1:0
+msgid "md5:fbcf6bd8e71f4a013462645ffccdca3e"
+msgstr ""
+"마리오, 조심해요! 불길한 예감이\n"
+"들어요..."
+
+#: scene/airport0:1 scene/airport1:1
+msgid "md5:201378b79fe6986216e8f63cc555fb1b"
+msgstr ""
+"마리오 님! A 버튼이 중요합니다!\n"
+"그 유명한 점프를 보여 주십시오!"
+
+#: scene/airport0:2 scene/airport1:2
+msgid "md5:bf8b3d5d24c3bf97ba8d6a55e52a195a"
+msgstr ""
+"으, 마리오! 온통... 끈적끈적해요."
+
+#: scene/airport0:3 scene/airport1:3
+msgid "md5:d0d908b8904a52a7d634ae9c89285a85"
+msgstr ""
+"이 끈적이는 건 아래 어딘가에서\n"
+"나오는 것 같아. 아주 미끄러우니\n"
+"발밑을 조심해."
+
+#: scene/airport0:4 scene/airport1:4
+msgid "md5:220e35284b2559768d851336fa5e48fb"
+msgstr ""
+"여기까지 왔는데, 이것 좀 봐요! 다\n"
+"망쳤어요! 아... 최악이에요.\n"
+"마리오! 어서 도움을 구해 주세요!"
+
+#: scene/airport0:5 scene/airport1:5
+msgid "md5:a1d46da34b103db881573668fc1e6a45"
+msgstr ""
+"저 진흙은 위험해 보여! 나라면 안\n"
+"만질 거야, 마리오. 몸에 묻으면\n"
+"물에 들어가거나 스핀 점프를 해!\n"
+"스틱을 재빨리 빙글 돌리고 점프!"
+
+#: scene/airport0:6 scene/airport1:6
+msgid "md5:e115b0fbb20d41a09f22c82db74272bd"
+msgstr ""
+"걱정 마, 마리오! 공주님은 우리가\n"
+"지킬게. 어서 도움을 구해 줘!"
+
+#: scene/airport0:7 scene/airport1:7
+msgid "md5:93b89c78a083b31bc8d6ba76e81b9e7a"
+msgstr ""
+"도움? 널 도와 달라고?\n"
+"제정신이야? 도움이 필요한 건\n"
+"우리라고!\n"
+"그 물 펌프로 비행장이나 청소해,\n"
+"이... 이 녀석아!"
+
+#: scene/airport0:8 scene/airport1:8
+msgid "md5:cffcf88a12337cbb2ea778a5ccbb87bc"
+msgstr ""
+"옳은 일과 그른 일은 다른\n"
+"거라고..."
+
+#: scene/airport0:9 scene/airport1:9
+msgid "md5:7f20b2a6a09c12859976bf7483cee19c"
+msgstr ""
+"응? 우리 어디서 만난 적 있나?\n"
+"\n"
+"\n"
+"어디선가 본 것 같은데... 그것도\n"
+"최근에."
+
+#: scene/airport0:10 scene/airport1:10
+msgid "md5:ac49e483fb61e69240b96a34e7d66d8a"
+msgstr ""
+"어이, 친구! 일행을 기다리는 거야?"
+
+#: scene/airport0:11 scene/airport1:11
+msgid "md5:a8a7d40944950116ca9dbe84960a1b6d"
+msgstr ""
+"뭘 기다려? 어떻게 좀 해 봐!\n"
+"\n"
+"\n"
+"네 끈적끈적한 페인트가 내 친구를\n"
+"완전히 뒤덮었다고!!!"
+
+#: scene/airport0:12 scene/airport0:25 scene/airport1:12 scene/airport1:25
+msgid "md5:3a7cb9b4c1ebee2ac2cb386d66ca99c7"
+msgstr ""
+"델피노섬에 오신 것을 환영합니다!\n"
+"\n"
+"\n"
+"자, 무료 관광 지도를 받으세요! Z\n"
+"버튼을 누르면 지도를 볼 수\n"
+"있습니다."
+
+#: scene/airport0:13 scene/airport1:13
+msgid "md5:68534f8c10365b9ed2687d1ee50d5c54"
+msgstr ""
+"눈부시다... 저게 뭘까?"
+
+#: scene/airport0:14 scene/airport1:14
+msgid "md5:2e364f855b78eee715642960aae16e1d"
+msgstr ""
+"저 반짝이는 것... 별은 아닌데.\n"
+"뭘까?"
+
+#: scene/airport0:15 scene/airport1:15
+msgid "md5:88da24a6d2b6e3f51d05a54e66fbefce"
+msgstr ""
+"우와! 끈적이에서 반짝반짝이가\n"
+"나왔다!"
+
+#: scene/airport0:16 scene/airport1:16
+msgid "md5:9b3090df8ee977fb5006e69ed2bc4067"
+msgstr ""
+"진흙에서 반짝반짝이가 나왔다!"
+
+#: scene/airport0:17 scene/airport1:17
+msgid "md5:c0f6ed757be4e74731d6fb19b7a14d84"
+msgstr ""
+"반짝이다! 지지에서 나왔다!"
+
+#: scene/airport0:18 scene/airport1:18
+msgid "md5:4cf5cfb48d05d4e63a089f92f4cb92fb"
+msgstr ""
+"와! 진흙에서 반짝이가 나왔다!"
+
+#: scene/airport0:19 scene/airport1:19
+msgid "md5:a0da786253d69f18c343c7feb14c723d"
+msgstr ""
+"질척이에서 빛나는 게 나왔다!"
+
+#: scene/airport0:20 scene/airport1:20
+msgid "md5:8aa56ce9c353bc1bb256e7a44af87818"
+msgstr ""
+"우와아! 샤인이다!\n"
+"\n"
+"\n"
+"그 괴물이 숨기고 있었던 거야?"
+
+#: scene/airport0:21 scene/airport1:21
+msgid "md5:3e6d051ee57778e1286100a6f821ae00"
+msgstr ""
+"아! 샤인이다!"
+
+#: scene/airport0:22 scene/airport1:22
+msgid "md5:ed9b57c3808ab72381561943e8853679"
+msgstr ""
+"이제 생각났다! 넌... 넌...\n"
+"\n"
+"\n"
+"아, 아니다. 됐어."
+
+#: scene/airport0:23 scene/airport1:23
+msgid "md5:3724bd392a7f0f89bbea6c881be56608"
+msgstr ""
+"응? 저기 있는 거 샤인이야? 좀\n"
+"이상한데..."
+
+#: scene/airport0:24 scene/airport1:24
+msgid "md5:12df94acd0bb985a4abc8bdb6548e034"
+msgstr ""
+"와! 샤인이다!"
+
+#: scene/bianco0:0
+msgid "md5:3a74234f7a9edfdfc35c3657224cf75c"
+msgstr ""
+"응? 또 왔어?\n"
+"\n"
+"\n"
+"지난번엔 엄청 급해 보이던데."
+
+#: scene/bianco0:1
+msgid "md5:213575e743f1c5761593e30ef57e4b65"
+msgstr ""
+"무슨 일이야?\n"
+"\n"
+"\n"
+"방금 커다란 붓을 들고 뛰어가지\n"
+"않았어? 이번엔 등에 무거운 기계를\n"
+"메고... 이상하네..."
+
+#: scene/bianco0:2
+msgid "md5:e883413af5c0ed57dc1c2bd880d17057"
+msgstr ""
+"풍차는 바람으로 도는 큰 바퀴고,\n"
+"물레방아는 물로 도는 큰 바퀴지.\n"
+"\n"
+"둘 다 물을 듬뿍 뿌려 주면 더 빨리\n"
+"돈다고!"
+
+#: scene/bianco0:3
+msgid "md5:030dfb03cf02a0b582395bdd0c30cb45"
+msgstr ""
+"좋은 물통을 메고 있구먼, 젊은이!\n"
+"꽃에 물 좀 주지 않겠나? 목이\n"
+"많이 말랐을 게야!"
+
+#: scene/bianco0:4
+msgid "md5:d92757c6543c642bcbb162158c62edc1"
+msgstr ""
+"여기 길은 {color:4}큰 풍차{color:0}로 이어져. 진흙\n"
+"때문에 위험해서 문을 닫았지.\n"
+"\n"
+"저 앞 물레방아 쪽으로는 지나갈 수\n"
+"있을지도 몰라."
+
+#: scene/bianco0:5
+msgid "md5:30c67994343146ac3e933d8ba77862c6"
+msgstr ""
+"{close}너! 온 마을에 낙서한 놈이지! 다른\n"
+"사람은 속여도 난 못 속여!\n"
+"\n"
+"얼른 가서 저 난장판을 치워, 이\n"
+"콧수염 녀석아!{speed:50} {speed:0}"
+
+#: scene/bianco0:6
+msgid "md5:bd8e578f701c3ae4074a6df355fff805"
+msgstr ""
+"밧줄에 올라가 볼래? 쉬워! 겁낼\n"
+"거 없어! 올라가서 통통 뛰어 봐.\n"
+"괜찮을 거야."
+
+#: scene/bianco0:7
+msgid "md5:b3b124b8a4738ac10fb53c979cd10291"
+msgstr ""
+"여기부터는 정말 위험해! 장난치면\n"
+"안 돼!"
+
+#: scene/bianco0:8
+msgid "md5:e4f131d16f402a30b1f1e782a4557387"
+msgstr ""
+"{close}우리 마누라가 나보다 사람을 더\n"
+"멀리 던진다면 믿겠어? 후우르갸아!{speed:50}\n"
+"{speed:0}"
+
+#: scene/bianco0:9
+msgid "md5:3a266e9b7b333fc362e02d3ea1b51f84"
+msgstr ""
+"뭐야!? 누구야!? 여기서 뭐 하는\n"
+"거야? 너무 앞서가는 거 아니야?\n"
+"\n"
+"여기 오기 전에 할 일이 있을\n"
+"텐데?"
+
+#: scene/bianco0:10
+msgid "md5:e14eb27f619e778f822245f33e486bf7"
+msgstr ""
+"뭐 필요한 거 있어, 콧수염?"
+
+#: scene/bianco0:11
+msgid "md5:3d1459399a7f583171224eb839f68ed5"
+msgstr ""
+"아저씨, 누구예요?\n"
+"\n"
+"\n"
+"등에 멘 그 이상한 건 뭐예요?\n"
+"히히!"
+
+#: scene/bianco0:12
+msgid "md5:a56f75b20ad8ac88f7936cf6218947e1"
+msgstr ""
+"이 앞은 너무 위험해! 아무도 못\n"
+"지나가!"
+
+#: scene/bianco0:13 scene/bianco1:13 scene/bianco2:14 scene/bianco3:14 scene/bianco4:10 scene/bianco5:14 scene/bianco6:15 scene/bianco7:14
+msgid "md5:8765720854e8a56a42b517f6e3c3e79f"
+msgstr ""
+"\n"
+"{left} {right}\n"
+"\n"
+"\n"
+"리코 핀나 항구 파크\n"
+
+#: scene/bianco1:0
+msgid "md5:eddb2fc0b7e736a7fe5fff956b189938"
+msgstr ""
+"방금 꽤 크게 흔들렸지? 저 언덕\n"
+"너머에서 무슨 일이 벌어지는\n"
+"걸까..."
+
+#: scene/bianco1:1
+msgid "md5:64c55f5f3adee0acc59798788bd2aed1"
+msgstr ""
+"그 진흙은 이제 다 없어졌을까..."
+
+#: scene/bianco1:2
+msgid "md5:54347457336ac8454a59214d6690668a"
+msgstr ""
+"진흙은 치웠는데 이번엔 큰 풍차가\n"
+"큰일이야..."
+
+#: scene/bianco1:3
+msgid "md5:9765028e3ce07cd819edf9f03fad70af"
+msgstr ""
+"평화로운 마을로 돌아가고 싶을\n"
+"뿐이야!"
+
+#: scene/bianco1:4
+msgid "md5:87a19a9264b58730e0612b200926c789"
+msgstr ""
+"저것 좀 봐!\n"
+"\n"
+"\n"
+"누가 문을 부쉈지? 절대 용납 못\n"
+"해!"
+
+#: scene/bianco1:5
+msgid "md5:a59b74cfa3acb0cec1b51ad76738a736"
+msgstr ""
+"{close}아직도 여기서 빈둥거려? 낙서는 다\n"
+"지웠어? 아니라고? 그럼 얼른 해!{speed:50}\n"
+"{speed:0}"
+
+#: scene/bianco1:6
+msgid "md5:cbec66dade83a7539cdacdd588cacf04"
+msgstr ""
+"이 강에 뛰어들면 첨벙! 가끔은\n"
+"퐁당! 하루 종일 여기 서서\n"
+"봤으니까 잘 알지."
+
+#: scene/bianco1:7
+msgid "md5:0b4857038f08b9756ba25dcebec78524"
+msgstr ""
+"기분 나쁘겠지만, 이 앞은 출입\n"
+"금지!"
+
+#: scene/bianco1:8
+msgid "md5:8d4aaa4bc38559f5381742258c8b3b2b"
+msgstr ""
+"{close}미안하지만 연습 상대가 돼\n"
+"줘야겠어. 후응갸르그라아!{speed:50} {speed:0}"
+
+#: scene/bianco1:9
+msgid "md5:7668fa572f4b9f07f6c6e8113033e982"
+msgstr ""
+"저 위에 있는 머리 큰 괴물 좀\n"
+"어떻게 해 줄래? 부탁할 사람이\n"
+"너밖에 없어. 귀찮겠지만...\n"
+"할 수 있겠어?"
+
+#: scene/bianco1:10
+msgid "md5:68bb4d983a1aeaaecd699bed734268e7"
+msgstr ""
+"어이, 콧수염 씨...\n"
+"\n"
+"\n"
+"그 멋진 물총 좀 빌려줄래?"
+
+#: scene/bianco1:11
+msgid "md5:6d4c102f5733715af7263fb9846cf413"
+msgstr ""
+"아저씨, 물놀이해서 흠뻑 젖었네요!\n"
+"하하하!"
+
+#: scene/bianco1:12
+msgid "md5:b4dfacec69ed9fc137cb72c5898862af"
+msgstr ""
+"미안하지만, 이 앞은 출입 금지!"
+
+#: scene/bianco2:0
+msgid "md5:be986b4254185a85ad8fccef6bf01cbb"
+msgstr ""
+"진흙이 싹 없어지고 다시\n"
+"깨끗해졌어! 이제 관광객만 돌아오면\n"
+"되는데..."
+
+#: scene/bianco2:1
+msgid "md5:1adfa3fd72f9ec989c8f4c5441d28ba2"
+msgstr ""
+"뭔가 이상해... 내 여자의 직감이\n"
+"경고하고 있어..."
+
+#: scene/bianco2:2
+msgid "md5:c70baa6c7e3684af7af17f2623a72a2c"
+msgstr ""
+"당신이 소문의 그 콧수염?"
+
+#: scene/bianco2:3
+msgid "md5:bec9f9e10bdeeb8ea2d6f4605f2d7c8e"
+msgstr ""
+"요즘 이 근처에 이상한 생물이 많이\n"
+"보여."
+
+#: scene/bianco2:4
+msgid "md5:5db51fb1c0bd6fa78d33a3a8cfda8d23"
+msgstr ""
+"건너편 {color:4}언덕 동굴{color:0}에서 무서운 소리가\n"
+"났어... 뭐였을까? 무서워..."
+
+#: scene/bianco2:5
+msgid "md5:e648d0e0c6f482163dfbda7eecf3fb3d"
+msgstr ""
+"{close}할 일이 그렇게 없어?!\n"
+"\n"
+"\n"
+"그럼 가서 해!!{speed:50} {speed:0}"
+
+#: scene/bianco2:6
+msgid "md5:60f4c22ae73de9297089cbecec5aeb94"
+msgstr ""
+"아까 하늘에서 끔찍한 진흙이\n"
+"떨어졌어. 더러워!"
+
+#: scene/bianco2:7
+msgid "md5:8dadb6e61b318b9b085fbac90907a58c"
+msgstr ""
+"저기... {color:4}언덕 동굴{color:0}에 대해 알아?\n"
+"{color:4}큰 풍차{color:0}로 가는 길에서 보여. 언덕을\n"
+"오르다 다리 앞에서 오른쪽을 봐.\n"
+"며칠 전에 그 입구 근처에\n"
+"있었거든... 갑자기 이상하게 생긴\n"
+"녀석이 쫓아오는 거야!\n"
+"냅다 도망쳤지! 그 녀석이 동굴 문을\n"
+"부수고 안으로 사라지는 걸 봤어.\n"
+"으악!"
+
+#: scene/bianco2:8
+msgid "md5:eb44e16316c70a55e8d78f85f144b6ad"
+msgstr ""
+"큰 풍차를 구경하러 왔는데...\n"
+"\n"
+"\n"
+"...정말이지 장관이야!"
+
+#: scene/bianco2:9
+msgid "md5:36571bccd0b68c248a05b911366022c4"
+msgstr ""
+"{close}응? 방금 던져 달라고 했지?\n"
+"흐라앙갸아!{speed:50} {speed:0}"
+
+#: scene/bianco2:10
+msgid "md5:a257e7a891c6f73877baf914df95912b"
+msgstr ""
+"저기 {color:4}언덕 동굴{color:0} 보이지?\n"
+"진흙투성이가 된 녀석이 거기서 나와\n"
+"다리 밑으로 뛰어갔어.\n"
+"뭔가 나쁜 것에 쫓긴 걸까...\n"
+"찜찜하네."
+
+#: scene/bianco2:11
+msgid "md5:fb872e544dc4db84c6197ade4dd580b1"
+msgstr ""
+"콧수염 아저씨! 웃기게 생겼다!\n"
+"...그래도 좀 멋져."
+
+#: scene/bianco2:12
+msgid "md5:ac163b2d57b94a45400e9e7011f24708"
+msgstr ""
+"옷이 젖어도 햇볕에 금방 말라! 하!"
+
+#: scene/bianco2:13
+msgid "md5:a45b3973e80762d1e772afac81777320"
+msgstr ""
+"여기는 {color:4}절벽 샘 동굴{color:0}이야.\n"
+"\n"
+"\n"
+"미안하지만 아무도 못 들어가."
+
+#: scene/bianco3:0
+msgid "md5:b0d23a4c33f4801e52b1a88ecb476315"
+msgstr ""
+"있잖아, 자꾸 찾아와 주는 사람은\n"
+"너뿐이야..."
+
+#: scene/bianco3:1
+msgid "md5:810c1c59cfa204d503a20e58970a482c"
+msgstr ""
+"걱정했는데, 이제 더 나빠질 것도\n"
+"없겠지."
+
+#: scene/bianco3:2
+msgid "md5:c06f537fc93a4e3c8257e628117c9fc8"
+msgstr ""
+"여기저기 빨간 동전이 있지?\n"
+"이상해."
+
+#: scene/bianco3:3
+msgid "md5:917d74c56621fe26e24fcb19b09eff35"
+msgstr ""
+"이유 없이 나쁜 짓을 하는 사람이\n"
+"있다니 믿을 수 없어."
+
+#: scene/bianco3:4
+msgid "md5:71ecc72c61df91ac2be3991113b3f71a"
+msgstr ""
+"난 동전보다 과일이 훨씬 좋아!\n"
+"무슨 말인지 알지?"
+
+#: scene/bianco3:5
+msgid "md5:b43a9f51174db69db32f61cfd21b0c96"
+msgstr ""
+"{close}널 한번 힘껏 던져야 하루가\n"
+"시작되는 것 같다니까!\n"
+"훙갸가가가르!!{speed:50} {speed:0}"
+
+#: scene/bianco3:6
+msgid "md5:e467ce289a1c5157e6ff68d8f0b55f66"
+msgstr ""
+"너도 높은 데 올라가는 걸\n"
+"좋아하는구나? 그 기분 알지..."
+
+#: scene/bianco3:7
+msgid "md5:33a260513c95a57843e2a90e62135d94"
+msgstr ""
+"난 혼자 있을 때 생각이 잘돼.\n"
+"\n"
+"\n"
+"예전엔 언덕 동굴에서 생각하곤\n"
+"했는데... 이젠 너무 무서워!"
+
+#: scene/bianco3:8
+msgid "md5:1ed59fcc9c945da4db5c97f8927510b0"
+msgstr ""
+"여기서 무슨 일이 있었다길래 보러\n"
+"왔는데... 볼 게 없네... 내가 빠진\n"
+"오물 말고는!"
+
+#: scene/bianco3:9
+msgid "md5:4000ec8182577d8d2bffdba7cfb4bafb"
+msgstr ""
+"{close}던져! 던져! 던져! 내가 할 줄 아는\n"
+"건 그것뿐!!\n"
+"\n"
+"요오오르그!{speed:50} {speed:0}"
+
+#: scene/bianco3:10
+msgid "md5:84e72dbc40574c5617f2d5ac6981f56b"
+msgstr ""
+"뭐야, 동전 수집가야? 멋지다!"
+
+#: scene/bianco3:11
+msgid "md5:c7f640676bf1de5d4a144bac4a07ac3c"
+msgstr ""
+"물 채운 풍선 폭탄이라고? 좋은데!"
+
+#: scene/bianco3:12
+msgid "md5:110f2d507e587792bb3087332eea012a"
+msgstr ""
+"포잉크는 물을 잔뜩 먹고 펑! 히히!"
+
+#: scene/bianco3:13
+msgid "md5:b692e977bc51812bfaf202124dc86398"
+msgstr ""
+"여기는 {color:4}절벽 샘 동굴{color:0}이야.\n"
+"\n"
+"\n"
+"이제 알지... 이 앞은 출입 금지!"
+
+#: scene/bianco4:0
+msgid "md5:9240705c7c48e3c07626da80228c4081"
+msgstr ""
+"아아! 끔찍해! 이제 다 끝난 줄\n"
+"알았는데! 저 진흙이 보기 싫어 눈도\n"
+"뜨기 싫어!"
+
+#: scene/bianco4:1
+msgid "md5:7b5664af3ea764f22c4fe7ff71f6a710"
+msgstr ""
+"그 소동이 이것 때문이었어? 온\n"
+"마을이 난리야!"
+
+#: scene/bianco4:2
+msgid "md5:326a446bd94aa0b7cdef623e5463ce1b"
+msgstr ""
+"이런! 그 괴물이 또 나타나 다\n"
+"더럽혀 놨어! 이쪽저쪽 진흙이\n"
+"날아다니고...\n"
+"마을 북쪽 높은 곳에서 잠든 것\n"
+"같아..."
+
+#: scene/bianco4:3
+msgid "md5:03279b3e995b98b3413ee9bee5ae97b6"
+msgstr ""
+"머리가 어마어마하게 큰 괴물을\n"
+"봤어! 정말 거대했다고! 그건 절대\n"
+"정상이 아니야!"
+
+#: scene/bianco4:4
+msgid "md5:b430fe51fffa064ce3557f93c51058b4"
+msgstr ""
+"봐! 저기서 머리 큰 괴물이 자는 것\n"
+"같아. 깨어나면 또 날뛸 거야! 자는\n"
+"동안 없앨 수 없을까?\n"
+"뭔가로 쾅 치기만 하면 되는데..."
+
+#: scene/bianco4:5
+msgid "md5:33395319c7880e2b3ba34e6325e65edb"
+msgstr ""
+"올려다보니 항구 쪽에서 더러운 게\n"
+"날아오더라! 그래도 숨기 좋은 곳을\n"
+"찾았어. 여기선 쉴 수 있지...\n"
+
+#: scene/bianco4:6
+msgid "md5:0a250b27ef3d64f381f5c3aa96c07cce"
+msgstr ""
+"비앙코 언덕은 참 재미난 곳이지?\n"
+"하늘에서 진흙이 떨어지고 별별\n"
+"이상한 일이 다 있어!"
+
+#: scene/bianco4:7
+msgid "md5:a38d07f9bd6116081683de441808cc82"
+msgstr ""
+"{close}눈만 봐도 원하는 걸 알지... 잘\n"
+"다녀와! 훙그라야야라르!{speed:50} {speed:0}"
+
+#: scene/bianco4:8
+msgid "md5:b0a43bb16b794e8d1c0f64886f39a85e"
+msgstr ""
+"봤어! 큰 풍차에 있던 그 머리 큰\n"
+"놈이야! 돌아왔어!"
+
+#: scene/bianco4:9
+msgid "md5:8bc564bd52b9ee86a5cd3a45147bc6fb"
+msgstr ""
+"여기는 {color:4}절벽 샘 동굴{color:0}. 꼭 말해야\n"
+"해? 이 앞은 출입 금지!"
+
+#: scene/bianco5:0
+msgid "md5:1456e06658229a34693cd406050ea52e"
+msgstr ""
+"드디어 마을에 평화가 오나\n"
+"했는데... 네가 아직 있으니 좀\n"
+"걱정이네..."
+
+#: scene/bianco5:1
+msgid "md5:177af64ead8d79b5fe8b4aa8952b29ef"
+msgstr ""
+"재난이 끊이질 않아. 네 탓이라는\n"
+"건 아니지만..."
+
+#: scene/bianco5:2
+msgid "md5:a9431c787bc95b6ed25e508bcbc0ad65"
+msgstr ""
+"한때는 조용했는데 이젠 너무\n"
+"시끌벅적해!"
+
+#: scene/bianco5:3
+msgid "md5:2347564b05e11e57b2c4d9a69ae83d5a"
+msgstr ""
+"요즘은 뭐든 엉망인 것 같지 않아?"
+
+#: scene/bianco5:4
+msgid "md5:35978c9f051d89ce77c49005529ef14e"
+msgstr ""
+"갑작스럽겠지만 잘 들어 봐! 밧줄에\n"
+"매달려 있다고 치자고... 물을 조금\n"
+"쏘면 흔들리기 시작하지?\n"
+"그걸 때맞춰 여러 번 하면...\n"
+"...밧줄을 빙빙 돌게 돼.\n"
+"정말이라니까!\n"
+"그때 물을 힘껏 쏘면... ...엄청난\n"
+"기세가 붙어서 점프할 수 있어!\n"
+"그래!\n"
+"난 그걸 슈퍼 회전 점프라고 불러!\n"
+"놀랄 만큼 멀리 날아가. 진짜\n"
+"대단해! 어떻게 아냐고는 묻지 마.\n"
+"나도 잘 모르거든..."
+
+#: scene/bianco5:5
+msgid "md5:75ec5b138182b214750dc3739b5efa21"
+msgstr ""
+"어디 가는지 말하고 다니라고 늘\n"
+"애들한테 그러는데, 말을 안 듣지!\n"
+"애들은 정말 개구쟁이라니까!\n"
+"변하질 않아!{speed:50} {speed:0}"
+
+#: scene/bianco5:6
+msgid "md5:6012085a5d14c3bbb75746b6c07d467b"
+msgstr ""
+"이젠 마을 한가운데서도 안심이 안\n"
+"돼. 그래도 혼자보다는 낫겠지."
+
+#: scene/bianco5:7
+msgid "md5:2d7388dfc09edcd3483cfb20e73663e0"
+msgstr ""
+"진흙을 자주 맞는 사람들의 모임이\n"
+"있다면... ...내가 회장이 될 수\n"
+"있을 텐데."
+
+#: scene/bianco5:8
+msgid "md5:226b4aa3611da95971923ad22fc1c87a"
+msgstr ""
+"구경하러 왔는데 아무 일도 없네.\n"
+"이제 집에 어떻게 돌아갈지 생각\n"
+"중이야..."
+
+#: scene/bianco5:9
+msgid "md5:dbc3aa079be06eefa2cbde229e2d327b"
+msgstr ""
+"{close}뭐? 또? 너 사실 이거 좋아하지!\n"
+"라아르그라아!{speed:50} {speed:0}"
+
+#: scene/bianco5:10
+msgid "md5:1ef77caa511143637a367941ed10df5b"
+msgstr ""
+"이제 여기 생활에 꽤 익숙해진 것\n"
+"같네."
+
+#: scene/bianco5:11
+msgid "md5:a3e0aa54b46704f95e38b20f451c0217"
+msgstr ""
+"으아아앙! 잘못했어요, 엄마!\n"
+"\n"
+"\n"
+"아, 아저씨였네."
+
+#: scene/bianco5:12
+msgid "md5:aff342bb5eb195a6abc559fc533007b7"
+msgstr ""
+"죄송해요, 아저씨!\n"
+"\n"
+"\n"
+"진짜예요. 엄마한테 말하지 마세요,\n"
+"네?"
+
+#: scene/bianco5:13
+msgid "md5:cc96283af79625db1d75bdccc03324cf"
+msgstr ""
+"여기는 {color:4}절벽 샘 동굴{color:0}이야.\n"
+"\n"
+"\n"
+"게다가... 열려 있어! 어서 들어가!"
+
+#: scene/bianco6:0
+msgid "md5:e2b41739d6451fdd6e41a33dda337b56"
+msgstr ""
+"저기... 쌍둥이라도 있어?"
+
+#: scene/bianco6:1
+msgid "md5:c1756391828b2e3bf1e5dd5ef64cca33"
+msgstr ""
+"어라, 방금 여기를 뛰어 지나가지\n"
+"않았어?"
+
+#: scene/bianco6:2
+msgid "md5:793a5ed3ef4747f40c892b64f56c350b"
+msgstr ""
+"마을에 이상한 녀석이 돌아다녀!\n"
+"혹시 '그놈'이 아이들이 사라진 일과\n"
+"관련 있을까?"
+
+#: scene/bianco6:3
+msgid "md5:117444676266d3459499ad1b0850f49d"
+msgstr ""
+"아이들이 위험한 곳에 갔을 리는\n"
+"없는데... ...저 이상한 녀석이\n"
+"뛰어다니는 게 걱정돼."
+
+#: scene/bianco6:4
+msgid "md5:a1b49b0715b86ebf3e5bcdc238f0e3bf"
+msgstr ""
+"아이들을 찾고 있는데 이 근처엔\n"
+"없는 것 같아..."
+
+#: scene/bianco6:5
+msgid "md5:191432adf7a81ebe93d9c39b4d1d3eb9"
+msgstr ""
+"{close}우리 애들 못 봤어? 둘 다 안\n"
+"보여! 어디로 갔는지 알아내야 해...\n"
+"\n"
+"비켜!{speed:50} {speed:0}"
+
+#: scene/bianco6:6
+msgid "md5:0aa7f372ebed96d8cf216678161f4737"
+msgstr ""
+"왜 이렇게 소란스러워? 나쁜\n"
+"일이라도 생겼어?"
+
+#: scene/bianco6:7
+msgid "md5:d6bebc7b033357c18e5fc9b1e568cf82"
+msgstr ""
+"머리에 진흙이 묻는 것보다 더한\n"
+"일도 있겠지... 바지 속에 들어가면\n"
+"훨씬 더 끔찍할걸."
+
+#: scene/bianco6:8
+msgid "md5:a8e6fdc3126dc74642b3a5cc7fe26fd2"
+msgstr ""
+"여기까지 올라와서 기쁜데...\n"
+"\n"
+"\n"
+"다리가 후들거려. 내려갈 수\n"
+"있을까?"
+
+#: scene/bianco6:9
+msgid "md5:6db9b295da1fc9d5a00a3661e0244496"
+msgstr ""
+"{close}있잖아, 나도 이제 꽤 지쳤어.\n"
+"\n"
+"\n"
+"그래도 할 일은 해야지...\n"
+"후르그라아아!{speed:50} {speed:0}"
+
+#: scene/bianco6:10
+msgid "md5:81ecb6d48f4579b36591b7c621f80015"
+msgstr ""
+"저기, 방금 여기로 뛰어가지\n"
+"않았어?"
+
+#: scene/bianco6:11
+msgid "md5:c262eae2df17bef3e41382aa488f11c3"
+msgstr ""
+"이상하네... 여동생이 안 보여."
+
+#: scene/bianco6:12
+msgid "md5:7fd8e58b321c2d1c2cd909dab678b2c2"
+msgstr ""
+"여기서 못 나가겠어! 으앙! 훌쩍!"
+
+#: scene/bianco6:13
+msgid "md5:865d5a0877702640e58117e39d73e732"
+msgstr ""
+"여기는 {color:4}절벽 샘 동굴{color:0}이야.\n"
+"\n"
+"\n"
+"열려 있으니 어서 들어가!"
+
+#: scene/bianco6:14
+msgid "md5:098efead85efff96022ee00db440532d"
+msgstr ""
+"으아악! 두고 보자!!"
+
+#: scene/bianco7:0
+msgid "md5:0499a045d36510b55edfe083aa70f45f"
+msgstr ""
+"다 치운 줄 알았더니 또 이 꼴이야!\n"
+"도대체 이 마을에 무슨 일이\n"
+"일어나는 거지?"
+
+#: scene/bianco7:1
+msgid "md5:569fbac973014de8795aca3e44f081a0"
+msgstr ""
+"정말 많은 일을 해 줬지만...\n"
+"너라도 이 지독한 건 감당할 수\n"
+"있을까?"
+
+#: scene/bianco7:2
+msgid "md5:a99a1cf3a2e1d08616b56f6717660cb3"
+msgstr ""
+"호수가 이렇게 된 건 처음 봐!"
+
+#: scene/bianco7:3
+msgid "md5:a317157e31332967107916c0120b33a9"
+msgstr ""
+"호수가 계속 이러면 마을은\n"
+"끝장이야..."
+
+#: scene/bianco7:4
+msgid "md5:9785522607e25128120ec0235767fe79"
+msgstr ""
+"호수가 이렇게 된 뒤로 나뭇잎 배가\n"
+"다 썩었어. 이젠 올라타면 부서져\n"
+"버려. 큰일이야..."
+
+#: scene/bianco7:5
+msgid "md5:89110e6e534900c14528262adfc5e23a"
+msgstr ""
+"{close}던지기 약속에 늦었잖아!! 이리 와!\n"
+"그라아햐아르!{speed:50} {speed:0}"
+
+#: scene/bianco7:6
+msgid "md5:d4930c97a14ace1ea0f558f9cf22be61"
+msgstr ""
+"이건 정말 너무하네..."
+
+#: scene/bianco7:7
+msgid "md5:d85b0836048a939f53d71af16faeab57"
+msgstr ""
+"아, 호수가 온통 끈적끈적해!"
+
+#: scene/bianco7:8
+msgid "md5:54b30eebb8bb5a352f700e52a99ad531"
+msgstr ""
+"정말 멋진 경치야!"
+
+#: scene/bianco7:9
+msgid "md5:67e3d275ad0fd12fbeafa5eee136d4db"
+msgstr ""
+"{close}꼭 던져져야겠어? 그만 좀 해!\n"
+"라아그라아아!{speed:50} {speed:0}"
+
+#: scene/bianco7:10
+msgid "md5:a4ab9416e3be79726b0c8cda9175168e"
+msgstr ""
+"이렇게 더러워졌으니 다시는 원래대로\n"
+"못 돌아갈 거야..."
+
+#: scene/bianco7:11
+msgid "md5:f24a2508d13f4f1fabfc74db1305caf3"
+msgstr ""
+"숨바꼭질하고 있어요!\n"
+"\n"
+"\n"
+"여동생은 어디 숨었을까..."
+
+#: scene/bianco7:12
+msgid "md5:505b14b2ff1586649b5a872cc18a941f"
+msgstr ""
+"여긴 절대 못 찾겠죠?\n"
+"\n"
+"\n"
+"오빠한테 말하지 마세요! 히히!"
+
+#: scene/bianco7:13
+msgid "md5:a41cd704f3d2889647097e2548c4825c"
+msgstr ""
+"호수 저쪽 끝에 있는 절벽 샘 동굴\n"
+"알지? 거기서 갑자기 더러운 게\n"
+"쏟아져 나왔어!\n"
+"우리 예쁜 호수가 오염됐어. 정말\n"
+"더러워!"
+
+#: scene/casino0:0
+msgid "md5:ab2f8be476f6ffa21f0dfef362679072"
+msgstr ""
+"으... 오늘 아무것도 못 먹었어..."
+
+#: scene/casino0:1
+msgid "md5:51668766f1bf4fa0ed9ce5044e48f933"
+msgstr ""
+"이제 슬슬 운이 트일 거야! ...근데\n"
+"꼭 이럴 때 지기 시작하더라..."
+
+#: scene/casino0:2
+msgid "md5:bfe983c53d216e1344eca57b945ad3d0"
+msgstr ""
+"이제 곧이야, 느낌이 와!"
+
+#: scene/casino0:3
+msgid "md5:8419f984c7fda420c06049abe8610c2b"
+msgstr ""
+"이야, 이거 푹 빠지겠는데!"
+
+#: scene/casino0:4
+msgid "md5:2384d510139809ee98a7578bda6d7897"
+msgstr ""
+"우와! 엄청 크다!"
+
+#: scene/casino0:5
+msgid "md5:2a0f83983aef527905adcfe36e92b3c8"
+msgstr ""
+"으아아악! 동전을 다 써 버렸어!"
+
+#: scene/casino0:6
+msgid "md5:4ad95a453600d3359acbe7f211c48eed"
+msgstr ""
+"물로 돌리는 슬롯머신은 처음 봐!"
+
+#: scene/casino0:7
+msgid "md5:d3b162128476133399eeaf1154617d54"
+msgstr ""
+"이거 고장 나서 동전이 쏟아지는\n"
+"일은 없을까?"
+
+#: scene/casino0:8
+msgid "md5:b9ec0d2f3359bb7af7aa5dbc421e19ab"
+msgstr ""
+"좋아! 이 커다란 룰렛에 다 걸겠어.\n"
+"그런데... 언제 돌아가지?"
+
+#: scene/casino0:9
+msgid "md5:9eeb2698f26d4349330ac073ae467a8a"
+msgstr ""
+"뭐? 여긴 주스도 없다고?"
+
+#: scene/casino0:10
+msgid "md5:9931fecfece8c88103133ebb402a81b1"
+msgstr ""
+"어떤 기계를 고르느냐에 달렸지...\n"
+"신중하게... 신중하게..."
+
+#: scene/casino0:11
+msgid "md5:447bd353e9a1c5d4f2c53f6a233f4564"
+msgstr ""
+"이 게임은 조작됐어! 지배인 어디\n"
+"있어?! 내 동전 돌려줘!"
+
+#: scene/casino0:12
+msgid "md5:8a51f62f596c4ab09114306c28b21baf"
+msgstr ""
+"아, 점보 슬롯...\n"
+"\n"
+"\n"
+"당연히 777이 최고지. 두 대\n"
+"모두 777이 나온 사람은 아직 못\n"
+"봤어!"
+
+#: scene/casino0:13
+msgid "md5:fbb5e061f0f115ef2adae593e2183e66"
+msgstr ""
+"내 집처럼 편하게 있어, 알았지?\n"
+"즐겁게 놀라고."
+
+#: scene/casino1:0
+msgid "md5:b2d62e7e1ebe8f639a6d41f7d53faa0e"
+msgstr ""
+"뭔가 좀 이상해. 어딘가\n"
+"잘못됐어..."
+
+#: scene/casino1:1
+msgid "md5:506b6456cfc3e085d432b7735296792c"
+msgstr ""
+"어! 룰렛의 저 색깔... 정상이\n"
+"아닌데..."
+
+#: scene/delfino0:0
+msgid "md5:0cc629bac7ae993457e97ef8ee57a388"
+msgstr ""
+"이러다간 집에 못 돌아가겠어...\n"
+"\n"
+"\n"
+"어떻게 좀 해 줘. 부탁이야,\n"
+"마리오!"
+
+#: scene/delfino0:1
+msgid "md5:7c6aee2ca53b5e4113dc0f02192edc12"
+msgstr ""
+"으아앙! 살려 주세요오오!"
+
+#: scene/delfino0:2
+msgid "md5:38b20517c7b32ee60886f7a2fffd6c82"
+msgstr ""
+"토템 기둥 꼭대기의 이상한 구멍을\n"
+"보고 있었는데... ...갑자기\n"
+"유령들이 튀어나왔어!\n"
+"정말 놀랐다니까..."
+
+#: scene/delfino1:0
+msgid "md5:8e20827325772461574ce257dedd8348"
+msgstr ""
+"어머, 마리오 님, 벌써 가시나요?\n"
+"\n"
+"\n"
+"다시 생각해 주세요! 조금만 더\n"
+"머물다 가세요."
+
+#: scene/delfino1:1
+msgid "md5:e860321b1c04ea18c1749e9e97d05ea7"
+msgstr ""
+"별 네 개짜리 리조트라더니 어이가\n"
+"없네! 화장실이 물난리라고? 정말\n"
+"수준 떨어져!"
+
+#: scene/delfino1:2
+msgid "md5:299ca5dd0c92b4d238085a35b1509ce5"
+msgstr ""
+"이봐요! 제정신이에요?!\n"
+"\n"
+"\n"
+"숙녀 방에 막 들어오면 어떡해요!\n"
+"말도 안 돼! 나가요! 나가! 훠이!\n"
+"훠이! 훠이!"
+
+#: scene/delfino1:3
+msgid "md5:7c535554b5d02fedbbc3dfbc9eabde79"
+msgstr ""
+"이 호텔은 최고급 자동 잠금장치를\n"
+"갖추고 있습니다. 보안은 최고\n"
+"수준이죠! 걱정 없습니다!\n"
+"다만 저희도 돌아다니기\n"
+"힘들지만요..."
+
+#: scene/delfino1:4
+msgid "md5:f5c5295e5539846cdb408e0cd321fb2f"
+msgstr ""
+"죄송합니다만, 카지노는 아직 영업\n"
+"전입니다."
+
+#: scene/delfino1:5
+msgid "md5:dac9e22a12b4252342f492971b9fe1e7"
+msgstr ""
+"네, 손님! 과일이라면 뭐든\n"
+"있습니다! 뭘 드릴까요? 네?\n"
+"파인애플? 어... 흠, 이상하네...\n"
+"아침엔 있었는데..."
+
+#: scene/delfino1:6
+msgid "md5:e181a9ef5deb709b3db6ead903ca5cab"
+msgstr ""
+"오늘 아주 신기한 알이 도착했어요.\n"
+"누구 걸까요...? 아! 혹시 마리오\n"
+"님 건가요?"
+
+#: scene/delfino1:7
+msgid "md5:5ebffa93cf1406f73535a9921abef419"
+msgstr ""
+"꺄악! 여기서 뭐 하는 거예요?!\n"
+"\n"
+"\n"
+"남자 화장실은 반대쪽이에요!!"
+
+#: scene/delfino1:8
+msgid "md5:194ab0eb81d52bd3fe1ca98e7ac0c8fc"
+msgstr ""
+"저... 이상한 그림을 보면 정말\n"
+"오싹해. 그런데 더 오싹한 게 뭔지\n"
+"알아?\n"
+"...네가 여길 어떻게 들어왔을까\n"
+"하는 거야!"
+
+#: scene/delfino1:9
+msgid "md5:45ed32becdbf64527257bbbe79578c77"
+msgstr ""
+"가, 가, 갑자기 오, 오, 옷장에서\n"
+"유, 유령이 나왔어!"
+
+#: scene/delfino1:10
+msgid "md5:67d10022f83877d21d05cd19937c58a6"
+msgstr ""
+"꺄아아아아아악!"
+
+#: scene/delfino1:11
+msgid "md5:b716e098151ca1a73307a451bb8a94f7"
+msgstr ""
+"이 유령들 좀 어떻게 해 봐!\n"
+"\n"
+"\n"
+"...그리고 내 방에서 나가, 이\n"
+"이상한 사람아!"
+
+#: scene/delfino1:12
+msgid "md5:a45c320049b835060d52dc8256536ef5"
+msgstr ""
+"잠깐! 어디서 나온 거야? 사람을\n"
+"부르겠어!"
+
+#: scene/delfino1:13
+msgid "md5:b829e40fc6c70a786ed3296311388e5c"
+msgstr ""
+"그걸 어디에 뒀더라...\n"
+"\n"
+"\n"
+"저기, 이 근처에서 파인애플 못\n"
+"봤어?"
+
+#: scene/delfino1:14
+msgid "md5:1132648c3635d0841d19a4427e729c39"
+msgstr ""
+"어, 안녕!\n"
+"\n"
+"\n"
+"문은 열려 있고, 수상한 건 하나도\n"
+"없어... 공기놀이 한판 어때?\n"
+"하하하하!"
+
+#: scene/delfino1:15
+msgid "md5:ea0e84d8af009e1c985f12a48ef78ddb"
+msgstr ""
+"음, 어, 그래... 맞아."
+
+#: scene/delfino1:16
+msgid "md5:8d78fcaae39f7351ec08d7d676a1a215"
+msgstr ""
+"이봐요! 수영복 없이는 수영장에 못\n"
+"들어가요!!!"
+
+#: scene/delfino1:17
+msgid "md5:bf05fce11298a9191ee7bbacfa03c8be"
+msgstr ""
+"앗! 저 반짝임! 혹시 샤인일까?"
+
+#: scene/delfino1:18
+msgid "md5:7c191a89214e2173a627448ca2c317bc"
+msgstr ""
+"유령들 때문에 골치야... 어디에나\n"
+"있어! 누가 와서 청소기로 확\n"
+"빨아들여 주면 안 되나? 뭐?\n"
+"왜 날 그렇게 봐?"
+
+#: scene/delfino2:0
+msgid "md5:b3294974dffc445b7949b265e8fb9580"
+msgstr ""
+"마리오 님, 카지노에서 즐거운 시간\n"
+"보내세요. 벨보이가 안내해 드릴\n"
+"거예요."
+
+#: scene/delfino2:1
+msgid "md5:ad3f18d764d0506bdfcd3de5790d208c"
+msgstr ""
+"화장실이 급하면 들어가. 줄 선\n"
+"사람도 없으니까."
+
+#: scene/delfino2:2
+msgid "md5:8ac8f0e128e380e55beb4ec31a3794c5"
+msgstr ""
+"저, 그러니까... 여긴 왜 왔다고\n"
+"했지?"
+
+#: scene/delfino2:3
+msgid "md5:9368a3a8d9442a22d2228e8f2a11f258"
+msgstr ""
+"아이고! 너무 바빠요!"
+
+#: scene/delfino2:4
+msgid "md5:1737dada79f4f83642437b73e7858e59"
+msgstr ""
+"아, 마리오 님! 이쪽으로 오세요!"
+
+#: scene/delfino2:5
+msgid "md5:ca260a922d4b2bcf6e8cc28d0fdc975c"
+msgstr ""
+"응? 여긴 생선은 없는데요..."
+
+#: scene/delfino2:6
+msgid "md5:bbb9d539274929c218b7d286a6ce8ba2"
+msgstr ""
+"마리오 님 덕분에 저희 호텔이 다시\n"
+"아늑하고 품위 있어졌어요!"
+
+#: scene/delfino2:7
+msgid "md5:da0d6b101cfc6a1f07b3274e50b36fd9"
+msgstr ""
+"여자 화장실인 줄 알고\n"
+"들어왔다고요?! 부끄러운 줄\n"
+"알아요!"
+
+#: scene/delfino2:8
+msgid "md5:0005623df45c2be5c27bdd910a3039cb"
+msgstr ""
+"그러니까... 내 방은 이제\n"
+"지름길이야, 뭐야?!"
+
+#: scene/delfino2:9
+msgid "md5:872ae764ed18d9ed8a6379e1e5b51fab"
+msgstr ""
+"저기, 있잖아... 좀 더... 예의를\n"
+"갖춰 줄래?"
+
+#: scene/delfino2:11
+msgid "md5:8d6be57a4a55848afb85b58019eb7081"
+msgstr ""
+"음, 그러니까... 넌 별로 신경 쓰는\n"
+"게 없구나?"
+
+#: scene/delfino2:12
+msgid "md5:5700805e3ab2c5f4388ff9bdb82592da"
+msgstr ""
+"볼일 없으면 나가 줄래?"
+
+#: scene/delfino2:13
+msgid "md5:416f51402d1eb98d0f232ee87bd08c47"
+msgstr ""
+"길이라도 잃었어?"
+
+#: scene/delfino2:14
+msgid "md5:a674b247dcbbfc0d635171ea86101d7e"
+msgstr ""
+"아이고, 내가 또 뭘 했다고?"
+
+#: scene/delfino2:15
+msgid "md5:e58683622f14ed0d08ee10d41a44f4d9"
+msgstr ""
+"휴... 침대에서 뛰는 건 저어엉말\n"
+"재밌어..."
+
+#: scene/delfino2:16
+msgid "md5:f8d64067a2603d730d7fb247032c1a7b"
+msgstr ""
+"여긴 우리 말고는 아무도 없는 것\n"
+"같네."
+
+#: scene/delfino2:17
+msgid "md5:7889b3c1384d56c76a9ade2f5f888650"
+msgstr ""
+"난 사람 많은 게 싫고... 으악!\n"
+"시끄러워!"
+
+#: scene/delfino2:18
+msgid "md5:9abb6f439d6c7470954a1f12ebd5b1a2"
+msgstr ""
+"너, 동전 욕심이 꽤 많구나?"
+
+#: scene/delfino3:0
+msgid "md5:e54937b3ee06418f86811ad154e54b27"
+msgstr ""
+"어머, 마리오 님! 떠나시기엔 좀\n"
+"이르지 않나요?"
+
+#: scene/delfino3:1
+msgid "md5:d1560f249cb443b908ee36742867bd60"
+msgstr ""
+"오늘 밤은 정말 시끄럽네요!"
+
+#: scene/delfino3:2
+msgid "md5:37f1f121aa88f11bb38fb95e2de836b4"
+msgstr ""
+"어! 마리오 님! 방금 지나가지\n"
+"않으셨어요?"
+
+#: scene/delfino3:3
+msgid "md5:c1ee20f10ec47885f80830fc1fc153a1"
+msgstr ""
+"여긴 청소해서 뭐 해?! 어차피\n"
+"아무도 안 오는데!"
+
+#: scene/delfino3:4
+msgid "md5:287eba735fa87425b803dd5bca0b1abf"
+msgstr ""
+"으아아악! 정말 귀찮게 하네!"
+
+#: scene/delfino4:0
+msgid "md5:7bcc91f285a293d36121cbc4e1191aad"
+msgstr ""
+"자, 마리오 님! 마음껏 즐기세요,\n"
+"네?"
+
+#: scene/delfino4:1
+msgid "md5:1ef2ba1a27b7fd93f017f76bc8a229f6"
+msgstr ""
+"도대체 왜 뛰어다니는 거야?!"
+
+#: scene/delfino4:2
+msgid "md5:2892536de4f2141e0f1ba96f60e89d44"
+msgstr ""
+"무슨 배짱으로 막 들어와서 뒤지는\n"
+"거야?"
+
+#: scene/delfino4:3
+msgid "md5:b94f89ea1c42ede04f4d85d68ad3d307"
+msgstr ""
+"저기! 마리오! 청소 좀 도와줄래?\n"
+"싫다고?"
+
+#: scene/delfino4:4
+msgid "md5:a4539192badee00675086afea7812743"
+msgstr ""
+"죄송합니다만, 카지노는 아직 준비가\n"
+"안 됐습니다."
+
+#: scene/delfino4:5
+msgid "md5:43511e07ed6af381fd7c115dfa97ea12"
+msgstr ""
+"저, 저희는 과일만 취급합니다,\n"
+"손님..."
+
+#: scene/delfino4:6
+msgid "md5:7be3749fb861dbd0cb21d7d2a0e2f772"
+msgstr ""
+"빨간 동전? 글쎄, 난 잘\n"
+"모르겠는데..."
+
+#: scene/delfino4:7
+msgid "md5:a3adfdb3ddc8c282be247758d71e65da"
+msgstr ""
+"몇 번을 말해도 또 오는구나!"
+
+#: scene/delfino4:8
+msgid "md5:0d14cd7cccd461305f42c32f4f50fd94"
+msgstr ""
+"방을 바꿔야 할까 봐..."
+
+#: scene/delfino4:9
+msgid "md5:50894e585285fe4487581d336cfe76b0"
+msgstr ""
+"그 동전 가져가도 되니까 여기서\n"
+"나가 줘!"
+
+#: scene/delfino4:10
+msgid "md5:3d8d1466810982a193a168195cc394b9"
+msgstr ""
+"아, 그러셔! 흥!!"
+
+#: scene/delfino4:11
+msgid "md5:2f56670443a6c633c97be0c211406a38"
+msgstr ""
+"온 김에 그 펌프로 욕조나 청소해!"
+
+#: scene/delfino4:12
+msgid "md5:136b0201409e5ae8d24a36ec9d4a10d3"
+msgstr ""
+"또 너야?!"
+
+#: scene/delfino4:13
+msgid "md5:c22f57e380ccb561edbe30beec32cf7d"
+msgstr ""
+"빨간 동전은 못 봤는데..."
+
+#: scene/delfino4:14
+msgid "md5:a774f6228b47fe8202793fde91d75190"
+msgstr ""
+"자, 이제 \"피자\"를 빨리 열 번\n"
+"말해 봐! 하하하!"
+
+#: scene/delfino4:15
+msgid "md5:293761ab955129d36e0e993d3accbba8"
+msgstr ""
+"휴..."
+
+#: scene/delfino4:16
+msgid "md5:a14776db6e95feba19925260a2c3509f"
+msgstr ""
+"물이 이렇게 얕아선 수영도 못\n"
+"하겠어."
+
+#: scene/delfino4:17
+msgid "md5:858d8892f3338ee348a8a2d39736b1a7"
+msgstr ""
+"프런트에 전화해서 물을 더 달라고\n"
+"할까?"
+
+#: scene/delfino4:18
+msgid "md5:c0ea6260d572db1dd10f173f10655fee"
+msgstr ""
+"네가 여기저기 흙을 묻히고 다닌다는\n"
+"생각은 안 해 봤어?"
+
+#: scene/dolpic0:0
+msgid "md5:fdcd36a0dc89a592e34c7e3d72ea60e1"
+msgstr ""
+"아, 마리오! 무사했군요! 그럴 줄\n"
+"알았어요!"
+
+#: scene/dolpic0:1
+msgid "md5:db3474d06b46d3e2c442f8794d747f39"
+msgstr ""
+"무사하셔서 정말 다행입니다!\n"
+"말씀드릴 것이... 조금 전 마을을\n"
+"거닐었는데...\n"
+"...{color:4}샤인 게이트{color:1} 부근은 아직 꽤\n"
+"밝은 것 같습니다... 한번\n"
+"살펴보시지요, 마리오 님..."
+
+#: scene/dolpic0:2
+msgid "md5:ddbc60d9fbaa17fc4ad62c82434ad7b7"
+msgstr ""
+"으앙! 무사했구나! 다행이다! 이번\n"
+"휴가는 엉망진창이야! 공주님이 바로\n"
+"저 앞에서 기다리셔."
+
+#: scene/dolpic0:3
+msgid "md5:cdbabc1ad2158db0d61168bb1e112f43"
+msgstr ""
+"아, 마리오! 날씨가 왜 이렇게\n"
+"이상할까요?"
+
+#: scene/dolpic0:4 scene/dolpic5:4 scene/dolpic5:30
+msgid "md5:f90fd59aefb7ed5f0e0e89c7183c6962"
+msgstr ""
+"이 섬 사람들은 모두 상자 부수기를\n"
+"좋아해! 상자 위에서 점프하고 L\n"
+"버튼을 누르면 돼! 와장창!\n"
+"한번 해 볼래?"
+
+#: scene/dolpic0:5
+msgid "md5:d26eae75a6ec7219b674b8f5a7286adf"
+msgstr ""
+"갑자기 어두워져서 \"이제\n"
+"끝이구나...\" 싶었어."
+
+#: scene/dolpic0:6
+msgid "md5:4c60901c67ad6fe4cbeef0e121990b36"
+msgstr ""
+"이쪽 말고! 마을 광장으로 가!\n"
+"어서!"
+
+#: scene/dolpic0:7
+msgid "md5:2a6162b33ade608a6d1e3249b0eb0f49"
+msgstr ""
+"먼저 비앙코 광장부터 청소해!\n"
+"정말이지! 어떻게 그 짧은 시간에\n"
+"낙서를 이렇게 많이 했지?"
+
+#: scene/dolpic0:8
+msgid "md5:152ed9adebb6b9901981e83a25d20bf8"
+msgstr ""
+"어서 가! 비앙코 광장을 청소해,\n"
+"얼른! 정말! 낙서꾼들은 화가 나서\n"
+"못 참겠어!"
+
+#: scene/dolpic0:9
+msgid "md5:8587a50e88918f558c69fb718cc27aa0"
+msgstr ""
+"이게 뭐야? 그 콧수염! 그 빨간\n"
+"모자! 수배 전단의 악당이랑\n"
+"똑같잖아! 이 못된 놈!\n"
+"벽마다 \"M\"을 쓴 게 너지! 잘\n"
+"들어... 다 지워! 당장, 이\n"
+"불량배야!"
+
+#: scene/dolpic0:10
+msgid "md5:44c8f7f51b643667d695abc7c66d5426"
+msgstr ""
+"이봐! 나쁜 콧수염이잖아!\n"
+"\n"
+"\n"
+"마을을 청소한다고... ...내가 널\n"
+"용서한 건 아니야!"
+
+#: scene/dolpic0:11
+msgid "md5:220783ef99fd1ffbc9f47474324546b8"
+msgstr ""
+"이게 누구야, 낙서 대장 납셨네!!\n"
+"이 녀석! 도대체 무슨 생각으로 이런\n"
+"짓을 해?! 장난이 아니라고!\n"
+"어서 치워!"
+
+#: scene/dolpic0:12
+msgid "md5:bcb6a352fadaf463c5ceffc7807f0459"
+msgstr ""
+"오른쪽이 두리안...\n"
+"\n"
+"\n"
+"왼쪽이 코코넛.\n"
+"\n"
+"\n"
+"안 살 거면 저리 가!"
+
+#: scene/dolpic0:13
+msgid "md5:c977df3fb6c45a5ceeb90c38982480b3"
+msgstr ""
+"더울 땐 더 화끈한 걸 먹어야\n"
+"시원해져! 싱싱한 빨간 고추 어때!\n"
+"...아, 누굴 속이겠어?\n"
+"이렇게 뿌예서야 전혀 맛있어 보이지\n"
+"않네!"
+
+#: scene/dolpic0:14
+msgid "md5:2eeb21e1c8139f75a0490fd07427c7a9"
+msgstr ""
+"방금 광장에서 비명이 들렸어! 무슨\n"
+"일이야?!"
+
+#: scene/dolpic0:15
+msgid "md5:ad444751dbc56e41574af9abc4e05b5b"
+msgstr ""
+"정말 놀랍지 않아? 방송국 카메라는\n"
+"어디야? 어, 잠깐! 벌써 끝났어?\n"
+"내가 뭘 놓친 거야? 응?"
+
+#: scene/dolpic0:16
+msgid "md5:ee8f8de1924d614deb38f40797641be4"
+msgstr ""
+"그래, 바로 여기야... 비앙코 광장!\n"
+"안내책에 대형 피안타 동상이\n"
+"있다던데... 어디로 갔지?"
+
+#: scene/dolpic0:17
+msgid "md5:f81f1de8aa484c5b7ea16a8480bae65f"
+msgstr ""
+"휴가로 피안타 마을에서 여기까지\n"
+"왔는데... 너무해! 도시는 역시 다\n"
+"더러운가 봐..."
+
+#: scene/dolpic0:18 scene/dolpic1:18 scene/dolpic5:18 scene/dolpic6:18 scene/dolpic7:17 scene/dolpic8:17
+msgid "md5:fb8c25c1d5b66e8895448fb49e1740be"
+msgstr ""
+"용서 못 해! 더는 못 참아! 누가\n"
+"내 벽을 망쳐 놨어! 도대체 \"M\"이\n"
+"뭐야!?\n"
+"그런데 우리 만난 적 있나?"
+
+#: scene/dolpic0:19 scene/dolpic5:45
+msgid "md5:a139188b450517a587e7bbc18f020a9c"
+msgstr ""
+"정말이었구나... 샤인들이 정말 떠나\n"
+"버렸어... 솔직히 많이 힘들어.\n"
+"\n"
+"다시 해가 나서 예전처럼 피부를\n"
+"태우고 싶어!"
+
+#: scene/dolpic0:20 scene/dolpic1:20
+msgid "md5:9b7ab6225d4d4889efa550b33c8ef754"
+msgstr ""
+"안녕! 난 말하자면 상자 담당이야!\n"
+"배로 들어온 상자를 내가 처리하지.\n"
+"너도 상자 몇 개쯤은 거뜬하겠는데!\n"
+"시간 있으면 좀 부숴 볼래?\n"
+
+#: scene/dolpic0:21 scene/dolpic1:21
+msgid "md5:d0e770f991eba4a269852022898b7067"
+msgstr ""
+"안녕! 안색이 안 좋네. 뭐랄까...\n"
+"얼굴에 재난이라고 쓰여 있는 것\n"
+"같아. 뭐라고?!\n"
+"벌써 재난이 났다고?! 아...\n"
+"그렇지!"
+
+#: scene/dolpic0:22 scene/dolpic1:22
+msgid "md5:2031ef454808c4969f78ae0935d8ab7a"
+msgstr ""
+"우린 정말 궁지에 몰렸어! 두고 봐,\n"
+"여긴 곧 캄캄해질 거야!"
+
+#: scene/dolpic0:23
+msgid "md5:c2f81321ad99a668c3ac608d18c03d44"
+msgstr ""
+"샤인이 모두 떠났다는 게 사실인가\n"
+"봐..."
+
+#: scene/dolpic0:24 scene/dolpic1:24 scene/dolpic5:23 scene/dolpic5:49
+msgid "md5:0379d9c7b961a76ad30d3c7faa7616cf"
+msgstr ""
+"음? 아니, 배는 아직 못 떠나.\n"
+"알아서 해 봐!"
+
+#: scene/dolpic0:25
+msgid "md5:ab8f3238785fb09e3569390c9ef4f885"
+msgstr ""
+"그리고 하늘은 왜 이렇게 어두워요?\n"
+"햇살 가득하다더니! 이건 제가\n"
+"바라던 휴가가 아니에요, 마리오.\n"
+"당장 집에 가고 싶어요!"
+
+#: scene/dolpic0:26 scene/dolpic1:25 scene/dolpic5:24 scene/dolpic5:50 scene/dolpic6:24
+msgid "md5:d3f4bff96c04a6718b6c63b4a26f3000"
+msgstr ""
+"이번 수리는 정말 힘들어! 한참\n"
+"걸리겠어..."
+
+#: scene/dolpic0:27 scene/dolpic1:26
+msgid "md5:575c30be9642c38f8af6ecfe60618ed6"
+msgstr ""
+"상자 담당\n"
+"\n"
+"\n"
+"---영업 종료---\n"
+"\n"
+"\n"
+"실력 테스트는 다음에.\n"
+
+#: scene/dolpic0:28 scene/dolpic1:27
+msgid "md5:5f9fa488598578d1db9ff14bdfdee120"
+msgstr ""
+"보트 창고\n"
+"\n"
+"\n"
+"---영업 종료---\n"
+"\n"
+"\n"
+"다음에 또 오세요.\n"
+
+#: scene/dolpic0:29
+msgid "md5:6c5c8e14b2fcc2c21d8332ae5b0139b4"
+msgstr ""
+"이런, 이런! 너구나! 관광 지도는\n"
+"갖고 있어? Z 버튼을 누르면 볼\n"
+"수 있다고 말했던가?"
+
+#: scene/dolpic0:30 scene/dolpic1:28 scene/dolpic5:25 scene/dolpic5:51 scene/dolpic6:25 scene/dolpic7:24 scene/dolpic8:24
+msgid "md5:11bda34b768e7c1b530cb5f9bcd7cfb0"
+msgstr ""
+"3년 전에 배가 난파돼서 여기로\n"
+"떠밀려 왔어. 건너편 해안을 자주\n"
+"떠올리지만 난 헤엄을 못 쳐...\n"
+"이 작은 섬을 떠나 본 적이 없지.\n"
+"끔찍하지 않아?"
+
+#: scene/dolpic1:0
+msgid "md5:0261e661bab4a9a798c472a573b51c67"
+msgstr ""
+"마리오! 비행장에서 본 바로 그\n"
+"사람이에요! 이 모든 게 저 사람\n"
+"짓이 틀림없어요! 쫓아가요!"
+
+#: scene/dolpic1:1
+msgid "md5:72cbb392916a6b1fbbcf6d7ef2414af1"
+msgstr ""
+"공주님! 마리오 님이 공주님을\n"
+"납치했습니다! 아니! 그게\n"
+"아니라... 누군가가요! 으아아아!"
+
+#: scene/dolpic1:2
+msgid "md5:b29a92d23c588208d285476fe4bcb9c8"
+msgstr ""
+"마리오! 공주님이! 공주님이!"
+
+#: scene/dolpic1:3
+msgid "md5:4eb6e2784a12028f8c219e788f8260f9"
+msgstr ""
+"마리오! 공주님이! 공주님이!!"
+
+#: scene/dolpic1:4
+msgid "md5:66c0112b053229f4f5fc91264568bbb8"
+msgstr ""
+"공주님이, 마리오! 공주님이!"
+
+#: scene/dolpic1:5
+msgid "md5:11fc4eb6e00c0271ff139d3c64206fea"
+msgstr ""
+"으아아아악! 마리오! 공주님이!\n"
+"공주님이!"
+
+#: scene/dolpic1:6
+msgid "md5:3167c51459559f9f8892283075f2ffc1"
+msgstr ""
+"공주님은 이쪽으로 안 오셨어!\n"
+"저쪽으로 돌아가 봐!"
+
+#: scene/dolpic1:7 scene/dolpic5:7 scene/dolpic5:33 scene/dolpic6:7 scene/dolpic7:6 scene/dolpic8:6
+msgid "md5:476908f510bbec86334d809a3dd8a84c"
+msgstr ""
+"이봐! 농땡이 부려!?"
+
+#: scene/dolpic1:8 scene/dolpic5:34 scene/dolpic6:8 scene/dolpic7:7 scene/dolpic8:7
+msgid "md5:5a7f91e8796f35532c18f94b6355b24b"
+msgstr ""
+"저 벽도 치워!! 당장,\n"
+"게으름뱅이야!"
+
+#: scene/dolpic1:9 scene/dolpic5:9 scene/dolpic5:35 scene/dolpic6:9 scene/dolpic7:8 scene/dolpic8:8
+msgid "md5:e25df215e7605caa027fff8b7f3b59ef"
+msgstr ""
+"이 어둠 때문에 너무 우울하고\n"
+"기운이 없어... 샤인들이 사라진\n"
+"뒤로 계속 이래! 다 네 탓이야!\n"
+"그런데 미안한 표정도 안 짓네!"
+
+#: scene/dolpic1:10 scene/dolpic5:10 scene/dolpic5:36 scene/dolpic6:10 scene/dolpic7:9 scene/dolpic8:9
+msgid "md5:1bc311ff259fde13a549e2c9fc77c518"
+msgstr ""
+"저 진흙에 갇혀 있던 건 이상한\n"
+"기분이었어. 더럽긴 했지만...\n"
+"솔직히 좀 달콤하더라. 사탕처럼..."
+
+#: scene/dolpic1:11 scene/dolpic5:11 scene/dolpic5:37 scene/dolpic6:11 scene/dolpic7:10 scene/dolpic8:10
+msgid "md5:a74ff81151e8a43bef502d834692d72a"
+msgstr ""
+"샤인들이 떠나고 하늘이 어두워진 건\n"
+"네 탓이야!"
+
+#: scene/dolpic1:12 scene/dolpic5:12 scene/dolpic5:38 scene/dolpic6:12 scene/dolpic7:11 scene/dolpic8:11
+msgid "md5:e99bef3004bb0a8601f6eb79a864556f"
+msgstr ""
+"내가 말했지... 공짜 시식은\n"
+"없다고!!!"
+
+#: scene/dolpic1:13
+msgid "md5:c7f618d7427d62387c31d8af01fda612"
+msgstr ""
+"뛰어다니며 땀 흘리는 것도\n"
+"좋지만... 이걸 먹어도 그만큼 땀이\n"
+"난다고! 그럼!"
+
+#: scene/dolpic1:14
+msgid "md5:482b8b8869dccbca7974c38f8a7390e4"
+msgstr ""
+"또 살려 달라는 소리가 들렸어!\n"
+"이번엔 무슨 일이야?"
+
+#: scene/dolpic1:15
+msgid "md5:86df79261374cde654579c8563b3d5ca"
+msgstr ""
+"응? 뭐라고? 또 사건이야? 정말?\n"
+"진짜로? 카메라는 벌써 왔어? 응?\n"
+"어머, 신난다!"
+
+#: scene/dolpic1:16
+msgid "md5:8fa31d78e6009a566d71ed0592667e03"
+msgstr ""
+"이게 대형 피안타 동상이구나!\n"
+"정말... 인상적이야! 어디서 나온\n"
+"거지? 참 극적인 등장이네!"
+
+#: scene/dolpic1:17
+msgid "md5:7d1807ac42978f8d8c927b9d09e4fb0a"
+msgstr ""
+"이게 대형 피안타 동상?\n"
+"\n"
+"\n"
+"쳇! 뭐가 대단해? 그냥...\n"
+"돌덩이잖아."
+
+#: scene/dolpic1:19 scene/dolpic5:19
+msgid "md5:dd89bd29b6932e619748d143a2f005d1"
+msgstr ""
+"정말이었구나... 샤인들이 정말 떠나\n"
+"버렸어... 솔직히 많이 힘들어.\n"
+"\n"
+"다시 해가 나서 예전처럼 피부를\n"
+"태우고 싶어!"
+
+#: scene/dolpic1:23
+msgid "md5:247b1d5664a1d11a561e90f66a267a2b"
+msgstr ""
+"샤인들이 떠났다는 게 사실인가\n"
+"봐..."
+
+#: scene/dolpic1:29
+msgid "md5:9dbf89c232c7b6b3fe4fe57f1ba147ef"
+msgstr ""
+"아야 아야 아야야! 비겁해! 정말\n"
+"비겁해! 그런 도구를 쓰면 안 되지!"
+
+#: scene/dolpic10:0
+msgid "md5:0798f67cc7cac0d153935cd5a5c99e21"
+msgstr ""
+"아아, 소중한 공주님께 나쁜 일이\n"
+"없어야 할 텐데... 마리오 님!\n"
+"공주님을 도와주세요!"
+
+#: scene/dolpic10:1
+msgid "md5:bb1f8b06c4b559d974dbb5bd2b9abc7d"
+msgstr ""
+"아, 마리오! 공주님은 괜찮으실까요?"
+
+#: scene/dolpic10:2
+msgid "md5:e34cebd1eb469a7c0731958048edd692"
+msgstr ""
+"마리오, 공주님은 무사하실까요?"
+
+#: scene/dolpic10:3
+msgid "md5:3490a98caf5e7fd4bf370fa80ccd6d8e"
+msgstr ""
+"공주님은 어떻게 되는 거죠,\n"
+"마리오?"
+
+#: scene/dolpic10:4
+msgid "md5:0ded13d1f91e0e1f0d6bfe49d4b2b258"
+msgstr ""
+"공주님은 괜찮으시겠죠, 그렇죠?"
+
+#: scene/dolpic10:5
+msgid "md5:8b51eaf785b9fde7fdc3dfdf7133ed4d"
+msgstr ""
+"아, 마리오, 공주님은 괜찮으시겠죠?"
+
+#: scene/dolpic10:6
+msgid "md5:f32860db46bce9f2126c99da1f7e95c2"
+msgstr ""
+"우와! 물이 순식간에 빠졌네!"
+
+#: scene/dolpic10:7
+msgid "md5:a1f29942622cd4cbe94796fe82100c8e"
+msgstr ""
+"홍수가 온 마을을 청소했다고?\n"
+"정말? 확실한 거야?"
+
+#: scene/dolpic10:8
+msgid "md5:c76e353bb0143e7256855674dc82f1eb"
+msgstr ""
+"우와! 정말 깔끔해졌네! 모든 게\n"
+"환하고 깨끗해!"
+
+#: scene/dolpic10:9
+msgid "md5:d7626a7d959512a3e50f54a966da283e"
+msgstr ""
+"물이 정말 빨리 빠졌어! 물고기들은\n"
+"괜찮을까?"
+
+#: scene/dolpic10:10
+msgid "md5:e718a8b82fdebe89325dc147196e9cb0"
+msgstr ""
+"이 근처가 훨씬 밝아졌네..."
+
+#: scene/dolpic10:11
+msgid "md5:d7a026f6c12e3fceab4e70630259de3d"
+msgstr ""
+"두리안은 오른쪽, 코코넛은 왼쪽."
+
+#: scene/dolpic10:12
+msgid "md5:a00bd1f391e594bec174c9d1c3f4a4dc"
+msgstr ""
+"날씨 정말 좋다!"
+
+#: scene/dolpic10:13
+msgid "md5:a1f2a4b597723608ed1e588c0679e814"
+msgstr ""
+"햇빛이 우리에게 돌아온 것 같아!"
+
+#: scene/dolpic10:14
+msgid "md5:6cab721c7851290f55af203fd5971820"
+msgstr ""
+"혹시 이걸로 게임 끝인가?\n"
+"\n"
+"\n"
+"또 무슨 일이 생기면 좋겠다!"
+
+#: scene/dolpic10:15
+msgid "md5:622ffb4720c5dd3e146d975c87144dda"
+msgstr ""
+"도시는 역시 위험해... 난 시골이 더\n"
+"좋아!"
+
+#: scene/dolpic10:16
+msgid "md5:e8e53651ddb78dc024063523b0b9662b"
+msgstr ""
+"자, 이제 곧 피안타 마을로\n"
+"돌아가야지. 나한테 맞는 곳은\n"
+"거기뿐이야!"
+
+#: scene/dolpic10:17
+msgid "md5:c95c76a747bd90fce6f1e6c836e493eb"
+msgstr ""
+"이제 이 근처에 낙서가 별로\n"
+"없네... 이걸 떼도 되겠어..."
+
+#: scene/dolpic10:18
+msgid "md5:6b00e6d6e4e0af71a54833059c10ab89"
+msgstr ""
+"우와! 거의 예전만큼 밝아졌어!\n"
+"다시 햇볕에 바싹 구워질 준비가\n"
+"됐다고."
+
+#: scene/dolpic10:19
+msgid "md5:ceaae1ba4aa436999f66ba4adef717f2"
+msgstr ""
+"그러고 보니 너도 요즘 훨씬 좋아\n"
+"보이네!"
+
+#: scene/dolpic10:20
+msgid "md5:ac7bafbe2fb4ffad3e84bb6cfb25e6c7"
+msgstr ""
+"언제 한번 시골로 놀러 와!"
+
+#: scene/dolpic10:21
+msgid "md5:3298aee74557be0fcea500fa3895f168"
+msgstr ""
+"버섯을 가져갈 수 있는 만큼\n"
+"가져가야지!"
+
+#: scene/dolpic10:22
+msgid "md5:c638df938107ff0ac6896cf6551f0bc2"
+msgstr ""
+"배는 참 편리하다니까, 그렇지?"
+
+#: scene/dolpic10:23
+msgid "md5:b25c9f16267397a3d82b8b2d5efa2d5b"
+msgstr ""
+"저 섬에 가고 싶어? 정말? 좋아!\n"
+"안에 들어가서 귀를 막아!"
+
+#: scene/dolpic10:24
+msgid "md5:543815a0557f3fc1eff3083fae271d54"
+msgstr ""
+"비행장까지 데려다줄까? 단돈{choice1:네}{choice2:아니요}\n"
+"10코인이야..."
+
+#: scene/dolpic10:25
+msgid "md5:5ecc5e4b17c24269ec6f4076b5e6f185"
+msgstr ""
+"바다로! 이제 출발이다! 이\n"
+"선장한테 뱃노래는 기대하지 말라고,\n"
+"친구!"
+
+#: scene/dolpic10:26
+msgid "md5:5927c610e0c964bbc116e422031b778f"
+msgstr ""
+"그럼 다음에! 내 요금은 언제나\n"
+"10코인이라는 거 잊지 마!"
+
+#: scene/dolpic10:27
+msgid "md5:5ed871830b550193fa0f71434949ca5a"
+msgstr ""
+"그저... 저... 섬으로... 돌아가고\n"
+"싶어..."
+
+#: scene/dolpic5:0
+msgid "md5:4af4cf4a145be3536660001edde95b7b"
+msgstr ""
+"어서 와! 무사해서 정말 다행이야,\n"
+"마리오! 이번 휴가는 이상한\n"
+"일투성이지?\n"
+"이젠 호텔 가는 배도 안 다닌대!"
+
+#: scene/dolpic5:1
+msgid "md5:325548fa9da98c2c301807c7e4366b02"
+msgstr ""
+"이 섬은 불운에 휩싸인 모양입니다!\n"
+"이런, 이런..."
+
+#: scene/dolpic5:2 scene/dolpic5:28
+msgid "md5:39521a9d6f4b5f0a08a15c3acdc97290"
+msgstr ""
+"내 두 눈으로 똑똑히 봤어! 공주를\n"
+"데려간 놈이 붓으로 낙서를 하고\n"
+"있었어! 내가 봤다고!"
+
+#: scene/dolpic5:3
+msgid "md5:d5c578295eb4ca8cdd88b24a9a8e2a26"
+msgstr ""
+"햇살 가득한 섬이라고 들었는데 정말\n"
+"어둡네! 그 \"샤인\"이라는 걸\n"
+"잃어버려서 그런가?"
+
+#: scene/dolpic5:5 scene/dolpic5:31 scene/dolpic6:5
+msgid "md5:a87c1eb2c5c017d1603c59bb44830eb8"
+msgstr ""
+"마리오! 플러드 다루는 건\n"
+"익숙해졌어? X 버튼을 누르면\n"
+"떠다니는 노즐로도 바꿀 수 있어!"
+
+#: scene/dolpic5:6 scene/dolpic5:32 scene/dolpic6:6
+msgid "md5:4e4fcd56c0e6a47da8f780cbe9c5f04f"
+msgstr ""
+"아주 오래전엔 이 섬에 요시들도\n"
+"살았단다."
+
+#: scene/dolpic5:8
+msgid "md5:9584512044f9fe148545f19dbeac1243"
+msgstr ""
+"저 벽도 치워, 게으름뱅이야!"
+
+#: scene/dolpic5:13 scene/dolpic5:39 scene/dolpic6:13 scene/dolpic7:12 scene/dolpic8:12
+msgid "md5:2d72f8e0cd51eb33bd95f04e74a51a11"
+msgstr ""
+"뛰어다니며 땀 흘리는 것도\n"
+"좋지만... 이걸 먹어도 그만큼 땀이\n"
+"난다고! 그럼!"
+
+#: scene/dolpic5:14 scene/dolpic5:40 scene/dolpic6:14 scene/dolpic7:13 scene/dolpic8:13
+msgid "md5:c7441873217d599f58876ef5776d296d"
+msgstr ""
+"맛있는 과일은 햇빛이 있어야\n"
+"자라... 적어도 우리 과일은.\n"
+"\n"
+"이러다간 다시는 과일을 못 먹을지도\n"
+"몰라. 아아, 샤인들은 다 어디로 간\n"
+"거야?!"
+
+#: scene/dolpic5:15
+msgid "md5:c4eff42758927bead3bd9b0e1017644a"
+msgstr ""
+"또 언제 떠들썩한 사건이 터지려나?\n"
+"너무 심심해. 여긴 재밌는 일이\n"
+"하나도 없어."
+
+#: scene/dolpic5:16
+msgid "md5:2fd441fc8e8ef685f8535b0a477bf87a"
+msgstr ""
+"정말 어둡다! 지금 낮 맞아?\n"
+"\n"
+"\n"
+"도시는 원래 늘 어두운가 봐?"
+
+#: scene/dolpic5:17 scene/dolpic7:16 scene/dolpic8:16
+msgid "md5:8c780bc58e7d31db44d9abdda6fc7e01"
+msgstr ""
+"그 커다란 샤인은 어디 있지?\n"
+"\n"
+"\n"
+"안내책에 델피노섬의 빛나는 눈\n"
+"같다고 쓰여 있던데!"
+
+#: scene/dolpic5:20 scene/dolpic6:20 scene/dolpic7:19 scene/dolpic8:19
+msgid "md5:9f8f9eb3edff5b3ed6ae9dfa45f5ff63"
+msgstr ""
+"너 아직도 못된 짓에 얽혀 있지...\n"
+"그렇지? 큰 재난 같은 거? 그럴\n"
+"줄 알았어!"
+
+#: scene/dolpic5:21
+msgid "md5:d0637b9c67407d0bd8952199492af4c5"
+msgstr ""
+"헛소리! 네 조상은 다 미용사였잖아!\n"
+"거짓말쟁이!"
+
+#: scene/dolpic5:22
+msgid "md5:01e00855e313d17a780303c026cb5ed7"
+msgstr ""
+"거짓말 아니야! 설계도까지 봤다고!\n"
+"넌 내 말을 안 듣는구나, 이\n"
+"오징어젓 머리야!"
+
+#: scene/dolpic5:26
+msgid "md5:db6b9b99d842058dff5f79d180dc4a74"
+msgstr ""
+"아, 또 그 느낌이야. 좋지 않은데.\n"
+"또 나쁜 일이 생겼나? 그런 것\n"
+"같아! 마리오, 좀 살펴봐 줘..."
+
+#: scene/dolpic5:27 scene/dolpic6:1
+msgid "md5:72f728425cc83aa1ebf4f998d949fe7c"
+msgstr ""
+"마리오 님! 새 소식을 보셨습니까?\n"
+"델피노 긴급 방송에서 보내는\n"
+"것입니다.\n"
+"섬에서 무슨 일이 일어나는지 알 수\n"
+"있지요!"
+
+#: scene/dolpic5:29 scene/dolpic6:3
+msgid "md5:826061438758c79755eff173ec74e7b9"
+msgstr ""
+"샤인 게이트는 북쪽, 등대는\n"
+"동쪽이야. 보트 창고는 서쪽이고 여긴\n"
+"남쪽이지.\n"
+"Z 버튼을 누르면 안내책 지도를 볼\n"
+"수 있어!"
+
+#: scene/dolpic5:41 scene/dolpic6:15 scene/dolpic7:14 scene/dolpic8:14
+msgid "md5:511f88c8c36c8f83f34287e071e8abc3"
+msgstr ""
+"뭐지? 잠깐! 냄새가 나! 무슨 일이\n"
+"일어날 거야! 그런데 어디야?!\n"
+"어디냐고?!"
+
+#: scene/dolpic5:42
+msgid "md5:d99d1278e6d8cec7f7661a8262ab261a"
+msgstr ""
+"정말 어둡다! 지금 낮 맞아?\n"
+"도시는 다 어두운 거야?"
+
+#: scene/dolpic5:43 scene/dolpic6:17
+msgid "md5:591a69c9a3c4757ed2b475c1203c6e6d"
+msgstr ""
+"그 커다란 샤인은 어디 있지?\n"
+"\n"
+"\n"
+"안내책에 델피노섬의 빛나는 눈\n"
+"같다고 쓰여 있던데!"
+
+#: scene/dolpic5:44
+msgid "md5:8383152acbdb1c92aa869fac24235de3"
+msgstr ""
+"용서 못 해! 더는 못 참아! 누가\n"
+"내 벽을 망쳐 놨어! 도대체 \"M\"이\n"
+"뭐야!?\n"
+"그런데 우리 만난 적 없나?"
+
+#: scene/dolpic5:46
+msgid "md5:8a9c03636370fe09f2890b17aba6aa99"
+msgstr ""
+"너 아직도 못된 짓에 얽혀 있지...\n"
+"그렇지? 큰 재난 같은 거? 그럴\n"
+"줄 알았어!"
+
+#: scene/dolpic5:47
+msgid "md5:66beaf4ba29e9d6ea7c238a4c8687318"
+msgstr ""
+"대형 피안타 동상이 네 조상을 본뜬\n"
+"거라고? 웃기시네! 제발 좀! 넌\n"
+"정말 거짓말쟁이야!\n"
+"너 같은 거짓말쟁이 때문에 샤인들이\n"
+"떠난 거라고!"
+
+#: scene/dolpic5:48
+msgid "md5:360e98318ae139ab6593d2bac3eacc53"
+msgstr ""
+"거짓말 아니야! 동상 설계도를\n"
+"봤다니까! 귀 좀 열고 내 말 들어!\n"
+"\n"
+"너 같은 오징어 머리 때문에\n"
+"어두워진 거야!"
+
+#: scene/dolpic6:0
+msgid "md5:bd0b5563a98300feaeb54eb456237a23"
+msgstr ""
+"멀리서 배를 봤어. 어디로 가는\n"
+"걸까?"
+
+#: scene/dolpic6:2
+msgid "md5:2bf89ce4c709621a1a583b1fc3d38650"
+msgstr ""
+"안내책을 보니 이 근처에... 말도\n"
+"안 돼! 놀이공원이 있대!! 정말\n"
+"멋져!\n"
+"서쪽 보트 창고에서 보이는 섬에\n"
+"있대!"
+
+#: scene/dolpic6:4
+msgid "md5:0095645816e15b39b6013aeb533f855b"
+msgstr ""
+"공주를 데려간 놈이 붓 같은 걸\n"
+"들고 있었어. 그걸로 낙서를 하는\n"
+"걸까?"
+
+#: scene/dolpic6:16 scene/dolpic7:15 scene/dolpic8:15
+msgid "md5:c5135e8c8ba8a061837ca2e282fbdce2"
+msgstr ""
+"정말 어둡다! 지금 낮 맞아?\n"
+"도시는 다 어두워?"
+
+#: scene/dolpic6:19 scene/dolpic7:18 scene/dolpic8:18
+msgid "md5:b25b5f79fdfe176ad610b7b216b9f81c"
+msgstr ""
+"여전히 해가 돌아오면 좋겠지만,\n"
+"피부 태워서 뭐 하나?"
+
+#: scene/dolpic6:21
+msgid "md5:d0e3f72f3d87073a741dfe68bea5d2cb"
+msgstr ""
+"그 콧수염, 꽤 수상한데. 우리가 이\n"
+"꼴이 된 건 분명 그런 콧수염\n"
+"때문이야! 이 뿌연 안개도!\n"
+"샤인들이 다 사라져서 그런 게\n"
+"틀림없어!"
+
+#: scene/dolpic6:22
+msgid "md5:ecf67e9c7476428c194a306c7880ca4d"
+msgstr ""
+"상자 부수기 대결에서 정정당당하게\n"
+"졌잖아! 넌 그냥 오징어 머리에\n"
+"깨끗이 질 줄도 모르는 녀석이야!\n"
+"샤인은 그런 녀석을 싫어한다고!\n"
+"오징어 머리!"
+
+#: scene/dolpic6:23
+msgid "md5:ba19354c85d5bc776ed640e2a2c0cf4b"
+msgstr ""
+"드디어 배가 다시 다니기 시작했어!"
+
+#: scene/dolpic7:0
+msgid "md5:9c64fb31a7565d7e0551d1a8e3b1f953"
+msgstr ""
+"마, 마, 마리오 님! 고, 고,\n"
+"공주님이!"
+
+#: scene/dolpic7:1
+msgid "md5:e0bfe89e722f1f31bd729cf171c06484"
+msgstr ""
+"마리오! 공주님이 저쪽으로 끌려갔어!\n"
+"강 건너로!"
+
+#: scene/dolpic7:2 scene/dolpic7:5 scene/dolpic8:4 scene/dolpic8:5
+msgid "md5:912de3a638e86a32be569672da528892"
+msgstr ""
+"큰일이야! 큰일! 피치공주님이\n"
+"납치됐어!"
+
+#: scene/dolpic7:3
+msgid "md5:ecf0584353bc7af6cc6fc5b732679e3a"
+msgstr ""
+"마리오! 공주님이 저쪽으로 끌려갔어!\n"
+"어서 찾아 줘!"
+
+#: scene/dolpic7:4
+msgid "md5:acded9ba24df3a26934d3a34e77a814d"
+msgstr ""
+"끔찍해! 무서워! 피치공주님이\n"
+"납치됐어!"
+
+#: scene/dolpic7:20
+msgid "md5:8fd0ac4868cec2a9756a127ab99448a4"
+msgstr ""
+"잘난 척하지 마! 넌 돌덩이처럼\n"
+"가라앉잖아!"
+
+#: scene/dolpic7:21
+msgid "md5:ab05686d81959087b1756aa8004c16e8"
+msgstr ""
+"저리 가! 너도 전혀 못 헤엄치는 거\n"
+"다 안다고!"
+
+#: scene/dolpic7:22 scene/dolpic8:22
+msgid "md5:61bd9645c112cfb8bc0a7f8ca404a923"
+msgstr ""
+"드디어 배가 다시 다녀!"
+
+#: scene/dolpic7:23
+msgid "md5:8dd126321dd64c2138e66fc0f37612be"
+msgstr ""
+"이 수리 때문에 아직도 머리가\n"
+"지끈지끈하다고!"
+
+#: scene/dolpic8:0
+msgid "md5:9b91a0140baece67c131aecd2c81d741"
+msgstr ""
+"가엾은 공주님이 어떤 일을 겪고\n"
+"계실지... 마리오! 제발 구해\n"
+"주세요!"
+
+#: scene/dolpic8:1
+msgid "md5:e9a767ace0b2439003cd9633364e68f1"
+msgstr ""
+"공주님은 저 섬에 계셔! 이름이\n"
+"파인애플인가 뭔가 하던데...\n"
+"저기까지 어떻게 가지?"
+
+#: scene/dolpic8:2
+msgid "md5:ef3e7684af0e6f4b0c3e06c0a71685c8"
+msgstr ""
+"마리오! 공주님은 무사하셔?"
+
+#: scene/dolpic8:3
+msgid "md5:9f6ddd663ce708babc86ed3d5b0ee78a"
+msgstr ""
+"저 섬엔 놀이공원이 있나 봐...\n"
+"공주님이 끌려간 그 섬 말이야..."
+
+#: scene/dolpic8:20
+msgid "md5:29ae8f911b0ca362313ba3837e824fca"
+msgstr ""
+"내 머리 위 나무가 네 것보다 훨씬\n"
+"크다니까!"
+
+#: scene/dolpic8:21
+msgid "md5:99174e9286b89c7d5761a475e7ee18aa"
+msgstr ""
+"미쳤구나! 내 나무가 훨씬 커! 잎도\n"
+"더 멋지고!"
+
+#: scene/dolpic8:23
+msgid "md5:72e117b07fbe34a6a46fb6e814b91f08"
+msgstr ""
+"저 섬에 가고 싶어?\n"
+"\n"
+"\n"
+"좋아, 그럼 들어가서 귀를 막아!"
+
+#: scene/dolpic8:25
+msgid "md5:d492eb3e81cafa09d1edf09c8f1b7fe0"
+msgstr ""
+"에이! 막 그 요시를 타려던\n"
+"참이었는데!"
+
+#: scene/dolpic8:26
+msgid "md5:026018c73aba6d697a14d868a2407694"
+msgstr ""
+"이런! 막 터보 대시를 하려던\n"
+"참이었는데!"
+
+#: scene/dolpic8:27
+msgid "md5:297d7e736af1e57a20ec9da61bff1607"
+msgstr ""
+"아깝다! 막 로켓 점프를 하려던\n"
+"참이었는데!"
+
+#: scene/dolpic9:0
+msgid "md5:11c6ffa990a04c01b200e6dcec0e59b7"
+msgstr ""
+"마리오 님! 보셨습니까? 물기둥이\n"
+"솟았습니다! 해일처럼 쏟아져\n"
+"내렸습니다!\n"
+"...게다가 뜨거운 것 같습니다!"
+
+#: scene/dolpic9:1
+msgid "md5:67e4d869f21144e8335108c1d3c8ff7a"
+msgstr ""
+"마을이 물에 잠겼어! 하늘에서 물이\n"
+"쏟아졌어!"
+
+#: scene/dolpic9:2
+msgid "md5:3e6aa3a8e8550d7aa8500eb3e4580dcb"
+msgstr ""
+"마을이 물에 잠겼어! 하늘에서\n"
+"해일이 온 것 같아!"
+
+#: scene/dolpic9:3
+msgid "md5:20b5a7721bd9b986b4d162335098b1f9"
+msgstr ""
+"마을이 물에 잠겼어! 집중 호우인가\n"
+"봐!"
+
+#: scene/dolpic9:4
+msgid "md5:6b10321efb4a6a709dba168368366e00"
+msgstr ""
+"마을이 물에 잠겼어! 어떻게 물이\n"
+"한꺼번에 이렇게 쏟아지지?"
+
+#: scene/dolpic9:5
+msgid "md5:46a72da468b409732e28359b47c7ec85"
+msgstr ""
+"마을이 물에 잠겼어! 이렇게 많은\n"
+"물은 처음 봐!"
+
+#: scene/dolpic9:6
+msgid "md5:21e629163e03b25b1ed3fc75ace171ff"
+msgstr ""
+"모두 지붕으로 피했어! 정말\n"
+"다행이야!"
+
+#: scene/dolpic9:7
+msgid "md5:d78b3a3eea7ff2f193400c692cf6878c"
+msgstr ""
+"이것도 네 짓이야? 진흙을 뿌리더니\n"
+"이번엔 물이야... 하나만 하라고!"
+
+#: scene/dolpic9:8
+msgid "md5:daa2bb2ab599bbd6ef29180994772fe3"
+msgstr ""
+"이런 최후라니! 내 별자리 운세가\n"
+"완전히 틀렸네..."
+
+#: scene/dolpic9:9
+msgid "md5:5710c97eaf370e6f4438f557f8beff25"
+msgstr ""
+"어라? 산에서 내려오던 물이\n"
+"멈췄나? 다 말라 버린 걸까?"
+
+#: scene/dolpic9:10
+msgid "md5:2cd924ab7ba61d6a0de202fe3beaa503"
+msgstr ""
+"코로나산에 물이 이렇게 가득할 줄\n"
+"누가 알았겠어?"
+
+#: scene/dolpic9:11
+msgid "md5:0c11bc72349cc5ec7b3ea11d0f3a8a0c"
+msgstr ""
+"이러면 장사가 안돼! 내 두리안이\n"
+"다 썩겠어!"
+
+#: scene/dolpic9:12
+msgid "md5:9010f984adb844c3694d7169a1e4640e"
+msgstr ""
+"조금 전까지만 해도 이 물이 꽤\n"
+"뜨거웠어! 김이 자욱했는데 이제\n"
+"식었나 봐..."
+
+#: scene/dolpic9:13
+msgid "md5:d8ebf4bb4077414b8cf0df4d5b9442ac"
+msgstr ""
+"물이 다 씻어 내 줬으니\n"
+"기뻐해야겠지!"
+
+#: scene/dolpic9:14
+msgid "md5:b3cd4ab6d29e6b102887f33d7e16e33d"
+msgstr ""
+"어머! 정말 볼거리야! 살아 있는 게\n"
+"다행이네! 저기... 카메라는\n"
+"어디야?"
+
+#: scene/dolpic9:15
+msgid "md5:61ef2a06e9cb57d5efa5dc0cf925a03c"
+msgstr ""
+"난 도시 생활을 이해 못 하겠어...\n"
+"원래 이렇게 흠뻑 젖는 거야?"
+
+#: scene/dolpic9:16
+msgid "md5:fa18546d09665866ba301cba8bee3632"
+msgstr ""
+"그럼 이게 \"델피노섬의 빛나는 눈\"\n"
+"중 하나?"
+
+#: scene/dolpic9:17
+msgid "md5:7ced0110768178c9e64893199851edf6"
+msgstr ""
+"정말 큰 재난이야! ...그래도 좀\n"
+"재밌긴 하네!"
+
+#: scene/dolpic9:18
+msgid "md5:5004a617889bdbd8cac048035a0c80e6"
+msgstr ""
+"이젠 무슨 일이 생기든 상관없어!\n"
+"와하하하하!"
+
+#: scene/dolpic9:19
+msgid "md5:ceb58ae3e8e28a6136b2fc91699cda64"
+msgstr ""
+"내 상자들이 다 떠내려갔을까?"
+
+#: scene/dolpic9:20
+msgid "md5:8365ec9cda631e58d2be2196751ba911"
+msgstr ""
+"이런 난장판은 별로 즐겁지\n"
+"않은데..."
+
+#: scene/dolpic9:21
+msgid "md5:687a2d0cb0b519c7b645d32161e3e8f3"
+msgstr ""
+"저 멍청이 말은 듣고 싶지도 않아!"
+
+#: scene/dolpic9:22
+msgid "md5:97e9abd87c9d7f58cf878157935bde8c"
+msgstr ""
+"저 녀석하고는 이제 영영 끝이라고!"
+
+#: scene/dolpic9:23
+msgid "md5:92e8a4df0da9a00a9e5a4d8880381f83"
+msgstr ""
+"이런 날씨에도 배가 다녀! 대단해!"
+
+#: scene/dolpic9:24
+msgid "md5:34440619036e9659fb4ec7ef3a89091d"
+msgstr ""
+"난 뭔가로 몸을 감싸고 있어야\n"
+"기분이 좋아..."
+
+#: scene/dolpic9:25 scene/dolpic9:26 scene/dolpic9:27 scene/dolpic9:28
+msgid "md5:d2a5c20c800eb15c7f18974744786a5c"
+msgstr ""
+"훨씬 밝아졌어! 샤인들이 돌아온\n"
+"걸까?"
+
+#: scene/dolpic9:29
+msgid "md5:ec224cbd1cfbecd871dfa8f139822f08"
+msgstr ""
+"보트 창고가 가라앉았어! 누가 이런\n"
+"걸 상상했겠어?!"
+
+#: scene/dolpic9:30
+msgid "md5:60237cd933928793a0ddc44dd572a681"
+msgstr ""
+"아빠가 정말 신나 보여!"
+
+#: scene/dolpic9:31
+msgid "md5:a79f171dedfeb04fa0b9c9a0b1d66f67"
+msgstr ""
+"운이 좋으면 물살을 따라갈 수 있을\n"
+"줄 알았지... 그래서 여기까지\n"
+"왔어!"
+
+#: scene/dolpic_ex0:0
+msgid "md5:c54b1b904820aa02e72325b5e789272e"
+msgstr ""
+"야호! 날씨 정말 좋다!"
+
+#: scene/dolpic_ex3:0
+msgid "md5:9c5588a9bcf1896fd33e0f6522fa0e26"
+msgstr ""
+"다시는 아무것도 안 숨길게!\n"
+"정말이야!"
+
+#: scene/dolpic_ex3:1
+msgid "md5:ad3560fce10b8c55e9414d60ea815b03"
+msgstr ""
+"나는 행복의 빨간 새를 찾아다닌\n"
+"지... 벌써 38년째야. 정말 길고\n"
+"긴 여정이지.\n"
+"그런데 요즘은 영영 못 따라잡을 것\n"
+"같은 기분이 들어."
+
+#: scene/mamma0:0
+msgid "md5:9c69df7360205c7e2d70789d49600c08"
+msgstr ""
+"이게 바로 {color:4}모래꽃{color:0}이란다.\n"
+"\n"
+"\n"
+"이 해변에서만 자라는 신기한\n"
+"식물이지. 물을 주면 이상한 일이\n"
+"일어나."
+
+#: scene/mamma0:1
+msgid "md5:eff77198e0ca10724ead224dcfc85848"
+msgstr ""
+"델피노섬은 지상 낙원의 한\n"
+"조각이라고들 하지.\n"
+"\n"
+"그중에서도 젤라토 해변은 햇살이\n"
+"가장 가득한 곳이야!\n"
+"\n"
+"이곳 피안타와 노키들은 여기서\n"
+"축제를 여는 걸 무척 좋아해!\n"
+
+#: scene/mamma0:2
+msgid "md5:93ef9027bfe5bdeb9a26842eeb502e28"
+msgstr ""
+"뭐? 축제라고? 좋았어! 신나게\n"
+"놀자!"
+
+#: scene/mamma0:3
+msgid "md5:619bf04277f72f11a4e7509234fdf05e"
+msgstr ""
+"저 부리 큰 카타쿼크들은 자기\n"
+"구역을 몹시 따져. 너 같은 외지인을\n"
+"보면 난리가 나지!\n"
+"달려와서 하늘로 던져 버리지만,\n"
+"나쁜 뜻은 없어."
+
+#: scene/mamma0:4
+msgid "md5:aa26715a78c2b9f96e4fc1af50f80b67"
+msgstr ""
+"빨간 카타쿼크를 조심해! 정말이야!\n"
+"다칠 수도 있어. 이 해변에 나타난\n"
+"지 얼마 안 됐어."
+
+#: scene/mamma0:5
+msgid "md5:34c0fcd2072f415cfdeac15de60cccab"
+msgstr ""
+"이봐! 여기 물을 더럽히지 마!\n"
+"\n"
+"\n"
+"그리고 {color:4}모래꽃{color:0}을 밟지 마!\n"
+"\n"
+"\n"
+"협조해 줘서 고마워!"
+
+#: scene/mamma0:6
+msgid "md5:37839f59a640611e3d3a36071ec68542"
+msgstr ""
+"전설의 거대한 모래새가 곧 알에서\n"
+"깨어날 거야. 샤인 타워를 연구하는\n"
+"교수님이 그러셨어..."
+
+#: scene/mamma0:7
+msgid "md5:ba8f9491f5b2e7c6d84f1bf3460b48c3"
+msgstr ""
+"아저씨! 이 오두막 마루 밑으로\n"
+"동전이 떨어졌어요. 그 밑에서 잘 안\n"
+"보이면 Y 버튼을 눌러 보세요."
+
+#: scene/mamma0:8
+msgid "md5:54d7f97a21a2ad020bbd84604b5c6b9f"
+msgstr ""
+"이 오두막 지붕 위의 커다란 주스기\n"
+"보이지? 저걸로 특제 스무디를\n"
+"만들어.\n"
+"그런데 서프 카바나에 누가 있던?\n"
+"아이고, 이런! 주인아줌마는\n"
+"아들이랑 산책 나간 모양이네."
+
+#: scene/mamma0:9
+msgid "md5:e1b45db3970f059e033d63a6d2868923"
+msgstr ""
+"{color:4}모래 관문{color:0}이라고 들어 봤어?\n"
+"\n"
+"\n"
+"나타났다가 금세 무너지는\n"
+"모래성이야. 기초가 튼튼하지 않은가\n"
+"봐..."
+
+#: scene/mamma0:10
+msgid "md5:3bcd20095004d81ff1557eaee323a22f"
+msgstr ""
+"이 탑에는 전설의 모래새의 알이\n"
+"모셔져 있어. 그냥 두는 게 아니라\n"
+"따뜻하게 품어 주기도 하지.\n"
+"알은 살아 있으니까 중요한 일이야!\n"
+"저 거대한 거울들 봤지? 햇빛을\n"
+"모아 탑으로 비추는 거야.\n"
+"벌써 100년도 넘게 그러고 있어!\n"
+"대단하지? 더 대단한 건 알이 곧\n"
+"깨어난다는 거야! 그래!\n"
+"전설의 모래새가 곧 나타난다고! 그\n"
+"순간을 볼 생각만 해도 가슴이\n"
+"두근거려!"
+
+#: scene/mamma0:11 scene/mamma1:11 scene/mamma2:13 scene/mamma5:11
+msgid "md5:34a7b88d25b5b6096afcc0cdbdbc0b5c"
+msgstr ""
+"\n"
+"샌드 카바나\n"
+"\n"
+"\n"
+"아무도 없으면 아아아주 오래 기다릴\n"
+"각오를 하세요.\n"
+
+#: scene/mamma0:12 scene/mamma1:12 scene/mamma2:14 scene/mamma5:12
+msgid "md5:0ba9a8b5266d5d5dd366e0ab04ae3f53"
+msgstr ""
+"\n"
+"서프 카바나\n"
+"\n"
+"\n"
+"기간 한정! 소문난 과일 스무디!\n"
+"맛있어요!\n"
+
+#: scene/mamma1:0
+msgid "md5:e4404fbe15412ef1d23f1320f041bcbf"
+msgstr ""
+"잘 들어 둬. 모래꽃을 슬기롭게\n"
+"쓰면... ...평소엔 못 가는 높은\n"
+"곳에도 갈 수 있어.\n"
+"오두막 지붕 같은 곳 말이야..."
+
+#: scene/mamma1:1
+msgid "md5:dd087727eaeae8713f5be24e9331715b"
+msgstr ""
+"저 거울들을 제자리로 돌려놔야 해!\n"
+"당장!"
+
+#: scene/mamma1:2
+msgid "md5:385ae9a1c74a72f71cf2e983b032dcb2"
+msgstr ""
+"알이 너무 걱정돼! 으아아아아!"
+
+#: scene/mamma1:3
+msgid "md5:f0c747dac393d7ba717c4946c1cc61cc"
+msgstr ""
+"좋아, 알을 구하려면 이렇게 해야\n"
+"해.\n"
+"\n"
+"저 커다란 초록 애벌레를 탑에서\n"
+"떼어 내야 하고, 그러려면 거울을\n"
+"제자리로 돌려야 해.\n"
+"그러니까 거울 위에 있는\n"
+"플런젤로들을 없애야지! 그럼 거울의\n"
+"열기에 애벌레가 움직일 거야! 휴!\n"
+"멋진 작전이지!"
+
+#: scene/mamma1:4
+msgid "md5:b172a12934b2e09742af6c2ecf98c369"
+msgstr ""
+"이 녀석은 말뿐이야! 직접 하는 법이\n"
+"없다니까!"
+
+#: scene/mamma1:5
+msgid "md5:b1f54bcdd2271ea1691ebe7f06b85af3"
+msgstr ""
+"으, 영 느낌이 안 좋아!"
+
+#: scene/mamma1:6
+msgid "md5:36f50ebf569212a02c27771ba5c9e305"
+msgstr ""
+"거울 위에 있는 저것들...\n"
+"\n"
+"\n"
+"거울을 흔들면 떨어뜨릴 수 있지\n"
+"않을까..."
+
+#: scene/mamma1:7
+msgid "md5:ab3e14a9e97ee2b49e714cdc77d542c5"
+msgstr ""
+"빨리 손을 쓰지 않으면 모래새가 못\n"
+"깨어나!"
+
+#: scene/mamma1:8
+msgid "md5:eb19d8b134a5694305e7539fb92eeb8d"
+msgstr ""
+"잘 보면 야자나무가 두 종류야.\n"
+"뾰족한 잎이 없는 건 꼭대기까지\n"
+"올라갈 수 있어."
+
+#: scene/mamma1:9
+msgid "md5:53548f9458930de8b341c287e70eb3db"
+msgstr ""
+"저 거울 위를 걷는 놈들한테 물을\n"
+"뿌리면 어떨까? 통할까?"
+
+#: scene/mamma1:10
+msgid "md5:498ca14a5b13d0335242abea4718aab6"
+msgstr ""
+"몇 년이나 알을 관찰해 왔지만 이런\n"
+"일은 처음이야! 신성한 알이\n"
+"무사하기를."
+
+#: scene/mamma1:13
+msgid "md5:74adb8b025d3880fadf4af3a632a396f"
+msgstr ""
+"비상! 비상! 탑 꼭대기를 봐!"
+
+#: scene/mamma1:14
+msgid "md5:f227e495b087bfcdfe4fbcba338ce7a8"
+msgstr ""
+"이상한 녀석이 탑에 몸을 말고\n"
+"낮잠을 자고 있어! 전설의 모래새\n"
+"알이 위험해!"
+
+#: scene/mamma2:0
+msgid "md5:b0cae62d5f42a10020f9a0313fd767d5"
+msgstr ""
+"모래꽃은 내가 지킨다! 두고 봐!\n"
+"으그그! 끙!"
+
+#: scene/mamma2:1
+msgid "md5:d61e416549723402d0d77dac2395d580"
+msgstr ""
+"모래꽃을 밟지 마!"
+
+#: scene/mamma2:2
+msgid "md5:b8895a1b41ad18d75f32b4707041ebb2"
+msgstr ""
+"으아앙! 이쪽으로 오지 마!"
+
+#: scene/mamma2:3
+msgid "md5:82659a952b452cf1f02c85455615d2be"
+msgstr ""
+"지, 지, 진정하세요, 애, 애,\n"
+"애벌레 님! 차, 차근차근\n"
+"이야기로... 으아아아악!"
+
+#: scene/mamma2:4
+msgid "md5:a05c115f4e37cd8978ae64b97212f303"
+msgstr ""
+"꺄아악! 깔리겠어!"
+
+#: scene/mamma2:5
+msgid "md5:8205865e6f463b32e1f2b79a1b7d70a4"
+msgstr ""
+"저 애벌레, 자다가 기분이 단단히\n"
+"상했나 봐!"
+
+#: scene/mamma2:6
+msgid "md5:da6f242c69523b37e49e96f5298e50da"
+msgstr ""
+"저 큰 벌레 때문에 해변엔 거의 못\n"
+"가. 덕분에 손님은 아주 많지만."
+
+#: scene/mamma2:7
+msgid "md5:327ef5976d8bcce5d9ea2bd3e77afb61"
+msgstr ""
+"오늘은 산책을 못 하겠네! 아쉽다."
+
+#: scene/mamma2:8
+msgid "md5:91e9da592edc0d95df6a8a0b40cc0514"
+msgstr ""
+"주인아줌마랑 아들은 무사할까..."
+
+#: scene/mamma2:9
+msgid "md5:e5b15e3450fda38401256b87f0c0f03d"
+msgstr ""
+"저 벌레는 배를 밟으면 없앨 수\n"
+"있을 거야. 저 거대한 놈을 뒤집는\n"
+"방법은 모르겠지만..."
+
+#: scene/mamma2:10
+msgid "md5:b9ee820ec7f1a4c7baef40922fea29ec"
+msgstr ""
+"이제 곧 깨어날 거야! 뭐가\n"
+"깨어나냐고?! 당연히 전설의 모래새\n"
+"알이지!"
+
+#: scene/mamma2:11
+msgid "md5:dd775a29cf50e87ac5ac84815758aff8"
+msgstr ""
+"하필 오늘 저 녀석이 있다니\n"
+"실망이야. 정말로... 젤라토 해변에\n"
+"자주 오는 것도 아닌데!"
+
+#: scene/mamma2:12
+msgid "md5:efab184fff925b1e9a7dcc8926afd056"
+msgstr ""
+"우리 어디서 만난 적 없나? 낯이\n"
+"익은데... 아무튼 저 애벌레를 혼내\n"
+"주고 와! 가하하하!"
+
+#: scene/mamma3:0
+msgid "md5:7b1610634de6acac36209b06adb12a31"
+msgstr ""
+"커다란 애벌레가 드디어 없어졌어.\n"
+"휴!\n"
+"\n"
+"이제 마음 놓고 모래꽃을 돌볼 수\n"
+"있겠네!"
+
+#: scene/mamma3:1
+msgid "md5:04f48cd5e607d32b793fd5b3d651b76e"
+msgstr ""
+"나도 어릴 땐 꽤 개구쟁이였지.\n"
+"그런데도 어느새 아이들한테 \"조용히\n"
+"해!!!\" 하고 소리치고 있다니까."
+
+#: scene/mamma3:2
+msgid "md5:d983826acc0890a461c6061a85faee1f"
+msgstr ""
+"저쪽의 색다른 모래 위를 미끄러져\n"
+"내려가면 정말 재밌어. 하지만 여기\n"
+"앉아 경치를 즐기는 것도 좋지."
+
+#: scene/mamma3:3
+msgid "md5:0b20f196c4fbc53835802a7ed16ef047"
+msgstr ""
+"여기서 보이려나...?\n"
+"\n"
+"\n"
+"저쪽에 아주 예쁜 산호초가 있어!"
+
+#: scene/mamma3:4
+msgid "md5:87c4077e919855302a4e8d3d737f6745"
+msgstr ""
+"이 녀석은 노키인데 헤엄을 잘 못\n"
+"쳐! 하!"
+
+#: scene/mamma3:5
+msgid "md5:02a96a40c27d775062f6475be282836f"
+msgstr ""
+"있잖아! 모래새가... 드디어\n"
+"깨어났어! 하지만 찾아도 소용없어.\n"
+"바로 날아가 버렸거든."
+
+#: scene/mamma3:6
+msgid "md5:dd19359bf3bd4a6d035df7e36b6e7593"
+msgstr ""
+"이 아이는 저 아래 구멍에\n"
+"뛰어들겠다는 말만 해. 위험한\n"
+"정도가 아니라 불가능해! 응?\n"
+"넌 할 수 있다고?"
+
+#: scene/mamma3:7
+msgid "md5:a60e4c365b5d20e86dd513af3efa30e9"
+msgstr ""
+"미끄러져 내려가서 저 아래 발판으로\n"
+"뛰어내리고 싶어.\n"
+"\n"
+"거기서 튀어 오르면 저 구멍에 쏙\n"
+"들어갈 것 같아!"
+
+#: scene/mamma3:8
+msgid "md5:30889ef9a578b61f898b629b165b924d"
+msgstr ""
+"{close}오늘은 가족이 노는 날이라 가게는\n"
+"쉽니다. 아들이 미끄러져 내려오면\n"
+"다시 위로 던져 줄 거야.\n"
+"...그런데 도무지 내려오질 않네...{speed:50} {speed:0}"
+
+#: scene/mamma3:9
+msgid "md5:0dc100560f6ddba9e2d99d979503406f"
+msgstr ""
+"{close}나도 언젠가 저 던지기를 해 보고\n"
+"싶어!{speed:50} {speed:0}"
+
+#: scene/mamma3:10
+msgid "md5:57c6e0963905ac7103408da43eace76e"
+msgstr ""
+"깨... 깨... 깨어났어! 전설의\n"
+"모래새가 태어났어! 탑을 부수고\n"
+"날아가 버렸어! 예상 밖이야..."
+
+#: scene/mamma3:11
+msgid "md5:fe8779d0b9a3d6321a326670c0416c4e"
+msgstr ""
+"\n"
+"샌드 카바나\n"
+"\n"
+"\n"
+"오늘은 쉽니다\n"
+
+#: scene/mamma3:12 scene/mamma4:14
+msgid "md5:81dfc6e7c073aa16cab094ee010a00ce"
+msgstr ""
+"\n"
+"서프 카바나\n"
+"\n"
+"\n"
+"오늘은 쉽니다 (그냥 쉬고\n"
+"싶어서요.)\n"
+
+#: scene/mamma4:0
+msgid "md5:5483bb031075941efdb62ea6857a96fc"
+msgstr ""
+"너 정말 기운이 넘치는구나! 대단해!"
+
+#: scene/mamma4:1
+msgid "md5:e13ef7a9aaaaefc63a25e0e121532743"
+msgstr ""
+"요즘 몬테맨이 여기저기\n"
+"나타난다니까!"
+
+#: scene/mamma4:2
+msgid "md5:e9603b956185fe2699fac32e081a05c4"
+msgstr ""
+"이것도 일종의 축제지? 그렇지!\n"
+"신나게 놀자!"
+
+#: scene/mamma4:3
+msgid "md5:6e479223728aaf546e4eee23d9f49283"
+msgstr ""
+"내가 보기엔 이런 시합은 힘\n"
+"낭비야."
+
+#: scene/mamma4:4
+msgid "md5:2f8e461c34b6b94e8c20c65a7075b7db"
+msgstr ""
+"이 녀석은 경주마다 꼴찌야!"
+
+#: scene/mamma4:5
+msgid "md5:20f0d8f92f78a92a8642287332c6bd92"
+msgstr ""
+"땀을 흠뻑 흘리고 나서 바다에\n"
+"뛰어들자!"
+
+#: scene/mamma4:6
+msgid "md5:b0991ccda1e3b20ebd156a6b6590c397"
+msgstr ""
+"여기에 노점을 열었으면 돈 좀\n"
+"벌었을 텐데..."
+
+#: scene/mamma4:7
+msgid "md5:511d51a91c46ae487cc8b75d7522a006"
+msgstr ""
+"몬테맨은 정말... 하나도 안 멋져!"
+
+#: scene/mamma4:8
+msgid "md5:7b72956d32adf293af1ce591c59aa6be"
+msgstr ""
+"몬테맨을 이길 수 있는 특제 주스?\n"
+"미안하지만 그런 건 만들 줄\n"
+"몰라요..."
+
+#: scene/mamma4:9
+msgid "md5:371a89379b8b0619265fd42ec7445d06"
+msgstr ""
+"응? 결승점만 찾으면 어느 길이든\n"
+"괜찮다고?"
+
+#: scene/mamma4:10
+msgid "md5:cfd69356a9f4228aabb8fa1db98e7ed1"
+msgstr ""
+"전설의 모래새가 가 버렸어...\n"
+"\n"
+"\n"
+"조금만 더 우리 곁에 있어 줬으면..."
+
+#: scene/mamma4:11
+msgid "md5:18da297b26e7f893ce11c6dd4ada72d5"
+msgstr ""
+"결승점은... 저쪽이다!!"
+
+#: scene/mamma4:12
+msgid "md5:071763072ff9912f9ccd014ba5d20f21"
+msgstr ""
+"건강이 최고야! 그와하하하!"
+
+#: scene/mamma4:13
+msgid "md5:84d5d597832ff8a49509ce744028d31a"
+msgstr ""
+"\n"
+"샌드 카바나\n"
+"\n"
+"\n"
+"몬테맨을 이겨라! 결승점은 언덕 위!\n"
+
+#: scene/mamma4:15
+msgid "md5:46ad4d42feb591c07c9623efc366947b"
+msgstr ""
+"난 땀 냄새 나는 남자는 별로야...\n"
+"뚜뚜뚜!"
+
+#: scene/mamma4:16
+msgid "md5:699d4d60e6b8422d768ca608a2353829"
+msgstr ""
+"다들 힘내요! 뚜뚜뚜..."
+
+#: scene/mamma4:17
+msgid "md5:5bb482ea08e77792e3c354136704887d"
+msgstr ""
+"두디두디! 두들리밥!\n"
+
+#: scene/mamma4:18
+msgid "md5:8e63d789fd9ec7a5230e70d21e06f25d"
+msgstr ""
+"오예! 오예! 가끔은 춤을 안 출\n"
+"수가 없다니까! 미안!"
+
+#: scene/mamma4:19
+msgid "md5:efaa2756de1845569291d1a860fc0d67"
+msgstr ""
+"내가 바로 몬테맨! 자, 저 깃발까지\n"
+"경주를 하자!"
+
+#: scene/mamma4:20
+msgid "md5:9bcd1dd4a79a66dfad30be2925cd32aa"
+msgstr ""
+"결승 깃발까지 달리는 경주! 승자는\n"
+"오직 한 명! 참고로 현재 기록은\n"
+"{value:1}. 준비됐나? 그럼 준비...\n"
+"출바아아아알!"
+
+#: scene/mamma4:21
+msgid "md5:088fd74026dedbb29aecad5f6bc17772"
+msgstr ""
+"헉헉, 후... 너 꽤 하는군! 제법\n"
+"빨라! 내 너를 아주 조금 다시\n"
+"봤다! 아주 조금! 또 만나자!\n"
+"그럼... 안녕!"
+
+#: scene/mamma4:22
+msgid "md5:694fcadbd421253cd57b72abe325c3a1"
+msgstr ""
+"이 느려 터진 물렁이 비스킷 같으니!\n"
+"비웃지 않을 수 없군! 하! 다음엔\n"
+"진짜 실력을 보여 주시지!\n"
+"우린 또 겨루게 될 거야! 차오!"
+
+#: scene/mamma4:23
+msgid "md5:05065c5bd07d12d74f53c9f83de26e76"
+msgstr ""
+"하고 싶은 말은 그게 다다! 자,\n"
+"저리 가라! 가!"
+
+#: scene/mamma5:0
+msgid "md5:9ad4519809681b0e628eb2a2d4c7320a"
+msgstr ""
+"심심하다고 하지 마. 가끔 물이나\n"
+"뿌려 주라고."
+
+#: scene/mamma5:1
+msgid "md5:3fd85d61009d0fe1637d3ee953d008a9"
+msgstr ""
+"우리한테 그런 축제는 없는 것\n"
+"같은데!"
+
+#: scene/mamma5:2
+msgid "md5:1c95918a97b44300bd0deaf9b18e6d3f"
+msgstr ""
+"엄마! 산호초에서 축제 하는\n"
+"거예요?"
+
+#: scene/mamma5:3
+msgid "md5:6d63cd6f51cd94a65af45a1777fd16ea"
+msgstr ""
+"산호초는 여기서 보는 게 좋아...\n"
+"안전하기도 하고!"
+
+#: scene/mamma5:4
+msgid "md5:e5ae7c13478580908f8f120a99cdf6f1"
+msgstr ""
+"이 녀석이 헤엄을 정말 못 친다고\n"
+"말했지? 하하하하!"
+
+#: scene/mamma5:5
+msgid "md5:b66605c6247df9bd7238c665270a7f1c"
+msgstr ""
+"저기, 아저씨? 산호초가 어디\n"
+"있는지 알죠? 거기 뭔가 반짝이는\n"
+"게 있어요... 틀림없어요. 그 눈빛!\n"
+"전에도 봤어요! 다녀오세요!"
+
+#: scene/mamma5:6
+msgid "md5:77f4160fd11722d13350162e0123b541"
+msgstr ""
+"안 돼! 안 돼! 보기엔 예뻐도 거긴\n"
+"위험해!"
+
+#: scene/mamma5:7
+msgid "md5:64e67adc0b0e75c3f834fade10290bf1"
+msgstr ""
+"엄마, 산호초에 놀러 가도 돼요?"
+
+#: scene/mamma5:8
+msgid "md5:3b34be6170371b057bb5aa64ec611525"
+msgstr ""
+"산호초?\n"
+"\n"
+"\n"
+"그래, 바다에 있는 저 바위 많은\n"
+"곳이야.\n"
+"\n"
+"그래, 가게 왼쪽! 바로 거기!"
+
+#: scene/mamma5:9
+msgid "md5:23af40429d8087c6da25fcbc76987709"
+msgstr ""
+"산호초에서 누가 빨간 동전을\n"
+"찾았대... 하지만 거기엔 바다\n"
+"밑으로 끌고 가는 물고기가 있어!"
+
+#: scene/mamma5:10
+msgid "md5:eaed4999c843ef7b88fe7683b4b89985"
+msgstr ""
+"흠, 그냥 작은 새나 살까..."
+
+#: scene/mamma6:0
+msgid "md5:ef211b37bcb41b9bde2af00006137986"
+msgstr ""
+"급하다고 모래꽃을 밟지는 말아\n"
+"줘요, 아저씨!"
+
+#: scene/mamma6:1
+msgid "md5:d9a5a88d993228df8224f3cf815054f4"
+msgstr ""
+"곧 수박 축제야! 너무 기다려져!"
+
+#: scene/mamma6:2
+msgid "md5:835260a262bf070c7bb7f20602c38fc0"
+msgstr ""
+"엄마아아! 수박 축제는 언제\n"
+"시작해요?"
+
+#: scene/mamma6:3
+msgid "md5:ea5019729b775e559f5bbaa65e2e3734"
+msgstr ""
+"이제 곧 수박 축제가 시작돼!\n"
+"수박은 바깥 해변에서 먹어야\n"
+"제맛이지!\n"
+"씨가 나오면 그냥 뱉으면 되니까!\n"
+"퉤에에엣! 난 그게 정말 좋아!"
+
+#: scene/mamma6:4
+msgid "md5:f16e7b17cfeee0c9f7806cf69be96ce8"
+msgstr ""
+"수박 얘기만 나오면 이 녀석은\n"
+"딴사람이 된다니까!"
+
+#: scene/mamma6:5
+msgid "md5:6fc7a82506709e18f5b281d07b41c113"
+msgstr ""
+"이봐! 너! 날 그만 협박해! 뭐?\n"
+"네가 아니었어?"
+
+#: scene/mamma6:6
+msgid "md5:fe4dd37c06002ea5f6d295b98b56498f"
+msgstr ""
+"오늘 널 참 자주 보네!"
+
+#: scene/mamma6:7
+msgid "md5:8995bf31e88a6d7ef1c2240ed2edf9ef"
+msgstr ""
+"아저씨! 어떻게 둘로 갈라졌어요?!"
+
+#: scene/mamma6:8
+msgid "md5:81b358dab779671ab4622a7f3fe82cfd"
+msgstr ""
+"축제 준비할 시간이야!"
+
+#: scene/mamma6:9
+msgid "md5:767446c47efa22e4a9404307268343cf"
+msgstr ""
+"{close}한창 좋은 시간을 보내고 있었는데!{speed:50}\n"
+"{speed:0}"
+
+#: scene/mamma6:10
+msgid "md5:eb2370aafce2db464a139de05dd59994"
+msgstr ""
+"이 녀석은 너무 작아. 더 큰 새를\n"
+"사고 싶어..."
+
+#: scene/mamma6:11
+msgid "md5:1eae1cf0030c6376f7983282011e035e"
+msgstr ""
+"\n"
+"샌드 카바나\n"
+"\n"
+"\n"
+"곧 수박 축제입니다! 준비되셨나요?\n"
+
+#: scene/mamma6:12
+msgid "md5:6fbf5bdffbd1561c91c836c80c17bfc0"
+msgstr ""
+"\n"
+"서프 카바나\n"
+"\n"
+"\n"
+"곧 수박 축제입니다! 준비되셨나요?\n"
+
+#: scene/mamma6:13
+msgid "md5:f976f6d7d858f8176df30ed8532e8379"
+msgstr ""
+"젠장! 아직 안 끝났어!"
+
+#: scene/mamma7:0
+msgid "md5:38ebb398719451d3c07368afb49ecbe1"
+msgstr ""
+"지금은 내 수박이 제일 큰 것\n"
+"같은데... 누가 더 큰 걸 가져오면\n"
+"어쩌지?! 안 돼!"
+
+#: scene/mamma7:1
+msgid "md5:d320081b9781c1270ab227b2a36fd90f"
+msgstr ""
+"아이들한테 스무디를 사 주려고\n"
+"했는데, 이젠..."
+
+#: scene/mamma7:2
+msgid "md5:a35676804143c07ce746f306f8ec0863"
+msgstr ""
+"와아! 와아아아! 수박 축제다!\n"
+"신나게 놀자! 놀자!"
+
+#: scene/mamma7:3
+msgid "md5:86e99da1ba98dfa6c68059785d87dfee"
+msgstr ""
+"올해는 대회에 안 나가. 응. 미안.\n"
+"난 그냥 앉아서 수박 먹는 걸로\n"
+"충분해..."
+
+#: scene/mamma7:4
+msgid "md5:d999630e634aefd6cce4bfdf2039d2eb"
+msgstr ""
+"저 사람은 지는 게 싫어서 안\n"
+"나가는 거야!"
+
+#: scene/mamma7:5
+msgid "md5:8292d5d59ee36b32e07fca65bf030fc3"
+msgstr ""
+"지금부터 수박 축제를\n"
+"시이이이작합니다! 난 왜 여기 서\n"
+"있어야 하지?\n"
+"스무디나 마시고 싶은데!"
+
+#: scene/mamma7:6
+msgid "md5:75827a0f7447e52b347e4773d364c618"
+msgstr ""
+"수박에 소금을 뿌려 먹는 사람은...\n"
+"...이 대회에 나올 수 없어. 안\n"
+"돼. 절대 금지야. 왜냐고?\n"
+"몰라, 옛날부터 있던 규칙이야..."
+
+#: scene/mamma7:7
+msgid "md5:b299ee13812653df7cfcbf156a589bfc"
+msgstr ""
+"아저씨! 수박 대회에 안 나가요?"
+
+#: scene/mamma7:8
+msgid "md5:12ad99cd2a1aca127a92d59d01b9565e"
+msgstr ""
+"제일 큰 수박으로 스무디를 만들고\n"
+"싶어! 정말 맛있는 걸로! 그걸\n"
+"샤인들에게 줄 거야!\n"
+"늘 우리를 위해 애써 주니까\n"
+"고마움의 표시로! 알지?"
+
+#: scene/mamma7:9
+msgid "md5:27f26b6778e54e114cc371cd235869cc"
+msgstr ""
+"언덕 위는 찾아봤어?"
+
+#: scene/mamma7:10
+msgid "md5:980182199f492d6e8673e82c55ee1533"
+msgstr ""
+"이 가게 주인은 수박에 푹 빠져\n"
+"있어!"
+
+#: scene/mamma7:11
+msgid "md5:631741b25d5649cfdf34a677b9d017b4"
+msgstr ""
+"옆에 있는 녀석이 동전을 억지로\n"
+"쥐여 주더니... 수박을 바꾸게 했어.\n"
+"그래! 내 게 훨씬 컸는데!\n"
+"정말 못됐어!"
+
+#: scene/mamma7:12
+msgid "md5:4ce1bbe3663d5acaaebeddfc9e14cb6a"
+msgstr ""
+"자, 어때? 내 게 제일 크지?\n"
+"그렇지? 우승은 따 놓은 거나\n"
+"마찬가지야! 와하하하!"
+
+#: scene/mamma7:13
+msgid "md5:1878b910818499cb8c47d26e6b7165b7"
+msgstr ""
+"이제 샤인들에게 최고의 수박 주스를\n"
+"만들어 줄 수 있어! 덕분에 해마다\n"
+"이어 온 전통을 지켰어!"
+
+#: scene/mamma7:14
+msgid "md5:1999929a294be4901077e3a175beee0a"
+msgstr ""
+"\n"
+"샌드 카바나\n"
+"\n"
+"\n"
+"수박 축제, 해변 서쪽에서 지금\n"
+"시작!\n"
+
+#: scene/mamma7:15
+msgid "md5:521a98d919d97a622f59cf257331890a"
+msgstr ""
+"\n"
+"서프 카바나\n"
+"\n"
+"\n"
+"수박 축제는 여기서 시작!\n"
+
+#: scene/mamma7:16
+msgid "md5:6308891ee8f5e864c834ae29c9413f5b"
+msgstr ""
+"수박을 굴려서 이 부두를 건너\n"
+"가게까지 오면 돼. 뚜뚜뚜 뚜!"
+
+#: scene/mamma7:17
+msgid "md5:845da49e66c08714f2d60a236703b202"
+msgstr ""
+"수박 축제가 곧 끝나! 서둘러,\n"
+"서둘러! 힘내고... 뚜뚜!"
+
+#: scene/mamma7:18
+msgid "md5:9e2b86954908ff48170c038b7cdbe281"
+msgstr ""
+"아니, 아니, 아니야! 그건 너무\n"
+"작아. 정말 조그맣네. 저기 있는 셋\n"
+"중에서 골라야겠군..."
+
+#: scene/mamma7:19
+msgid "md5:f118c5e98b95f8ff313d2cfc0cd2c405"
+msgstr ""
+"흐으으음... 뭐, 나쁘지 않군.\n"
+"하지만 대단하지도 않아. 저기 있는\n"
+"셋보다 크지 않은걸..."
+
+#: scene/mamma7:20
+msgid "md5:0dfdbcb853ee3c5107924c28b9f7ec68"
+msgstr ""
+"우와! 이렇게 큰 수박은 처음 봐!!\n"
+"이건 잴 필요도 없어! 네가\n"
+"우승이야!"
+
+#: scene/mare0:0
+msgid "md5:5a1a33e4a47c0448a074702d8eb7a59e"
+msgstr ""
+"오오, 어서 오시게! 마리오\n"
+"님이시지요? 말씀 많이 들었습니다!\n"
+"네, 다 좋은 이야기뿐이었지요!\n"
+"저로 말하자면 낚시밖에 모르는\n"
+"늙은이랍니다. 그런데 요즘 아주 큰\n"
+"골칫거리가 있어서...\n"
+"저 위를 좀 보시지요."
+
+#: scene/mare0:1
+msgid "md5:7a4fad8b91cb4520f67415d5cbad3d3a"
+msgstr ""
+"누구 짓인지 모르지만 폭포를 마개로\n"
+"막아 버렸습니다!\n"
+"\n"
+"아름다운 우리 만이 더러워진 건\n"
+"분명 그 때문이지요! 낚시도 못 하고\n"
+"있습니다! 그래서 부탁드립니다.\n"
+"그 마개를 뽑아 주십시오! 부디 이\n"
+"늙은이의 소원을... 콜록! 쿨럭!\n"
+"쿨럭! 네? 해 주신다고요?!\n"
+"오, 고맙습니다! 정말 고맙습니다!\n"
+"역시 믿을 만한 분이군요. 마개 위에\n"
+"있는 녀석을 조심하십시오!"
+
+#: scene/mare0:2
+msgid "md5:2aa9b0efb8468d17f3ba1747a9436a6b"
+msgstr ""
+"가는 길에 저 낙서도 좀 지워\n"
+"주시겠습니까? 고맙습니다!\n"
+"효호호호!"
+
+#: scene/mare0:3
+msgid "md5:8fb743cf4643f664dcf65e1a0552be82"
+msgstr ""
+"아, 네가 마리오야!? 저 아래 계신\n"
+"분은 우리 선생님... 아니,\n"
+"할아버지야! 헤헤!\n"
+"마개는 저 위쪽에 있어... 하지만\n"
+"조심해! 마개 위에 이상한 녀석이\n"
+"앉아 있어.\n"
+"너무 가까이 가면 폭발물을\n"
+"던진다고! 도움이 필요할 것 같아서\n"
+"이 점프대를 준비했어.\n"
+"물을 뿌리면 작아져서 들고 다니기\n"
+"편해. 꼭 써 줘!"
+
+#: scene/mare0:4
+msgid "md5:3703bf2285352b26ea980fc8a48d5ad3"
+msgstr ""
+"아, 안녕하세요! 저는 여기 살면서\n"
+"배를 빌려주는데요... 배가 다\n"
+"떠내려가 버려서 지금은 힘드네요..."
+
+#: scene/mare0:5 scene/mare1:5 scene/mare3:7 scene/mare4:3 scene/mare5:3 scene/mare6:2 scene/mare7:5
+msgid "md5:cf4de0b56442304a644c7d016f3b0873"
+msgstr ""
+"진흙배 대여소\n"
+"-90,000코인- 진흙배는\n"
+"재밌어요! 어서 타세요!\n"
+
+#: scene/mare1:0
+msgid "md5:044e165737be30faec614ad16e8af032"
+msgstr ""
+"훌륭합니다! 역시 마리오 님!\n"
+"\n"
+"\n"
+"폭포를 원래대로 되돌려 주셨군요!\n"
+"브라보! 네? 바다가 아직\n"
+"더럽다고요? 이상하군...\n"
+"제 생각이 완전히 빗나간\n"
+"모양입니다! 효호호 쿨럭!\n"
+"괜찮습니다.\n"
+"진짜 원인을 알 것도 같습니다...\n"
+"자, 대단한 보답은 아닙니다만...\n"
+"\n"
+"노키만의 가장 깊은 비밀 하나를\n"
+"알려 드리지요!"
+
+#: scene/mare1:1
+msgid "md5:71f644a788e6a91c17b9cbf459f76e64"
+msgstr ""
+"사실 이 만에는 옛 노키 왕의\n"
+"무덤이 있습니다! 벽화에 물을\n"
+"뿌리면 대개 길이 열리지요.\n"
+"마치 마법처럼! 그리고 그 길 중\n"
+"하나가 숨겨진 샤인으로 이어집니다!\n"
+"정말입니다! 모두 사실이에요!\n"
+"아마도..."
+
+#: scene/mare1:2
+msgid "md5:97369c7e66770ca12ec114d4930a0fb2"
+msgstr ""
+"벽화에 물을 뿌리십시오! 효호호호!"
+
+#: scene/mare1:3
+msgid "md5:dc2a876097a3bf7bcd48da179f055fa3"
+msgstr ""
+"마리오, 아까는 정말 고마웠어! 정말\n"
+"굉장했다고! 내 새 선생님이 되어\n"
+"줄래? 아니... 아무것도 아니야!\n"
+"할아버지가 저 앞에 계시는데 할\n"
+"말이 있으시대."
+
+#: scene/mare1:4
+msgid "md5:78a66108b990b1ef7e3f94c6aeea47a4"
+msgstr ""
+"폭포가 원래대로 돌아와서 다시\n"
+"장사할 수 있게 됐어요! 고마워요,\n"
+"마리오 님!\n"
+"보답으로 제 배를 언제든지 쓰세요!\n"
+"...물론 공짜예요! 그런데 노가\n"
+"없네요...\n"
+"그 펌프로 움직이셔야겠어요, 네?"
+
+#: scene/mare2:0
+msgid "md5:3268f207983a470e0cad91231b285aaf"
+msgstr ""
+"{close}알았습니다! 그래요! 드디어\n"
+"알아냈습니다! 뭘 알아냈냐고요?\n"
+"\n"
+"바다가 더러워진 문제의\n"
+"해결책이지요! 그 해결책은 바로\n"
+"당신입니다!\n"
+"바다 밑으로 가셔야 합니다! 물론\n"
+"지금 당장은 무리지요... 그래서\n"
+"실력을 갈고닦을 곳을 마련했습니다!\n"
+"붑밥 붑디두! 짜잔!{speed:80} {speed:0}"
+
+#: scene/mare2:1
+msgid "md5:6110dce6b1882a1451f7ff77f410cfc4"
+msgstr ""
+"{close}이걸 쓰면 물속에 훨씬, 훨씬 오래\n"
+"있을 수 있습니다! 플러드로\n"
+"움직이며 빨간 동전을 모으세요.\n"
+"하지만 무리하지는 마십시오! 공기가\n"
+"모자라면 이렇게 하세요...\n"
+"\n"
+"보통 동전을 모아 게이지를 채우면\n"
+"됩니다. 자, 시작할까요?{speed:80} {speed:0}"
+
+#: scene/mare3:0
+msgid "md5:9980e52571b3fa77c993b07e57e5cc94"
+msgstr ""
+"준비가 되신 것 같군요! 바다를\n"
+"더럽히는 건... 바로 거대한\n"
+"장어입니다!\n"
+"우리 조상들의 옛 터전에 들어와...\n"
+"...바다 밑에서 지독한 충치를 앓고\n"
+"있지요. 한번 보시지요..."
+
+#: scene/mare3:1
+msgid "md5:833703b1b260cd783e0b5b7ca1fe1b94"
+msgstr ""
+"마개가 뽑힌 폭포 덕분에 오염된\n"
+"물에 틈이 생겼습니다... ...거기로\n"
+"들어가면 됩니다! 곧장 뛰어드세요!\n"
+"바다 밑까지 잠수해서 장어의 이를\n"
+"닦아 주십시오! 그러면 아픔이\n"
+"가시고 온 곳으로 돌아갈 겁니다!\n"
+"틀림없습니다! 자, 용기를 내어\n"
+"잠수!"
+
+#: scene/mare3:2
+msgid "md5:ba5ed7065395c143d5604220595e296a"
+msgstr ""
+"자, 뛰어들어 볼까요?"
+
+#: scene/mare3:3
+msgid "md5:059e39e39dd8d222c6829ce699d912dd"
+msgstr ""
+"아, 마리오! 드디어 바다 밑으로\n"
+"가는구나! 할아버지가 위에서\n"
+"기다리고 계셔.\n"
+"참, 이거 쓰는 거 잊지 마..."
+
+#: scene/mare3:4
+msgid "md5:12950fcf4e18d76753d2cdecc7247ff3"
+msgstr ""
+"이 밧줄을 쓰면 할아버지한테 빨리\n"
+"갈 수 있어..."
+
+#: scene/mare3:5
+msgid "md5:29f980196c85f994c42eaefae089e8e8"
+msgstr ""
+"제발 우리를 도와줘!"
+
+#: scene/mare3:6 scene/mare4:2 scene/mare5:2 scene/mare6:1 scene/mare7:4
+msgid "md5:1d8fe166ad2be7aee4043fea1e82860a"
+msgstr ""
+"신세 졌어요, 마리오 님! 이제\n"
+"장사가 다시 잘돼요! 원하실 때\n"
+"언제든지 공짜로 배를 쓰세요, 네?\n"
+"노가 없으니 플러드를 쓰셔야 해요!"
+
+#: scene/mare4:0
+msgid "md5:f63108b78649f53127e81381b1be7f37"
+msgstr ""
+"이제 우리 노키들이 모두 집으로\n"
+"돌아올 거야! 다 네 덕분이야!\n"
+"고마워! 그런데 저 녀석 알아?\n"
+"아까부터 저 위에서 널 기다리고\n"
+"있던데..."
+
+#: scene/mare4:1
+msgid "md5:8818cec88985451adfbbe1560322916d"
+msgstr ""
+"덕분에 우리 만이 다시 깨끗해졌어!\n"
+"고마워!"
+
+#: scene/mare4:4
+msgid "md5:a7ee5c19b5560009a4585cbdc3e9f649"
+msgstr ""
+"호호! 어리석은 자여! 내가 바로\n"
+"몬테맨! 그래, 나다! 자, 저\n"
+"깃발까지 승부를 신청한다!"
+
+#: scene/mare4:5
+msgid "md5:790cf1c4dc662a0079639ee8d07b0ab8"
+msgstr ""
+"결승점까지 달리는 경주! 최고\n"
+"기록은 {value:6}. 준비됐나? 그럼\n"
+"준비... 출바아아아알!"
+
+#: scene/mare4:6
+msgid "md5:59b320e62e7eabd409103a7a56874302"
+msgstr ""
+"후우... 하아... 헉헉! 정말\n"
+"빠르군! 마치 물고기 같아!\n"
+"\n"
+"내가 생각한 느림보 조개잡이는 아닌\n"
+"모양이군! 또 겨루자! 기다려라!"
+
+#: scene/mare4:7
+msgid "md5:8d22f0c5681a05596d3d57e449a3aee1"
+msgstr ""
+"하! 한심한 조개잡이 같으니! 비웃어\n"
+"주마! 흥!\n"
+"\n"
+"너무 느려 터졌으니 다음엔 좋은\n"
+"오리발이라도 가져오시지! 잘 가라!"
+
+#: scene/mare4:8
+msgid "md5:9566ee4624b0ca0d07f5374befccb2df"
+msgstr ""
+"할 말은 그게 다다! 자, 썩\n"
+"물러가라!"
+
+#: scene/mare5:0
+msgid "md5:b4a31348395f93f829fdd29b1edc2c6d"
+msgstr ""
+"마리오 님, 아무래도 당신은 우리\n"
+"운명과 엮이신 모양입니다.\n"
+"\n"
+"아름다운 우리 땅 위에 다른 세계로\n"
+"가는 길이 열렸습니다. 물론 가\n"
+"주시겠지요? 그럼요!\n"
+"꼭 가셔야 합니다! 이런 일에\n"
+"끌어들여 죄송합니다! 행운을\n"
+"빕니다! 여기서 응원하겠습니다!\n"
+"안녕히!"
+
+#: scene/mare5:1
+msgid "md5:208811593da3c3929e190dd008aea0d1"
+msgstr ""
+"안타깝지만 밧줄을 타고 올라가셔야\n"
+"합니다!"
+
+#: scene/mare6:0
+msgid "md5:fed0506f7ea58997c2189d357ff41cf5"
+msgstr ""
+"저분은 친척이신가요? 참 별난\n"
+"가족이시군요!"
+
+#: scene/mare6:3
+msgid "md5:bcb35736533d5fb153693a37dfa9e7b2"
+msgstr ""
+"두고 보자! 잊지 않겠다!"
+
+#: scene/mare7:0
+msgid "md5:6e58b48bda93a20f7b4244b1c937e683"
+msgstr ""
+"마리오 님! 드디어 우리 노키들이\n"
+"모두 돌아왔습니다! 감사의 뜻으로\n"
+"멋진 보물을 마련했습니다.\n"
+"바다 밑에 있으니 가서 받아\n"
+"주십시오. 라이프 미터를 잘 살피는\n"
+"것도 잊지 마시고요!"
+
+#: scene/mare7:1
+msgid "md5:d17b1c7a8dc1985d474939c833ec9430"
+msgstr ""
+"기다리고 있었어, 마리오!\n"
+"\n"
+"\n"
+"할아버지는 늘 그렇듯 꼭대기에\n"
+"계셔. 이거 또 써 줘, 알았지?"
+
+#: scene/mare7:2
+msgid "md5:489d91726feaa6bb26efbe7df58990f8"
+msgstr ""
+"이 밧줄을 쓰면 꼭대기까지 빨리 갈\n"
+"수 있어..."
+
+#: scene/mare7:3
+msgid "md5:6ae965d19d5898b3f3e27fcfe69250a8"
+msgstr ""
+"저기 있는 게 우리 아내랑 아이야.\n"
+"\n"
+"\n"
+"물이 깨끗해지자마자 숨어 있던\n"
+"곳에서 데려왔지."
+
+#: scene/mare7:6
+msgid "md5:99b2a05592357c99f3ba4c33606da2ba"
+msgstr ""
+"만나서 반가워요, 마리오 씨!\n"
+"\n"
+"\n"
+"아름다운 우리 만을 깨끗하게 되돌려\n"
+"주셔서 정말 고마워요!"
+
+#: scene/monte0:0
+msgid "md5:da76aebf3aef79ba67336a00b2749495"
+msgstr ""
+"이봐요! 좀 도와줄래요? 이 부인의\n"
+"애완동물들이 날뛰기 시작했어요.\n"
+"아니, 벌 말고요.\n"
+"벌들은 멀쩡해 보여요."
+
+#: scene/monte0:1
+msgid "md5:ba99589687a7dcd0e7d95b40e21c55b0"
+msgstr ""
+"어머나! 이를 어째! 정말\n"
+"큰일이에요! 우리 귀염둥이들이 심한\n"
+"열 때문에 미쳐 날뛰고 있어요!\n"
+"평소엔 꼬리를 잡아 땅에\n"
+"내리꽂는데... ...지금은 너무\n"
+"뜨거워서 만질 수가 없어요! 아아!\n"
+"속이 타요!"
+
+#: scene/monte0:2
+msgid "md5:b8b00470343eb06081c60905e93b6f9e"
+msgstr ""
+"보름달이 참 맛있어 보인다...\n"
+"으음..."
+
+#: scene/monte0:3
+msgid "md5:1a144551b6501ada930cd8a10cd1c835"
+msgstr ""
+"우와! 조심해! 저 진흙에 닿으면\n"
+"화상을 입어!"
+
+#: scene/monte0:4
+msgid "md5:9e7b4d2561e72de24056c8e8ae88cfe9"
+msgstr ""
+"좀 더 넓은 곳에서 마음껏\n"
+"뛰어다니고 싶어."
+
+#: scene/monte0:5
+msgid "md5:4f3463f93f4d4bc84bda11876cf694e1"
+msgstr ""
+"어머, 죄송해요! 피안타 온천은\n"
+"밤에는 안 열어요. 낮에 다시 와\n"
+"주시겠어요? 고마워요. 안녕!\n"
+
+#: scene/monte0:6
+msgid "md5:2db31e5b45da0f995f629734cc544f08"
+msgstr ""
+"온천은 낮에만 열어요. 미안해요!"
+
+#: scene/monte0:7
+msgid "md5:201ca19710f301f673dd5dcb90db739a"
+msgstr ""
+"한낮에는 물을 이쪽으로 끌어와서\n"
+"데운답니다. 아아아!"
+
+#: scene/monte0:8
+msgid "md5:cd0fb805d2af1c85838ea05856272119"
+msgstr ""
+"위험해! 위험해!"
+
+#: scene/monte0:9
+msgid "md5:c19af67e64d7656e734ec05203e600f8"
+msgstr ""
+"뒷면 세계의 버섯은 비교할 데가\n"
+"없어. 정말이야! 저 아래엔\n"
+"엄청나게 큰 버섯이 자라고 있다고."
+
+#: scene/monte0:10
+msgid "md5:32e4b9dd2dd7acc1229ab98496974b05"
+msgstr ""
+"날마다 청소하지 않으면 미끄러워서\n"
+"위험해!"
+
+#: scene/monte0:11
+msgid "md5:213261c52d4ec5dc737f19437f2a7b30"
+msgstr ""
+"마을 입구의 피안타와 얘기해\n"
+"봤어? 여기 문제를 다 간추리는 건\n"
+"정말 힘든 일이야."
+
+#: scene/monte0:12
+msgid "md5:d981fbc180a114fbd96e17a27e391a4b"
+msgstr ""
+"얼마나 뜨거워?"
+
+#: scene/monte0:13
+msgid "md5:b7f273e2376b135bc4641267ddb61522"
+msgstr ""
+"저 샘은 낮에는 비어 있어."
+
+#: scene/monte0:14
+msgid "md5:7f076448778f84d753e987aa8ef23c0d"
+msgstr ""
+"요즘 젊은이들은 뒷면에 관심이\n"
+"없어. 애들이란!"
+
+#: scene/monte0:15
+msgid "md5:330820293a8664e519c2e42ac7097c84"
+msgstr ""
+"우와! 들켰다!"
+
+#: scene/monte0:16
+msgid "md5:3b23a214248a783f5eb91dbd877377f3"
+msgstr ""
+"새끼 멍멍이들은 이제 다\n"
+"얌전해졌어?"
+
+#: scene/monte0:17
+msgid "md5:9c10799e0013eac5f7081e4ce8c5bb8e"
+msgstr ""
+"새끼 멍멍이? 난 그럴 시간 없어!"
+
+#: scene/monte0:18
+msgid "md5:ef5a95779dab7187b44a29ed9cf6ad6d"
+msgstr ""
+"나도 애완동물 갖고 싶다."
+
+#: scene/monte0:19
+msgid "md5:0f6618937e459c92ebd473fd6584013e"
+msgstr ""
+"이 과일을 훔쳐 가는 사람이 없나\n"
+"지키는 중이야. 필요하면 가져가도\n"
+"돼. 금방 또 열리거든."
+
+#: scene/monte0:20
+msgid "md5:3b806a12a486ff6189bba4b5b23890da"
+msgstr ""
+"아아아! 편안하다. 좋다. 느긋하다.\n"
+"최고야아! 이 샘은 언제나\n"
+"딱이라니까. 정말 상쾌해.\n"
+"몸 식히기엔 여기만 한 곳이 없지.\n"
+"암."
+
+#: scene/monte0:21
+msgid "md5:da5c685bbf364fc16bac7ff755921278"
+msgstr ""
+"안 돼! 안 돼! 안 돼! 버릇을 안\n"
+"들인 애완동물은 이렇게 된다니까."
+
+#: scene/monte0:22
+msgid "md5:97aa03b32ed3769e245cc5cf7465af2b"
+msgstr ""
+"할아버지는 정말 느려...\n"
+"\n"
+"\n"
+"한참 전에 샘에 가셨는데 안\n"
+"돌아오셔. 이상한 일은 아니야. 거의\n"
+"매일 밤 그러시거든.\n"
+"샘이 어디냐고? 마을 한가운데, 큰\n"
+"나무 밑이야."
+
+#: scene/monte0:23 scene/monte5:24
+msgid "md5:33914e615692f13d97ca729e9e4f9556"
+msgstr ""
+"뭐야? 내 앞에서 비켜 줄래?"
+
+#: scene/monte0:24
+msgid "md5:0d75fbcb59b940ffe09f275c7896731a"
+msgstr ""
+"우린 저 미친 새끼 멍멍이들이랑\n"
+"아무 상관 없어! 그러니까...\n"
+"우릴... 내버려... 둬!\n"
+"알겠어, 아저씨?"
+
+#: scene/monte0:25
+msgid "md5:02093cb85e375286dcc30b3262ee7e8e"
+msgstr ""
+"솔직히 저 할머니는 모두를 귀찮게\n"
+"해. 하지만 애완동물 얘기는 꺼내지\n"
+"마, 혼쭐날 테니까!\n"
+"그래서 아무도 말을 안 걸어."
+
+#: scene/monte0:26
+msgid "md5:c5a9ec774253ca2920346f41dff7c338"
+msgstr ""
+"여기 얼마나 더 있어야 하지...\n"
+"배고픈데."
+
+#: scene/monte1:0
+msgid "md5:0f102e33e477235a3c9c056d379f0e30"
+msgstr ""
+"이봐! 여기 또 문제가 있어! 이\n"
+"녀석은 저 새끼들을 다 합친 것보다\n"
+"커! 묶여 있을 땐 물론 괜찮지만...\n"
+"풀려나면 큰일이라고. 그럼! 저 녀석\n"
+"주인은 늘 손에 화상을 입어.\n"
+"딱하지..."
+
+#: scene/monte1:1
+msgid "md5:9723c033f30069865b12ffb20d8622ca"
+msgstr ""
+"열받는 건 나라고요! 못된 멍멍이!\n"
+"온천에 가서 좀 진정해야겠어요..."
+
+#: scene/monte1:2
+msgid "md5:7955de8356c1063facfa06e20b7995e4"
+msgstr ""
+"난 해님이 저어엉말 좋아!"
+
+#: scene/monte1:3
+msgid "md5:5892f43432051078b1569aeb1813fd15"
+msgstr ""
+"이런, 저 덩치 큰 녀석이 이쪽으로\n"
+"오면..."
+
+#: scene/monte1:4
+msgid "md5:c39327fedb419bafd46c28b1de29ab65"
+msgstr ""
+"걱정 마! 저 아이는 아무도 안\n"
+"다치게 해!"
+
+#: scene/monte1:5
+msgid "md5:c2daf7370e6b0f166ee6011800664473"
+msgstr ""
+"어서 오세요, 손님. 더 붐빌 줄\n"
+"아셨나요? 수줍음이 많으신 것\n"
+"같으니 모자는 쓰고 계셔도 돼요."
+
+#: scene/monte1:6
+msgid "md5:235504eba8be1d5006b578a9232223dd"
+msgstr ""
+"참 신비롭지만, 이 온천은 마음까지\n"
+"풀어 줘요."
+
+#: scene/monte1:7
+msgid "md5:df426e9b6e0ff3b45afe8ced4a3d6391"
+msgstr ""
+"온천은 피로를 풀라고 있는 거예요."
+
+#: scene/monte1:8
+msgid "md5:546b196854550ea76bc006efffa50572"
+msgstr ""
+"피안타 온천은 뜨거운 정도가\n"
+"아니라니까."
+
+#: scene/monte1:9
+msgid "md5:a06c61627c8b4dff47819c78549a6955"
+msgstr ""
+"저기서 촌장님이 쑥 올라오는 걸 본\n"
+"적이 있어..."
+
+#: scene/monte1:10
+msgid "md5:1315fdc9d1a2037ef914b2574fe480f4"
+msgstr ""
+"우리끼리 얘긴데, 온천물 말이야...\n"
+"저기 큰 식물에서 쏟아지는 거잖아?\n"
+"그런데 보기가...\n"
+"뭐, 보기가 좀 안 좋아서 나쁜\n"
+"소문이 났어. 샘물만큼 깨끗하고\n"
+"몸에도 좋은데...\n"
+"겉모습이 중요하다는 얘기겠지.\n"
+
+#: scene/monte1:11
+msgid "md5:39ef7cb1cb15f8dde6c4f086fddb62c9"
+msgstr ""
+"정말 덥다! 다들 괜찮을까..."
+
+#: scene/monte1:12
+msgid "md5:9db0ee78da95b1f988dbdd0b34bcbc12"
+msgstr ""
+"촌장 노릇도 힘들겠어..."
+
+#: scene/monte1:13
+msgid "md5:e2637adf7c211a8d5831d6b12f8b3d2a"
+msgstr ""
+"낮에는 샘물이 전부 온천으로\n"
+"올라가."
+
+#: scene/monte1:14
+msgid "md5:39d826732658a5a0f3a2e7ff4a8cffab"
+msgstr ""
+"나도 젊을 땐 뒷면에서 모험을 많이\n"
+"했지..."
+
+#: scene/monte1:15
+msgid "md5:c350579f6d4258883fb269154f5536a8"
+msgstr ""
+"조심해, 떨어질라. 떨어지면\n"
+"큰일이지."
+
+#: scene/monte1:16
+msgid "md5:357ca260c03e04d275efcb819e3c63c7"
+msgstr ""
+"꺄아아아아악! 어디에 숨지?\n"
+
+#: scene/monte1:17
+msgid "md5:21e2019e49f49b9b10de1887e8ba18be"
+msgstr ""
+"멍멍이? 그럴 시간 없어. 바쁘다고!"
+
+#: scene/monte1:18
+msgid "md5:b491cc1b420c902a60dd5b9452ca7765"
+msgstr ""
+"우리 엄마 무서워!"
+
+#: scene/monte1:19
+msgid "md5:58a5dc61451c2349cb2991b3bd79439f"
+msgstr ""
+"피안타 온천은 나한텐 너무 뜨거워!\n"
+"앗 뜨거!"
+
+#: scene/monte1:20
+msgid "md5:ba2bbcaabc7e495e66bcd0e015f1ba00"
+msgstr ""
+"과일이 열리는 바로 그 순간을\n"
+"보려고 기다리는 중이야."
+
+#: scene/monte1:21
+msgid "md5:bdfc7f56dc6f47e0a593a7758ef3c80d"
+msgstr ""
+"얼른 해가 져서 샘이 가득 차면\n"
+"좋겠다."
+
+#: scene/monte1:22
+msgid "md5:2b8b739ff06f71a5193f16ab55b868ba"
+msgstr ""
+"여기 있으면 안전해."
+
+#: scene/monte1:23 scene/monte5:23
+msgid "md5:e3515af8e787b3a47286c6887d7e696e"
+msgstr ""
+"할아버지는 정말 성급하셔..."
+
+#: scene/monte1:24
+msgid "md5:2373a00f83d3ce92f96f2e630c3dd993"
+msgstr ""
+"뭐야? 비켜 줄래, 응?"
+
+#: scene/monte1:25
+msgid "md5:8317f0a4b9628e1e1babc5181477fbed"
+msgstr ""
+"우린 멍멍이하고는 엮이지 않을\n"
+"거야. 그나저나 저 녀석들 정말\n"
+"대단하지?"
+
+#: scene/monte1:26
+msgid "md5:c58bbe26d538f81ff91c6bfafe907a9a"
+msgstr ""
+"이번엔 멍멍이야? 더는 못\n"
+"견디겠어."
+
+#: scene/monte1:27
+msgid "md5:e821958eb30805656aaaaaa870c600c3"
+msgstr ""
+"그늘은 생각보다 시원해."
+
+#: scene/monte1:28
+msgid "md5:5c96f4242d6ce258083eae4ea46e83bb"
+msgstr ""
+"피안타 온천은 미이이치게 뜨거워!"
+
+#: scene/monte1:29 scene/monte3:36 scene/monte5:34 scene/monte7:29
+msgid "md5:615c02131b2503391fb5a5ed7dccbd99"
+msgstr ""
+"피안타 온천\n"
+"\n"
+"\n"
+"--영업 중-- 몸과 마음이\n"
+"상쾌해지는 온천욕!\n"
+
+#: scene/monte2:0
+msgid "md5:1b50d492c5be92ecceca47cff5bbb3e1"
+msgstr ""
+"모두 무사해서 정말 다행이에요."
+
+#: scene/monte2:1
+msgid "md5:8ff1987e3aee38780b467fcdab630c2b"
+msgstr ""
+"끔찍해요! 마을이 불타는 진흙으로\n"
+"뒤덮였어요! 뭐라고요? 아니요,\n"
+"우리 귀염둥이들 탓이 아니에요! 흥!"
+
+#: scene/monte2:2
+msgid "md5:663236c5bc0aa5c02180d6509f374f61"
+msgstr ""
+"촌장님은 저쪽 노란 버섯 옆에 계셔."
+
+#: scene/monte2:3
+msgid "md5:d66a3d7cbb15d18c523aa28a9c3aa148"
+msgstr ""
+"촌장님! 으아아앙!"
+
+#: scene/monte2:4
+msgid "md5:c623888abf3c903171bf069067ed3551"
+msgstr ""
+"제발 촌장님을 구해 줘!"
+
+#: scene/monte2:5
+msgid "md5:c02cb72d97938afb324a83ebec1ae9ae"
+msgstr ""
+"지금은 이게 최선이야. 그러니\n"
+"화내지 마, 응?\n"
+
+#: scene/monte2:6
+msgid "md5:0020a630f2a0d7d04ea448100a63c0ed"
+msgstr ""
+"촌장님! 포기하지 마세요!"
+
+#: scene/monte2:7
+msgid "md5:e7bcde038bb246735bad8b94a77d34b8"
+msgstr ""
+"힘내요, 촌장님! 조금만 버티세요!"
+
+#: scene/monte2:8
+msgid "md5:6eb23e9b703190e8d46133648eabb5d8"
+msgstr ""
+"이거야말로 정말 난처한 상황이네.\n"
+"휴!"
+
+#: scene/monte2:9
+msgid "md5:1ec9ddd94fa5a36ac9cdb8a1747eb4d0"
+msgstr ""
+"여기로 가면 촌장님께 갈 수 있을\n"
+"거야. 아마도... {B}로 움직일 수\n"
+"있는 문이 있어. 도움이 되겠지만...\n"
+"너무 오래 매달려 있으면 문이\n"
+"떨어져! 어디선가 안전한 곳으로\n"
+"뛰어야 하니 조심해!"
+
+#: scene/monte2:10
+msgid "md5:9f07182538b34fa975081be0f9e63708"
+msgstr ""
+"이런 곳도 청소를 해야 안전하게\n"
+"다닐 수 있지."
+
+#: scene/monte2:11
+msgid "md5:3d1e0a4dd1addf8bdb2878a887e6eec0"
+msgstr ""
+"아아! 마리오! 이 난장판 좀 봐!\n"
+"어떡하지?"
+
+#: scene/monte2:12
+msgid "md5:32b7445eef031b6f538c36ca69dac22b"
+msgstr ""
+"촌장 노릇은 정말 힘들지, 안\n"
+"그래?"
+
+#: scene/monte2:13
+msgid "md5:3c9c26688deaadfb6fc427a91203476a"
+msgstr ""
+"살려 줘! 살려 줘! 어쩌지? 뭘\n"
+"해야 하지?"
+
+#: scene/monte2:14
+msgid "md5:1c55004cdffc622bad41919eb8e80c57"
+msgstr ""
+"촌장님 덕분에 모두 무사히 피했어.\n"
+"이제 남은 건 촌장님뿐이야. 정말\n"
+"용감하시지...\n"
+
+#: scene/monte2:15
+msgid "md5:d92961b182e4c98c143c6587ea06ea40"
+msgstr ""
+"내가 여기 있는 걸 다들 알까?"
+
+#: scene/monte2:16
+msgid "md5:14086e6b5e7e2ed14ef70967d0fafe79"
+msgstr ""
+"너무 뜨거워! 더는 가까이 못\n"
+"가겠어!"
+
+#: scene/monte2:17
+msgid "md5:5db4f80b08c7930e2f25c29fc1ae5be7"
+msgstr ""
+"촌장님은 아직 무사하실까..."
+
+#: scene/monte2:18
+msgid "md5:f71173073028c96e4271d6b45951ac0b"
+msgstr ""
+"엄마! 촌장님은 어디 계세요?"
+
+#: scene/monte2:19
+msgid "md5:51dbf4bd22b1d0c64b3ff559c1ff846b"
+msgstr ""
+"촌장님은 모두가 무사히 피하는지\n"
+"살피고 계셨어. 저 위에서 지시를\n"
+"내리셨지. 정말 영웅이야!"
+
+#: scene/monte2:20
+msgid "md5:4b988070de275425b308ad12c1c87c78"
+msgstr ""
+"예전부터 책임감과 지도력이\n"
+"강하셨지. 그럼..."
+
+#: scene/monte2:21
+msgid "md5:f07b9a63c1344aec252762e3d739a23d"
+msgstr ""
+"걱정 마. 다 잘될 거야!"
+
+#: scene/monte2:22
+msgid "md5:5a65cfd1250e4322855cab7677991992"
+msgstr ""
+"할아버지가 촌장님을 돌봐 준 적이\n"
+"있대. 대단하지! 기저귀까지 갈아\n"
+"주셨다나..."
+
+#: scene/monte2:23
+msgid "md5:f30baf55dff9b51994c68f9366a752f3"
+msgstr ""
+"{close}쓸모 있는 일 좀 해! 아야!{speed:50} {speed:0}"
+
+#: scene/monte2:24
+msgid "md5:42720bed2b81183e5d102537c91df200"
+msgstr ""
+"촌장님이 저기 어딘가에 남겨지셨어!"
+
+#: scene/monte2:25
+msgid "md5:bd4b0d034138fcd95dff82e9c1010bd2"
+msgstr ""
+"대체 누가 이런 짓을 꾸민 걸까..."
+
+#: scene/monte2:26
+msgid "md5:bb7ac8f94eed6d1be3d95ebc20270dd6"
+msgstr ""
+"모든 게 잘되면 좋겠는데..."
+
+#: scene/monte3:0
+msgid "md5:290f3f6b0c5f3acdb9ea43aa92f220f7"
+msgstr ""
+"이런! 잠깐 자리를 비웠을 뿐인데\n"
+"이 꼴이라니... 믿을 수가 없어! 또\n"
+"난리가 났군!\n"
+"그것도 아주 큰 난리가! 마을\n"
+"사람들이 저 불타는 진흙에 갇혔어!\n"
+"조금 전에 다들 피신시켰는데!\n"
+"도대체 무슨 일이지? 울고 싶은\n"
+"심정이야. 자꾸 부탁해서 미안하지만,\n"
+"제발...\n"
+"다시 한번 도와줄 수 있겠나? 열\n"
+"명이 진흙에 갇혀 있네. 서둘러\n"
+"주게!"
+
+#: scene/monte3:1
+msgid "md5:d773b8440a13809ab959fd92f6c70e1e"
+msgstr ""
+"아직 저기 있는 다른\n"
+"피안타들은...?"
+
+#: scene/monte3:2
+msgid "md5:66a7a43ce61a4f2716e26e98085869f7"
+msgstr ""
+"내 친구들을 도와줘!"
+
+#: scene/monte3:3 scene/monte3:4
+msgid "md5:b034505650defb68ae9edba937f371fc"
+msgstr ""
+"아이들은 동전을 안 가지고 다녀..."
+
+#: scene/monte3:5
+msgid "md5:3b5594a6f07611aab2e5013b2d8df9f7"
+msgstr ""
+"서둘러! 급하다고!"
+
+#: scene/monte3:6
+msgid "md5:5a914aec30414f4d63e3d0f60f342298"
+msgstr ""
+"빨리! 빨리!"
+
+#: scene/monte3:7
+msgid "md5:04911503bad9f80f03e5f0bde527b3b5"
+msgstr ""
+"더 빨리! 더 빨리!"
+
+#: scene/monte3:8
+msgid "md5:7252f80a3f8392d9d1767a0d6a33e533"
+msgstr ""
+"친구들이 위험해!"
+
+#: scene/monte3:9
+msgid "md5:a9d0ffb26a03188914128d83ee399b8b"
+msgstr ""
+"엉망진창이네..."
+
+#: scene/monte3:10
+msgid "md5:daa183c20d7de37b1acde26d1c449c46"
+msgstr ""
+"지금 청소할 때야? 나보고?"
+
+#: scene/monte3:11
+msgid "md5:adc44a42ac04746deed51e095fdc5521"
+msgstr ""
+"아직 저기 갇혀 있는 내 친구들은?"
+
+#: scene/monte3:12
+msgid "md5:b32a09574d8120e5d05a2b62c19e20f1"
+msgstr ""
+"아직 저기 어딘가에 갇힌 친구가\n"
+"있을 거야!"
+
+#: scene/monte3:13
+msgid "md5:1a95bf624bacb8e28f8cbf5f16a48342"
+msgstr ""
+"내 친구들을 도와줘!"
+
+#: scene/monte3:14
+msgid "md5:06516c7614712af47016a2bb5433a39e"
+msgstr ""
+"아직 이 진흙에 갇힌 친구들은...?"
+
+#: scene/monte3:15
+msgid "md5:b1c322a18676154fd73a687f9c429290"
+msgstr ""
+"서둘러 모두 도와줘!"
+
+#: scene/monte3:16
+msgid "md5:cf336ed3978192cbc55416587848c5f4"
+msgstr ""
+"다들 괜찮아?"
+
+#: scene/monte3:17
+msgid "md5:561bab67931bd9b8840db6d7ef5a68a2"
+msgstr ""
+"아직 저기 어딘가에 친구가 갇혀\n"
+"있어..."
+
+#: scene/monte3:18
+msgid "md5:e8663b81af8ca5f92701fb798b688aef"
+msgstr ""
+"엄마아아아!"
+
+#: scene/monte3:19
+msgid "md5:bf8d020448a785ab277b0cf97fbbc216"
+msgstr ""
+"친구들이! 친구들이 위험해!"
+
+#: scene/monte3:20
+msgid "md5:2335e996426af072e8a83db72738b3fe"
+msgstr ""
+"과일나무에... 동전?"
+
+#: scene/monte3:21 scene/monte3:22 scene/monte3:24 scene/monte3:25
+msgid "md5:c4d1c16f003f3a062a037e83a3dc4624"
+msgstr ""
+"아직 저기 있는 친구들은...?"
+
+#: scene/monte3:23
+msgid "md5:7670c505d02077dfa26e96fee0c2b7db"
+msgstr ""
+"할아버지이이!"
+
+#: scene/monte3:26
+msgid "md5:a70fdf55056e72f74b8513ff1ffc22a4"
+msgstr ""
+"우와, 정말 높은 버섯이다!"
+
+#: scene/monte3:27
+msgid "md5:401b6fbc1c8f108afdab1237bcc48341"
+msgstr ""
+"서둘러!"
+
+#: scene/monte3:28
+msgid "md5:ca4ed2b3858e3fc71501789a481aa549"
+msgstr ""
+"친구들이 큰일 났어!"
+
+#: scene/monte3:29
+msgid "md5:cb0204a2975bf39e85fbdfb8d171e731"
+msgstr ""
+"열 명이 이 진흙에 갇혀 있어! 제발\n"
+"도와줘!"
+
+#: scene/monte3:30
+msgid "md5:03c3bc74fe618ea3efa85991f442f185"
+msgstr ""
+"당신은 피안타 마을의 구세주야!\n"
+"정말 신세 졌어! 보답으로 이걸\n"
+"받아 줘!"
+
+#: scene/monte3:31
+msgid "md5:5c8f61e5bc8928091114c32736d8e012"
+msgstr ""
+"이 은혜는 잊지 않을게. 아마도..."
+
+#: scene/monte3:32
+msgid "md5:597a4135961bf8d5672ef757a7065336"
+msgstr ""
+"가자! 촌장님이 기다리셔!"
+
+#: scene/monte3:33
+msgid "md5:21340e813f85ed2d52f29ec06ec89dd8"
+msgstr ""
+"촌장님 만나러 가자!"
+
+#: scene/monte3:34
+msgid "md5:c727d0c83f32985436d4b80aa903d265"
+msgstr ""
+"촌장님이 기다리고 계셔!"
+
+#: scene/monte3:35
+msgid "md5:e105460bf33231a28f5abd29c864eefb"
+msgstr ""
+"늦지 마! 촌장님이 기다리셔!"
+
+#: scene/monte4:0
+msgid "md5:30a07b77ed3214c8c2341cac64248b97"
+msgstr ""
+"엄마, 솜털 축제가 다가오는 것\n"
+"같아요!"
+
+#: scene/monte4:1 scene/monte4:8
+msgid "md5:38bc4d2ead0fb2254b5649f68e6dad2d"
+msgstr ""
+"솜털은 어디 있지? 보송보송\n"
+"솜털은?"
+
+#: scene/monte4:2
+msgid "md5:571c78054cc9e57d1a6ba5e751347d84"
+msgstr ""
+"난 춤추는 게 정말 좋아!"
+
+#: scene/monte4:3
+msgid "md5:46926a623878d9f8a5ea5e1abe198e60"
+msgstr ""
+"축제 연습 때문이라면 늦게까지 안\n"
+"자도 안 혼나..."
+
+#: scene/monte4:4
+msgid "md5:6e566640f4ccf9a96cd90140ec50f713"
+msgstr ""
+"솜털 춤을 꼭 배우고 싶어. 그래!\n"
+"솜털!"
+
+#: scene/monte4:5
+msgid "md5:4112a7e5892c018ac6fa7a12abb6cf3f"
+msgstr ""
+"어디로, 아 어디로 날아갔을까...?\n"
+"\n"
+"\n"
+"솜털을 타고 푸르른 하늘로..."
+
+#: scene/monte4:6
+msgid "md5:bf02c4de3def3adfcc2cc14352f4a7d7"
+msgstr ""
+"솜털 솜털... 보송보송 솜털..."
+
+#: scene/monte4:7
+msgid "md5:f625460f5b941b86639ad3733391b2f0"
+msgstr ""
+"솜털 솜털... 솜털 살랑 솜털..."
+
+#: scene/monte4:9
+msgid "md5:5aa71c2521e9137c4e2e1a1ac1085804"
+msgstr ""
+"여기 이 커다란 나무 보이지?\n"
+"\n"
+"\n"
+"아무도 기억 못 할 만큼 오래전부터\n"
+"여기서 자랐어."
+
+#: scene/monte4:10
+msgid "md5:ee9dd442b9c3e95ba2757c82503bd733"
+msgstr ""
+"몽실 솜털 솜털... 몽실몽실 솜털..."
+
+#: scene/monte4:11
+msgid "md5:8f54ba6af9798d29177bbc95108b700a"
+msgstr ""
+"다들 정말 신났네, 그렇지?"
+
+#: scene/monte4:12
+msgid "md5:d6101342e32a6045de7ad31104262b94"
+msgstr ""
+"다들 어찌나 들떠 있는지. 쳇!\n"
+"하지만 어쩌겠어?"
+
+#: scene/monte4:13
+msgid "md5:b64bd1206d02dfdd9b56137964281d3a"
+msgstr ""
+"난 하나도 안 즐거워. 응, 전혀.\n"
+"안 즐거워."
+
+#: scene/monte4:14
+msgid "md5:9e41a8f689a2fe07cad3995f852ce7d7"
+msgstr ""
+"안녕하신가, 젊은이.\n"
+"\n"
+"\n"
+"온 마을이 해마다 열리는 솜털\n"
+"축제를 준비하고 있다네. 우리 같은\n"
+"늙은이들도 마음이 들뜨지. 허허.\n"
+"아, 잊기 전에 말해 두는데...\n"
+"나는... 촌장이 아닐세.\n"
+"\n"
+"촌장을 찾는다면 아마 저 노란 버섯\n"
+"옆에 있을 걸세."
+
+#: scene/monte4:15
+msgid "md5:90f5d85a403ee54665c3eb0b14669f56"
+msgstr ""
+"솜털 축제가 다가왔어! 너무 신나!\n"
+"야호!"
+
+#: scene/monte4:16
+msgid "md5:5d7e3e043c935344940ad39528fe32ec"
+msgstr ""
+"언젠가 몬테맨한테 도전할 거야.\n"
+"두고 봐."
+
+#: scene/monte4:17
+msgid "md5:0d2643b28c22f746101b3022e93a9e21"
+msgstr ""
+"이건 우리끼리 비밀이야, 알았지?\n"
+"말하면 안 돼... 촌장님 부인\n"
+"알지? 글쎄, 비상금을 숨겨 두셨대.\n"
+"아, 촌장님의 노란 버섯 위엔\n"
+"올라가지 마... 올라가더라도 달을\n"
+"향해 물을 뿌리면 안 돼.\n"
+"내가 말한 걸 들키기 싫거든!"
+
+#: scene/monte4:18
+msgid "md5:de0cd1080919a36005a4256a63579b90"
+msgstr ""
+"엄마! 솜털 축제는 곧 시작하는 거\n"
+"아니에요?"
+
+#: scene/monte4:19
+msgid "md5:f0a17b999b0a1f80aa6a5c3b8c855821"
+msgstr ""
+"요시도 올까?"
+
+#: scene/monte4:20
+msgid "md5:4332099bc99e77290fe442753413ab98"
+msgstr ""
+"아아아! 편안하다. 좋다. 완벽해!\n"
+"최고야아! 이 샘은 언제나\n"
+"딱이라니까. 정말 상쾌해."
+
+#: scene/monte4:21
+msgid "md5:66aacda6075fd59ca35257fb16ccdd79"
+msgstr ""
+"곧이야! 너무 설레!"
+
+#: scene/monte4:22 scene/monte6:22
+msgid "md5:ebbc717a41427a765e2ff10940fec779"
+msgstr ""
+"그럼, 할아버지는 그걸\n"
+"좋아하시지..."
+
+#: scene/monte4:23
+msgid "md5:059d32738fbd09e019c341cb58c91b31"
+msgstr ""
+"{close}곧 축제야. 야호!{speed:50} {speed:0}"
+
+#: scene/monte4:24
+msgid "md5:f75f492bd8d816f457e7155a01c00412"
+msgstr ""
+"그렇게 쌀쌀맞게 굴지 마! 나도\n"
+"끼고 싶어!"
+
+#: scene/monte4:25
+msgid "md5:cdb66cc126ef83cb268e404708d1e282"
+msgstr ""
+"초록 버섯은 비싸게 팔리는데\n"
+"귀하거든..."
+
+#: scene/monte4:26
+msgid "md5:0716c456d978b90ef277574524e8562c"
+msgstr ""
+"몽실몽실 보송보송... 꼭 잡고 안녕\n"
+"인사해..."
+
+#: scene/monte5:0
+msgid "md5:05652ce08493ff8da5f63505e5a46db6"
+msgstr ""
+"도대체 이 \"몬테맨\"이란 놈은\n"
+"누구지? 불한당이야, 불한당!\n"
+"\n"
+"분명히 말해 두는데 피안타족하고는\n"
+"아무 상관 없어! 그 말썽쟁이가\n"
+"우리 이름에 먹칠을 하고 있다고!"
+
+#: scene/monte5:1
+msgid "md5:988ee21d2d81e7986a70f3ad00713ea1"
+msgstr ""
+"볼일 있어? 시시한 놀이엔 관심\n"
+"없어."
+
+#: scene/monte5:2
+msgid "md5:4bfeab3818c47324e4173f384f59415b"
+msgstr ""
+"응? 뭐? 흠? 여기 올라와도\n"
+"된다고 생각해?"
+
+#: scene/monte5:3
+msgid "md5:91ca29f3e7e34ae767e97d6833cf07d7"
+msgstr ""
+"몬테맨은 기분 나빠!"
+
+#: scene/monte5:4
+msgid "md5:a3cfc0cc4d54c8de527491da6cef8131"
+msgstr ""
+"무슨 일이야? 경주하는 거야?"
+
+#: scene/monte5:5
+msgid "md5:707b9beff7e1780893a43809dcb68814"
+msgstr ""
+"자, 자! 여기서 장난치면 안 돼!\n"
+"좀 위험하거든, 알겠지?"
+
+#: scene/monte5:6
+msgid "md5:373b0e3f0366786deb9399921be4bc77"
+msgstr ""
+"잘했어! 우와! 피곤하겠다.\n"
+
+#: scene/monte5:7
+msgid "md5:df30c3e273e38d215044976c918f981d"
+msgstr ""
+"내가 여기 서 있으면 방해가\n"
+"되려나..."
+
+#: scene/monte5:8
+msgid "md5:9fe422fa4e85a44910d7da55e4d3bbff"
+msgstr ""
+"피안타 온천은 뜨거워, 뜨거워,\n"
+"뜨거워!"
+
+#: scene/monte5:9
+msgid "md5:d40da0a9aa2af02f0a973b972c876f29"
+msgstr ""
+"촌장님이 이 구멍에서 쑥 나오시는\n"
+"걸 본 적이 있어."
+
+#: scene/monte5:10
+msgid "md5:7d6854c74c6bfaf19dd2c99299adf506"
+msgstr ""
+"몬테맨 말이야! 남 생각도 좀 하면\n"
+"좋겠어!"
+
+#: scene/monte5:11
+msgid "md5:8b5e2f2b04787943d98913725fa6e6af"
+msgstr ""
+"우와! 오늘도 날씨가 정말 좋다."
+
+#: scene/monte5:12
+msgid "md5:708e372b2a7ab1d7fb79e2a912d225b0"
+msgstr ""
+"밤이 되면 저쪽에서 물이\n"
+"흘러나와..."
+
+#: scene/monte5:13
+msgid "md5:80c027a35202ce5d983aa35cfd31eca6"
+msgstr ""
+"피안타족은 저렇게 마르지 않았다고!\n"
+"정말이지!"
+
+#: scene/monte5:14
+msgid "md5:dbc082222a36595a6855664d21a99c67"
+msgstr ""
+"정말 기운이 넘치는구나!"
+
+#: scene/monte5:15
+msgid "md5:7422b08c45bd3f6c92c1a06651ea4510"
+msgstr ""
+"왜 배로 미끄러지면서 다녀?"
+
+#: scene/monte5:16
+msgid "md5:4bca63a870ecf931df7b5ce50d01e492"
+msgstr ""
+"저 그네는 바람에 흔들리는\n"
+"거지...? 잠깐! 설마 그 물 펌프로\n"
+"밀었어?"
+
+#: scene/monte5:17
+msgid "md5:f3afe436a76b1ca6653fc5777b9a6b43"
+msgstr ""
+"경주하느라 지쳤어?"
+
+#: scene/monte5:18
+msgid "md5:e1040e5d6be8b8df5c32d327c11db0c8"
+msgstr ""
+"정말로 엄청 큰 새가 날아다니는 걸\n"
+"봤다니까."
+
+#: scene/monte5:19
+msgid "md5:2aff02518b6241835538b8db37f9af89"
+msgstr ""
+"피안타 온천은 뭐보다도 뜨거워!"
+
+#: scene/monte5:20
+msgid "md5:a81ac17d98c4c101bb06b9d4061244af"
+msgstr ""
+"그나저나 여기서 내려가려면 어떻게\n"
+"하는 게 제일 좋을까?"
+
+#: scene/monte5:21
+msgid "md5:5ddc0a60207eb6b4bef8d3f4fcd4cc59"
+msgstr ""
+"얼른 해가 져서 샘이 가득 차면\n"
+"좋겠다."
+
+#: scene/monte5:22
+msgid "md5:54631c69b0ba5ed27d78bdcaf3943ba1"
+msgstr ""
+"이 아이도 언젠가 마을을 떠나고\n"
+"싶어 할까..."
+
+#: scene/monte5:25
+msgid "md5:f43443647b8bcbb81627c56ba8ff7967"
+msgstr ""
+"몬테맨이랑 경주하고 있던 거\n"
+"아니었어?"
+
+#: scene/monte5:26
+msgid "md5:9d91edd62ca28a1f386d63c97b39206b"
+msgstr ""
+"내 사촌이 델피노 광장에 살아.\n"
+"거기서 행복하면 좋겠는데..."
+
+#: scene/monte5:27
+msgid "md5:4050d8dfbfa73a77c9023c42c69cf59c"
+msgstr ""
+"정말 크다... 촌장님 댁보다도 높아."
+
+#: scene/monte5:28
+msgid "md5:d1707232f04bacdff55bc0b884dc8874"
+msgstr ""
+"피안타 온천은 이 근처에서 제일\n"
+"뜨거워!"
+
+#: scene/monte5:29
+msgid "md5:7055c191f2081612f624a875dfb4b1be"
+msgstr ""
+"나다, 몬테맨! 자, 잘 들어라!\n"
+"저기 저 깃발이 보이느냐?"
+
+#: scene/monte5:30
+msgid "md5:7bd5f3ba34bf0c581ed523ace76b2e7c"
+msgstr ""
+"이제 누가 먼저 가나 너와\n"
+"겨루겠다! 그래! 내 기록은 {value:0}\n"
+"대단하지? 준비됐나? 그럼 준비!\n"
+"출바아아아알!!"
+
+#: scene/monte5:31
+msgid "md5:c254e2400907b5d2758c6c3d9a26cc12"
+msgstr ""
+"으르르! 그래, 으르르르! 제법이군!\n"
+"빠르군! 그래! 내가 널 아주 조금\n"
+"얕봤을지도 모르겠다. 어쩌면.\n"
+"더 연습하고 다시 도전해라.\n"
+"그때까지..."
+
+#: scene/monte5:32
+msgid "md5:37b751a3dc8eb401904ec2607b81e147"
+msgstr ""
+"넌 순 풋내기일 뿐이야! 뚱뚱한\n"
+"달팽이 같군! 자! 힘을 짜내서\n"
+"실력을 보여 봐라, 콧수염!\n"
+"다시 도전할 준비가 되면 기다리고\n"
+"있겠다! 그때까지..."
+
+#: scene/monte5:33
+msgid "md5:33ef2c427b526f9deb7bf07e17f83976"
+msgstr ""
+"할 말은 그게 다다! 자, 가 봐라!"
+
+#: scene/monte6:0
+msgid "md5:4b035b9554991ec811809994040de31d"
+msgstr ""
+"안 돼! 저 뜨거운 진흙이 또! 혹시\n"
+"네가...? 아니, 그럴 리 없지..."
+
+#: scene/monte6:1
+msgid "md5:48bb545ffcfbf9995e1aac98dfaef837"
+msgstr ""
+"이봐! 내 앞에서 그만 뛰어다녀!"
+
+#: scene/monte6:2
+msgid "md5:f530a5017a41961d7136365cfc87878b"
+msgstr ""
+"장난이라도 저 뜨거운 진흙은\n"
+"위험해! 그만둬!"
+
+#: scene/monte6:3
+msgid "md5:006a3a86e3224ef7c91865bde8454596"
+msgstr ""
+"동이 틀 때까지 안 자고 버텨 볼까\n"
+"봐..."
+
+#: scene/monte6:4
+msgid "md5:a862fbe8f16d24d4990d44ab4ed16e68"
+msgstr ""
+"내일부터 솜털 축제야! 드디어!"
+
+#: scene/monte6:5
+msgid "md5:7a5b67cd951f683603a4df2e06914804"
+msgstr ""
+"어디로, 아 어디로 날아갔을까...?\n"
+"\n"
+"\n"
+"솜털을 타고 푸르른 하늘로..."
+
+#: scene/monte6:6
+msgid "md5:b92a88b048d77c22934900f4bbc1acca"
+msgstr ""
+"솜털 솜털 보송보송..."
+
+#: scene/monte6:7
+msgid "md5:d1d0d25a06f938f2dccae1b630b0ca24"
+msgstr ""
+"몽실 몽실 몽실몽실..."
+
+#: scene/monte6:8
+msgid "md5:1f0bfd4ef631112ca6c070d9b62e0ba2"
+msgstr ""
+"몽실 보송 솜털... 솜털은\n"
+"어디에...?"
+
+#: scene/monte6:9
+msgid "md5:c84a4860ffe4906a4eb22f4c4b2f7a41"
+msgstr ""
+"아주아주 오랜만에 아래로 내려가\n"
+"볼까..."
+
+#: scene/monte6:10
+msgid "md5:92a56b79fe08c70b81827426b916e979"
+msgstr ""
+"무엇보다 먼저, 여길 더럽히지 마!"
+
+#: scene/monte6:11
+msgid "md5:ff4701183af63add3d5ccb88b1bd9e07"
+msgstr ""
+"너! 그래, 너! 저거 마리오\n"
+"아니야?\n"
+"\n"
+"응?! 마리오? 헷갈리네..."
+
+#: scene/monte6:12
+msgid "md5:cac8638e4b1ee145f708b0a2f68e32ad"
+msgstr ""
+"도대체 왜 그렇게 뛰어다녔어?"
+
+#: scene/monte6:13
+msgid "md5:d99d37fbe7bca1b2c0ec7e2f21053b28"
+msgstr ""
+"계속 그러다간 지쳐 쓰러질 거야."
+
+#: scene/monte6:14
+msgid "md5:db72c7285b76243b8c6161cfe35926ae"
+msgstr ""
+"나도 슬슬 신나기 시작했어!"
+
+#: scene/monte6:15
+msgid "md5:b6ca30bc34dc53fb38688d31e01e4430"
+msgstr ""
+"야호! 와후! 더는 가만히 못\n"
+"있겠어!"
+
+#: scene/monte6:16
+msgid "md5:0ee3fc5c795d75ab7b485cfbae8c4c85"
+msgstr ""
+"이제 그 진흙은 걱정 안 해도 되지,\n"
+"그렇지?"
+
+#: scene/monte6:17
+msgid "md5:6fe3c1bc54be901187ef12ed8fe587ea"
+msgstr ""
+"그 불타는 진흙은 네가 한 짓이야?"
+
+#: scene/monte6:18
+msgid "md5:440d452b2bc19434f3605a839e2db0d5"
+msgstr ""
+"엄마아아아아! 진흙이 또\n"
+"나타났어요!"
+
+#: scene/monte6:19
+msgid "md5:d43f23f19ccd853b8fe281710b712850"
+msgstr ""
+"여기서 어떻게 내려가야 할지 전혀\n"
+"모르겠어..."
+
+#: scene/monte6:20
+msgid "md5:77916ea56d5c403c924b7e73b11609dc"
+msgstr ""
+"아아아! 편안하다. 좋다. 부드럽다.\n"
+"최고야아아아! 이 샘은 언제나\n"
+"딱이라니까. 정말 상쾌해!"
+
+#: scene/monte6:21
+msgid "md5:d59f305709c26b84183d9c091d000ea4"
+msgstr ""
+"걱정 마! 여긴 안전해!"
+
+#: scene/monte6:23
+msgid "md5:9255fe3364c6272c6a9141d6fa7f1ec0"
+msgstr ""
+"{close}내일이 바로 그날! 와후우우우!{speed:50} {speed:0}"
+
+#: scene/monte6:24
+msgid "md5:ff5bff0f90aa7a78d7ee4b04bbf4b2a2"
+msgstr ""
+"번거로워도 난 축제가 정말 좋아!"
+
+#: scene/monte6:25
+msgid "md5:d0ab3a38a85cecfbc90f66bb1c02916b"
+msgstr ""
+"역시나 빨간 버섯밖에 안 보여."
+
+#: scene/monte6:26
+msgid "md5:d96996fbdafe8e6528ca0965b52c0b7e"
+msgstr ""
+"도대체 누구랑 경주하는 거야?"
+
+#: scene/monte6:27
+msgid "md5:c96026782ac8640f680aeb548cf34e24"
+msgstr ""
+"으아악! 두고 보자!"
+
+#: scene/monte7:0
+msgid "md5:9dda20e1049412039eb658c3626fa696"
+msgstr ""
+"엄마, 나도 솜털 잡고 둥둥\n"
+"날아갈래요!"
+
+#: scene/monte7:1
+msgid "md5:de4e3520e1140d43ad0e87fe3b1282b4"
+msgstr ""
+"어서 와! 너도 춤출 시간이야!"
+
+#: scene/monte7:2
+msgid "md5:8ee4527ee50dbce1b0b489d3fd25fbc2"
+msgstr ""
+"우리랑 같이 춤 안 춰?"
+
+#: scene/monte7:3
+msgid "md5:909bd63d1f232ae3fc6bd585d275b4ca"
+msgstr ""
+"그럼, 축제 때가 최고지!"
+
+#: scene/monte7:4
+msgid "md5:d95dc44eb3dc2631c3e5e9ae5ea7598b"
+msgstr ""
+"친구네 언니한테 춤을 배울 거야!\n"
+
+#: scene/monte7:5
+msgid "md5:366750e19f0e64302a1684c232fbd36e"
+msgstr ""
+"솜털을 잡고 날아가 보자...\n"
+"\n"
+"\n"
+"구름 위에 뛰어내려 하루를\n"
+"보내자..."
+
+#: scene/monte7:6 scene/monte7:19 scene/monte7:28
+msgid "md5:ec0811f0930bc841447f8cddc282f116"
+msgstr ""
+"솜털 솜털 보송..."
+
+#: scene/monte7:7
+msgid "md5:17db5fdf700d321c1c3cae9588d927f1"
+msgstr ""
+"몽실 몽실 보송..."
+
+#: scene/monte7:8
+msgid "md5:a504d2088ea3b83daf9351ea196ee793"
+msgstr ""
+"마을 밑에 빨간 동전이 또 하나\n"
+"있대..."
+
+#: scene/monte7:9
+msgid "md5:fda6b40c55d97f53afe0353fa2534c51"
+msgstr ""
+"아주 높이 올라가야 솜털을 잡을 수\n"
+"있어."
+
+#: scene/monte7:10
+msgid "md5:dab43425785899e7a4cfdf4b11288e81"
+msgstr ""
+"나 기억나? 늘 온천을\n"
+"청소하잖아... 하지만 오늘은 청소를\n"
+"쉬고 춤추러 왔어! 오! 예!"
+
+#: scene/monte7:11
+msgid "md5:5b87abf646023e75e615fb8ca71788ed"
+msgstr ""
+"이봐! 조심해! 솜털을 잡는다고\n"
+"해도... 구름을 놓쳐서 떨어지면\n"
+"어쩌려고? 엄청 아플걸!"
+
+#: scene/monte7:12
+msgid "md5:d1d9f416a32ede53d0944d6be125daae"
+msgstr ""
+"마을 여기저기서 빨간 걸 본 것\n"
+"같아..."
+
+#: scene/monte7:13
+msgid "md5:eea6a8a7fe335b4f9333ff9c705ec6be"
+msgstr ""
+"축제 때 우린 정말 신나게 논다고!\n"
+"진짜야!"
+
+#: scene/monte7:14
+msgid "md5:6b116adea5ae89a70115567ddfd6514a"
+msgstr ""
+"이렇게 춤추고 있으면 다시 아이가\n"
+"된 것 같아."
+
+#: scene/monte7:15
+msgid "md5:ee47a4ab3829668d0883907559d41745"
+msgstr ""
+"더 크면 꼭 해낼 거야... 저 커다란\n"
+"나무 꼭대기까지 올라갈 거야! 두고\n"
+"봐!"
+
+#: scene/monte7:16
+msgid "md5:7ba5220d5f788709b700686010804382"
+msgstr ""
+"할아버지? 솜털 잡아 본 적\n"
+"있어요?"
+
+#: scene/monte7:17
+msgid "md5:7fe9274b616cd307474e91553cf54b80"
+msgstr ""
+"촌장님 부인의 특급 비밀 비상금\n"
+"알지? 설마 찾은 건 아니지?\n"
+"아니면 좋겠는데.\n"
+"사실 촌장님도 뭔가 숨기고 계신 것\n"
+"같아. 마을에서 제일 높은 곳에\n"
+"올라가 해를 보면... 앗, 안 돼!\n"
+"더는 말 못 해! 혼난단 말이야!"
+
+#: scene/monte7:18
+msgid "md5:f7d108d35b7392275b83686616fd3f61"
+msgstr ""
+"정말 재밌다, 그렇죠, 엄마?"
+
+#: scene/monte7:20
+msgid "md5:bc02189799b5af3daeba83faa45a2b98"
+msgstr ""
+"과일나무들은 괜찮을까?"
+
+#: scene/monte7:21
+msgid "md5:28d54830e924310d476b41e52c2911dd"
+msgstr ""
+"내가 90년만 젊었어도...\n"
+"\n"
+"\n"
+"저 어마어마한 나무 꼭대기까지\n"
+"올라갈 텐데..."
+
+#: scene/monte7:22
+msgid "md5:ff71cc29631d84980f3811313d897bd0"
+msgstr ""
+"이거 정말 엄청나게 재밌어!"
+
+#: scene/monte7:23
+msgid "md5:0bc11e1319ef7d95c3f5efd8f49766f8"
+msgstr ""
+"할아버지가 저렇게 흥분하셔도\n"
+"괜찮을까?"
+
+#: scene/monte7:24
+msgid "md5:f74989c6d0aaa5320707e25f37537ff7"
+msgstr ""
+"{close}휴... 좀 지치네. 쉴 때가 됐어.\n"
+"응? 이봐! 비켜 줘!{speed:50} {speed:0}"
+
+#: scene/monte7:25
+msgid "md5:4ddc1498e8907654fe1b676e3d9981d7"
+msgstr ""
+"무슨 소리야? 계속 춤춰!"
+
+#: scene/monte7:26
+msgid "md5:4dfcaea7e58c021cebf3f71693dccd03"
+msgstr ""
+"저 위에도 초록 버섯은 없었어.\n"
+"하나도. 빨간 동전 하나만 봤지."
+
+#: scene/monte7:27
+msgid "md5:e539749e6808483f2bdd166e48cf0705"
+msgstr ""
+"저 그네는 밀어도 꼼짝도 안 해.\n"
+"너무 크거든. 어! 등에 멘 그거\n"
+"대단한 기계네!"
+
+#: scene/monte_ex0:0
+msgid "md5:5d619b13c54ced7a954073836d27f32b"
+msgstr ""
+"{close}난 던지기꾼이야!{speed:20} {speed:0}"
+
+#: scene/monte_ex0:1
+msgid "md5:5e33d32c776302f6bfedf461c17cfe9a"
+msgstr ""
+"{close}작아도 절대 포기 안 해!{speed:30} {speed:0}"
+
+#: scene/monte_ex0:2
+msgid "md5:e755cff01878f0847320b2c54d99ea9b"
+msgstr ""
+"{close}봐주지 마! 그르르아아!{speed:30} {speed:0}"
+
+#: scene/monte_ex0:3
+msgid "md5:51c95b1a3a4ddacb61627fe16f59ac0f"
+msgstr ""
+"{close}더 높이! 더 높이!{speed:20} {speed:0}"
+
+#: scene/monte_ex0:4
+msgid "md5:5c024224386081c8c71cc3d6de9929b5"
+msgstr ""
+"{close}지금은 그냥 지나가는 사람이야.{speed:30} {speed:0}"
+
+#: scene/monte_ex0:5
+msgid "md5:e8bdfaa7abebd8a667bcb7e97baa804a"
+msgstr ""
+"{close}안녕! 난 던지기꾼이야!\n"
+"\n"
+"\n"
+"힘센 피안타한테 말을 걸 땐\n"
+"조심해. 똑바로 위로 던지는 사람도\n"
+"있지만 대부분은 뒤로 던지거든.\n"
+"사람 던지기라면 내가... 그래, 난\n"
+"던지기꾼이니까!{speed:50} {speed:0}"
+
+#: scene/pinnaBeach0:0
+msgid "md5:fbe2e8601e4238f9b36b9f000319513b"
+msgstr ""
+"놀이공원을 찾는다면 이쪽이\n"
+"아니야... 문은 해변 반대쪽에\n"
+"있어!"
+
+#: scene/pinnaBeach0:1 scene/pinnaBeach3:1 scene/pinnaBeach4:1
+msgid "md5:c294fabc01e181858cd51a03a40041e4"
+msgstr ""
+"핀나 파크에 오신 걸 환영합니다!"
+
+#: scene/pinnaBeach0:2 scene/pinnaBeach3:2
+msgid "md5:66050ff0c536fbba5f0b5e3c4bb9443d"
+msgstr ""
+"핀나 파크 입구는 저쪽으로 곧장\n"
+"가면 돼! 금방 보일 거야!"
+
+#: scene/pinnaBeach0:3 scene/pinnaBeach3:3 scene/pinnaBeach4:3
+msgid "md5:cc9814b4958ba2c37b21f8eb4c8d531e"
+msgstr ""
+"안녕! 햇살이 참 좋지?"
+
+#: scene/pinnaBeach0:4
+msgid "md5:a77b55332699835c035957df17630d28"
+msgstr ""
+"안녕하세요!"
+
+#: scene/pinnaBeach1:0
+msgid "md5:64d85e17387e3559be09ccbfdccfa577"
+msgstr ""
+"갑자기 이상한 녀석이 나타나 내\n"
+"자리를 차지했어! 게다가 폭발물이\n"
+"사방으로 날아다녀! 제발!\n"
+"나 좀 도와줘!"
+
+#: scene/pinnaBeach1:1
+msgid "md5:7726145ff448104f82fd130696c7006f"
+msgstr ""
+"젠장! 저 시끄러운 소리 좀 멈추라고\n"
+"해!"
+
+#: scene/pinnaBeach1:2
+msgid "md5:ee74e79e51b58bcd6c506a39add1a184"
+msgstr ""
+"저게 뭐야? 정말 끔찍한 소리네!"
+
+#: scene/pinnaBeach1:3
+msgid "md5:0896243c9e3ee7d8f48e44ab62a5bd9e"
+msgstr ""
+"저거... 폭죽이야? 정말!?"
+
+#: scene/pinnaBeach1:4
+msgid "md5:41b37896c7199684664c397794923245"
+msgstr ""
+"비상사태로 휴원합니다!\n"
+"\n"
+"\n"
+"--원장--\n"
+
+#: scene/pinnaBeach1:5
+msgid "md5:7cd970052267ca21095b7441813bd1f5"
+msgstr ""
+"도와줘서 고마워! 우리 집에 놀러\n"
+"올래?"
+
+#: scene/pinnaBeach2:0
+msgid "md5:6ab610ef65aa1696817b19066daeff8e"
+msgstr ""
+"너무 뜨거워서 어떻게 할 수가\n"
+"없어...\n"
+"\n"
+"물 좀 뿌려 줄래?"
+
+#: scene/pinnaBeach2:1
+msgid "md5:6cd92fc57ebd51fbb3c6e2ebf7111892"
+msgstr ""
+"해바라기 사이에 알이 나타났어...\n"
+"생각해 보니 요시 알이랑 똑같이\n"
+"생겼네..."
+
+#: scene/pinnaBeach2:2
+msgid "md5:81c4d6efc465d1bead254c4862eb47ee"
+msgstr ""
+"요시가 나쁜 동물이라고는 생각 안\n"
+"했는데..."
+
+#: scene/pinnaBeach2:3
+msgid "md5:cae197fc2d2f55a6a63d113c3dde1bf0"
+msgstr ""
+"이 가짜 알들 때문에 섬의 요시들이\n"
+"달아났어..."
+
+#: scene/pinnaBeach2:4
+msgid "md5:03f50be14483c0960054c7a51d7f552d"
+msgstr ""
+"이 알들이 땅속에서 우릴\n"
+"잡아먹으려고 해! 이제 작은\n"
+"친구들이 줄어들었어..."
+
+#: scene/pinnaBeach2:5
+msgid "md5:b166813152cf01fcbd64b23a2a6b1454"
+msgstr ""
+"\n"
+"오늘은 휴원합니다\n"
+"\n"
+"\n"
+"--원장--\n"
+
+#: scene/pinnaBeach2:6
+msgid "md5:21d1a7b98bcdee4745a8f04fd57a5f6a"
+msgstr ""
+"방금 해변에서 알이 깨어났어!"
+
+#: scene/pinnaBeach2:7
+msgid "md5:35b7024a5f7dffcb814943efef514ca6"
+msgstr ""
+"그럼 그 알은 요시 알이 아니었던\n"
+"거네? 으스스해!"
+
+#: scene/pinnaBeach2:8
+msgid "md5:3f2c317f0c97f1445a06867d677454b5"
+msgstr ""
+"도와줘서 고마워! 이제 요시들도\n"
+"돌아올지 몰라!"
+
+#: scene/pinnaBeach2:9
+msgid "md5:7399b0251dfa6d0f8a5d1805ab7232ec"
+msgstr ""
+"고마워요, 아저씨!"
+
+#: scene/pinnaBeach2:10
+msgid "md5:69eecf8f70029593354a0273d50901e7"
+msgstr ""
+"햇살이 정말 기분 좋다!"
+
+#: scene/pinnaBeach2:11
+msgid "md5:8f5a16e2dcdb2830f21859acb8f0f0ca"
+msgstr ""
+"아기한테 해바라기를 보여 주러\n"
+"왔는데, 위험해 보이네!"
+
+#: scene/pinnaBeach3:0 scene/pinnaBeach4:0
+msgid "md5:b943f615e653453e5e51f8896d12d376"
+msgstr ""
+"놀이공원을 찾는다면 이쪽이\n"
+"아니야... 문은 해변 반대쪽에\n"
+"있어!"
+
+#: scene/pinnaBeach3:4 scene/pinnaBeach4:4
+msgid "md5:952d2c56d0485958336747bcdd98590d"
+msgstr ""
+"안녕!"
+
+#: scene/pinnaBeach4:2
+msgid "md5:956fe31e0e231845d024f8a3139d3657"
+msgstr ""
+"핀나 파크 입구는...\n"
+"\n"
+"\n"
+"아, 이미 알고 있지!"
+
+#: scene/pinnaBeach4:5
+msgid "md5:537e5f4779107114da1157fa55038337"
+msgstr ""
+"해바라기가 아이를 안전하게 지켜\n"
+"줬어! 이제 저 아이는 크고\n"
+"튼튼하게 자랄 거야!"
+
+#: scene/pinnaParco0:0
+msgid "md5:2d988d41b3a38dfa57020e435901cddc"
+msgstr ""
+"오호! 손님이군요! 이렇게 기쁠\n"
+"데가! 어서 오세요! 제가 핀나\n"
+"파크의 원장입니다!\n"
+"정말 반갑습니다! 저 괘씸한\n"
+"엉금엉금들 때문에 손님이 거의\n"
+"없답니다...\n"
+"안타깝게도 우리 공원은 많이 낡아\n"
+"버렸지요. 내세울 만한 놀이기구가\n"
+"하나도 없어요!"
+
+#: scene/pinnaParco0:1 scene/pinnaParco1:1 scene/pinnaParco2:1 scene/pinnaParco3:1 scene/pinnaParco6:1 scene/pinnaParco7:1
+msgid "md5:587274784035fecc8668a5e59ecb7fab"
+msgstr ""
+"이건 요시 회전목마예요! 요시를\n"
+"아세요? 예전엔 섬을 자유롭게\n"
+"돌아다녔는데 이젠 사라졌어요..."
+
+#: scene/pinnaParco0:2 scene/pinnaParco1:2 scene/pinnaParco2:2 scene/pinnaParco3:2 scene/pinnaParco6:2 scene/pinnaParco7:2
+msgid "md5:1f383267dd6accbf4e5fadff2b989514"
+msgstr ""
+"저것 봐요! 주황색 요시만\n"
+"사라졌어요! 무슨 뜻이에요,\n"
+"아저씨? 네? 네?"
+
+#: scene/pinnaParco0:3 scene/pinnaParco1:3 scene/pinnaParco6:3 scene/pinnaParco7:3
+msgid "md5:add78c8b7790ef6ea2c86feb2f441e38"
+msgstr ""
+"요시는 뭐든지 발판으로 바꿀 수\n"
+"있어! 멋지지?"
+
+#: scene/pinnaParco0:4 scene/pinnaParco1:4 scene/pinnaParco2:4 scene/pinnaParco3:4 scene/pinnaParco6:4 scene/pinnaParco7:4
+msgid "md5:7bee814b7b05b2eab99a8accc8cd671d"
+msgstr ""
+"요시는 알에서 태어나. 그래! 바로\n"
+"이런 알에서!"
+
+#: scene/pinnaParco0:5 scene/pinnaParco1:5
+msgid "md5:b228758197a27e371d54c9b18cc8433e"
+msgstr ""
+"정말 죄송합니다만, 이 놀이기구는\n"
+"지금 점검 중입니다..."
+
+#: scene/pinnaParco0:6
+msgid "md5:1bef73482edb476f87f49b618947cafb"
+msgstr ""
+"응? 방금 뭐가 지나갔나?"
+
+#: scene/pinnaParco0:7
+msgid "md5:bc2f80380f0a9dcbc59b3e3b4259f9e9"
+msgstr ""
+"뭐야?! 방금 그 녀석은 누구지?"
+
+#: scene/pinnaParco0:8 scene/pinnaParco1:8 scene/pinnaParco6:8 scene/pinnaParco7:8
+msgid "md5:02ef2baec7be9be2812d593d6e368018"
+msgstr ""
+"죄송합니다, 이제 막 이 놀이기구를\n"
+"손보려던 참이라서요..."
+
+#: scene/pinnaParco0:9 scene/pinnaParco1:9 scene/pinnaParco2:9 scene/pinnaParco3:9 scene/pinnaParco4:9 scene/pinnaParco6:9 scene/pinnaParco7:9
+msgid "md5:ec894d01a9b6e08446e36e1e3722d907"
+msgstr ""
+"지금은 시운전 중입니다. 죄송하지만\n"
+"다음에 또 오세요!"
+
+#: scene/pinnaParco0:10 scene/pinnaParco6:10 scene/pinnaParco7:10
+msgid "md5:3a002558b55e98b76e9cb58592cd0901"
+msgstr ""
+"야호! 하! 롤러코스터도 있고\n"
+"해적선도 있고, 우와!"
+
+#: scene/pinnaParco0:11 scene/pinnaParco6:11 scene/pinnaParco7:11
+msgid "md5:46becb0a3c6dc094c0064a869947481b"
+msgstr ""
+"공원에 있는 전기 엉금엉금을\n"
+"조심하세요..."
+
+#: scene/pinnaParco0:12 scene/pinnaParco6:12 scene/pinnaParco7:12
+msgid "md5:d06bdde80e68e5f4474f0f1099323e78"
+msgstr ""
+"이 놀이기구는 지금 점검 중입니다.\n"
+"다음에 또 오세요!"
+
+#: scene/pinnaParco0:13 scene/pinnaParco1:13 scene/pinnaParco2:13 scene/pinnaParco3:13 scene/pinnaParco6:13 scene/pinnaParco7:13
+msgid "md5:c9824d8d7777018ca85255d8dc91ffee"
+msgstr ""
+"라라라! 라라라라라! 난 버키즈의\n"
+"더키! 히히! 조개 컵이 제일\n"
+"재밌어!"
+
+#: scene/pinnaParco0:14 scene/pinnaParco1:14 scene/pinnaParco2:14 scene/pinnaParco3:14 scene/pinnaParco6:14 scene/pinnaParco7:14
+msgid "md5:e0d7b6bc48054b690134c66d3995795c"
+msgstr ""
+"라디라! 다다! 난 버키즈의 플러키!\n"
+"하하! 이 조개는 닫혀 있어!\n"
+"이상하지?"
+
+#: scene/pinnaParco0:15 scene/pinnaParco1:15 scene/pinnaParco2:15 scene/pinnaParco3:15 scene/pinnaParco6:15 scene/pinnaParco7:15
+msgid "md5:e9772f66f8b638c00e44f401c1928b28"
+msgstr ""
+"와디다! 와! 난 버키즈의 러키!\n"
+"와하! 손님들은 다 어디 갔지?"
+
+#: scene/pinnaParco0:16 scene/pinnaParco1:16 scene/pinnaParco2:16 scene/pinnaParco3:16 scene/pinnaParco6:16 scene/pinnaParco7:16
+msgid "md5:8391f3f6583fa10b6e3775489a1a6f9c"
+msgstr ""
+"뿌뿌! 뿌뿌! 뿌뿌루뚜!"
+
+#: scene/pinnaParco1:0
+msgid "md5:e104eeb23a5aebc514c29fd0522f5f5f"
+msgstr ""
+"안녕하세요, 영웅 씨! 해적선은 타\n"
+"보셨나요? 짜릿함의 연속이랍니다!\n"
+"네? 저요?\n"
+"아니요, 저는 그런 걸 타기엔\n"
+"나이가 좀..."
+
+#: scene/pinnaParco1:6
+msgid "md5:3d0463abb85cf899ad1ba89c47c482a8"
+msgstr ""
+"저기! 저 위에 뭔가 반짝이는 거\n"
+"보여?"
+
+#: scene/pinnaParco1:7
+msgid "md5:2654e2668de90930eae9b99a5cac403d"
+msgstr ""
+"음, 혼자 타고 오면 어떨까?\n"
+"괜찮을 거야. 아빠는 여기서 사진을\n"
+"찍어 줄게. 그래, 그게 좋겠다..."
+
+#: scene/pinnaParco1:10
+msgid "md5:7b1114026cb4e76f763c71e54c2ec59d"
+msgstr ""
+"야호! 하하하! 아빠! 이 무서운 거\n"
+"타요!"
+
+#: scene/pinnaParco1:11
+msgid "md5:b41c80ef28faa25d34399f6259228610"
+msgstr ""
+"해적선은 지금 가장 인기 있는\n"
+"놀이기구랍니다. 한번 타\n"
+"보시겠어요?"
+
+#: scene/pinnaParco1:12
+msgid "md5:4f6ce8bd4e2efbbfda5c3ffe799ffb71"
+msgstr ""
+"세 번 흔들릴 때마다 배가 한 바퀴\n"
+"돌아요. 조심하세요!"
+
+#: scene/pinnaParco2:0
+msgid "md5:b116a360e6912a58e3e103e72432625f"
+msgstr ""
+"안녕하세요, 영웅 씨! 대관람차는\n"
+"타 보셨나요? 아주 즐겁답니다! 네,\n"
+"뭐라고요?\n"
+"그러게요, 좀 지나치게 빨리 도는 것\n"
+"같군요. 흠..."
+
+#: scene/pinnaParco2:3 scene/pinnaParco3:3
+msgid "md5:120f8e19927bba9b5c9ceef7514783cb"
+msgstr ""
+"요시 알?! 그러고 보니 알을 하나\n"
+"봤어!"
+
+#: scene/pinnaParco2:5
+msgid "md5:68ae3b0686d441f29065a264df41ad08"
+msgstr ""
+"보시다시피 그냥 빙글빙글빙글 돌기만\n"
+"해요... 죄송하지만 지금은 상태가\n"
+"안 좋아서요..."
+
+#: scene/pinnaParco2:6
+msgid "md5:41eb337e49eb42727193cb01f6559bb9"
+msgstr ""
+"에이, 이제 아무도 대관람차를 못\n"
+"타잖아! 시시해! 언제 고쳐요?"
+
+#: scene/pinnaParco2:7
+msgid "md5:4af768f926c84216020cd38a35eeb190"
+msgstr ""
+"이상한 거북이 저 뒤에서 나쁜 짓을\n"
+"하고 있어! 난리야!"
+
+#: scene/pinnaParco2:8
+msgid "md5:e3f47bb41e6234b3d6c206f2943ac12d"
+msgstr ""
+"저 전기 엉금엉금들이 못된 짓을\n"
+"꾸미고 있어!\n"
+"\n"
+"물로 저 뒤에서 쫓아내 줄래?\n"
+"고마워!"
+
+#: scene/pinnaParco2:10
+msgid "md5:7b1864171c2626584cc3f047d7af4cb0"
+msgstr ""
+"우와, 빨리 도는 대관람차가 더\n"
+"좋다! 타도 돼요? 제발요, 아빠!"
+
+#: scene/pinnaParco2:11
+msgid "md5:78038891cca5c9d15c579acd07434830"
+msgstr ""
+"으아아아아!\n"
+"\n"
+"\n"
+"대관람차가 말을 안 들어! 미친\n"
+"듯이 돌고 있어!"
+
+#: scene/pinnaParco2:12
+msgid "md5:e46b43565f05076b24000754a4126cb2"
+msgstr ""
+"흠?! 대관람차가 저렇게 돌고\n"
+"있다면..."
+
+#: scene/pinnaParco3:0
+msgid "md5:3dca962e6fac98a15796b3628ffa7ec2"
+msgstr ""
+"안녕하세요, 영웅 씨! 요시\n"
+"회전목마는 타 보셨나요? 네?!\n"
+"요시가 모자란다고요?\n"
+"무슨 말씀을... 아, 맞다! 주황색이\n"
+"고장 났지! 깜빡했네요! 고칠 돈이\n"
+"없어서 그냥 떼어 버렸거든요..."
+
+#: scene/pinnaParco3:5 scene/pinnaParco6:5 scene/pinnaParco7:5
+msgid "md5:5e488fdcbb84054711ba46a431446597"
+msgstr ""
+"만약을 위해 한동안 시험 운전을\n"
+"계속하겠습니다..."
+
+#: scene/pinnaParco3:6
+msgid "md5:64c67e334b1749b19dbfede5c1294324"
+msgstr ""
+"어라...? 이 알은 뭐지?"
+
+#: scene/pinnaParco3:7
+msgid "md5:9339a4fd6bc02861839ddb457ecb4c10"
+msgstr ""
+"누가 요시 알을 찾았대! 어디\n"
+"있어?"
+
+#: scene/pinnaParco3:8
+msgid "md5:e3277ccff2838088dc69a00dcd97c6ea"
+msgstr ""
+"음... 이제 이건 괜찮을지도\n"
+"모르겠네요..."
+
+#: scene/pinnaParco3:10
+msgid "md5:cb8e3edf1ca44e8ee7f5f59b2118f068"
+msgstr ""
+"아빠! 요시 알 타요! 빨리요!!"
+
+#: scene/pinnaParco3:11
+msgid "md5:59fa7fa1045ca205cf7b52a757e7cd71"
+msgstr ""
+"어, 어, 우와아아! 누가 요시 알을\n"
+"찾았어! 진짜 알이야!"
+
+#: scene/pinnaParco3:12
+msgid "md5:034d5042e3c00fb2d2ea34af49688104"
+msgstr ""
+"음, 알은 못 봤는데..."
+
+#: scene/pinnaParco4:0
+msgid "md5:39a4e5a5e07e4f98728c74bd69314c73"
+msgstr ""
+"안녕하세요, 영웅 씨! 요즘 자주\n"
+"뵙네요!"
+
+#: scene/pinnaParco4:1
+msgid "md5:8c2adecead0cc93330576996529bf56b"
+msgstr ""
+"응? 저 이상한 녀석은 누구지?"
+
+#: scene/pinnaParco4:2 scene/pinnaParco4:3
+msgid "md5:3ed4fadff378ffd0d25fc49832631911"
+msgstr ""
+"야호! 야호!"
+
+#: scene/pinnaParco4:4
+msgid "md5:2cb446ae69e5ba9273090eb5c8f5a83b"
+msgstr ""
+"어라? 저 이상한 녀석은 누구지?"
+
+#: scene/pinnaParco4:5 scene/pinnaParco4:12
+msgid "md5:9e50fc999719c3354615e32c2cf5e8ef"
+msgstr ""
+"여기서 뛰어다니면 위험할 수 있어!"
+
+#: scene/pinnaParco4:6
+msgid "md5:2a49b4d25f880e1aac1209f110067136"
+msgstr ""
+"어!?? 저 이상한 녀석은 누구야?"
+
+#: scene/pinnaParco4:7
+msgid "md5:a540877a28c4be4f3914a422cd3e0247"
+msgstr ""
+"버키즈라니, 난 들어 본 적도\n"
+"없는데!"
+
+#: scene/pinnaParco4:8
+msgid "md5:066d7b6d42e6e6293dad0123cbf1ab3a"
+msgstr ""
+"무슨 일이야? 다들 난리네!"
+
+#: scene/pinnaParco4:10
+msgid "md5:7096124fd1f9c7bc5f1fc62e109ae795"
+msgstr ""
+"밖에 있던 사람 말만큼 재밌지는\n"
+"않은데!"
+
+#: scene/pinnaParco4:11
+msgid "md5:d72dbe33d947a48aa5f3d4f16f967b0d"
+msgstr ""
+"어머나 세상에! 방금 보지\n"
+"않았던가요?"
+
+#: scene/pinnaParco4:13
+msgid "md5:14daf0de7f86c28395c3ea50afa2e3d3"
+msgstr ""
+"드디어 손님이 왔어요! 정말 기뻐요!"
+
+#: scene/pinnaParco4:14
+msgid "md5:947c94bef7c034a4d66a61fd2a9f97fc"
+msgstr ""
+"너무 지쳤어... 도대체 얼마나 더\n"
+"일해야 하지?"
+
+#: scene/pinnaParco4:15
+msgid "md5:193e73d4f1a1ffbe9a37dcf1108f8e2c"
+msgstr ""
+"흥! 원장님이 분명 어디서 우릴\n"
+"지켜보고 있을 거야!"
+
+#: scene/pinnaParco4:16
+msgid "md5:6e343ad17a475a402a76e166f1f80970"
+msgstr ""
+"뿌뿌! 뿌뿌! 뿌우우우우우우!"
+
+#: scene/pinnaParco4:17
+msgid "md5:9f60bb5d2f09501e23648bca508d9117"
+msgstr ""
+"젠장! 두고 보자!"
+
+#: scene/pinnaParco5:0
+msgid "md5:481030d97bff2193207c496a80e46d42"
+msgstr ""
+"영웅 씨! 롤러코스터가 운행을\n"
+"시작했습니다!"
+
+#: scene/pinnaParco5:1
+msgid "md5:702e834cfa660b55a5d492a0d85df910"
+msgstr ""
+"이야, 이런 걸 타 보는 게 몇 년\n"
+"만이지..."
+
+#: scene/pinnaParco5:2
+msgid "md5:19cf240ef74cafb0370fa45207ea87ac"
+msgstr ""
+"이이이야호오오오!"
+
+#: scene/pinnaParco5:3
+msgid "md5:93f6b12730d4677b6fb4bbba98b6825d"
+msgstr ""
+"와후우우!"
+
+#: scene/pinnaParco5:4
+msgid "md5:fa30846bf45d358d176befa133b25f49"
+msgstr ""
+"있잖아, 역시 별로 좋은 생각이\n"
+"아니었나 봐..."
+
+#: scene/pinnaParco5:5
+msgid "md5:a80d2bac7b442e9391cb59097fb8c24e"
+msgstr ""
+"이젠 다들 롤러코스터에만 관심이\n"
+"있어!"
+
+#: scene/pinnaParco5:6
+msgid "md5:201e2c96bac8a977b2c999f4a0d69d0f"
+msgstr ""
+"으아악! 분명 눈이 핑핑 돌 거야!"
+
+#: scene/pinnaParco5:7
+msgid "md5:7050e9a0aacfb715aee99fd5d979f127"
+msgstr ""
+"넌 아직 이걸 타기엔 어려. 자,\n"
+"가자..."
+
+#: scene/pinnaParco5:8
+msgid "md5:17a8893ca04d79f58c674bf36608c5c8"
+msgstr ""
+"아무리 봐도 이상한 데가 없어.\n"
+"이상한 데가..."
+
+#: scene/pinnaParco5:9
+msgid "md5:6d2432ad9024b1e8a3c2bb568714276f"
+msgstr ""
+"롤러코스터 재개장을 축하합니다! 물{choice1:네}{choice2:아니요}\n"
+"로켓으로 풍선 터뜨리기 게임을 하고\n"
+"있어요! 해 볼래요?"
+
+#: scene/pinnaParco5:10
+msgid "md5:0ac1286299e2df7a674cdd84184680bb"
+msgstr ""
+"아빠... 무서워요?"
+
+#: scene/pinnaParco5:11
+msgid "md5:d6f9ba5630e71a6af80f3a22cd8d2d2e"
+msgstr ""
+"다음에 또 오세요!"
+
+#: scene/pinnaParco5:12
+msgid "md5:34ae6ed1fbf0d82ed5696e7a4104c817"
+msgstr ""
+"해냈군요!!"
+
+#: scene/pinnaParco5:13
+msgid "md5:3f06d77182384a27255dc78f3258b50a"
+msgstr ""
+"롤러코스터가 세 바퀴를 돌기 전에\n"
+"물 로켓으로 풍선을 모두 맞히면\n"
+"성공! 그러면 상품을 드립니다!\n"
+"행운을 빌어요!"
+
+#: scene/pinnaParco5:14
+msgid "md5:6ddd923763c878a906c227e7f1913197"
+msgstr ""
+"자, 이제 롤러코스터를 다시 엽니다!"
+
+#: scene/pinnaParco5:15
+msgid "md5:2b9c1a2986518c2cfc7c991dbdec99ac"
+msgstr ""
+"나도 롤러코스터 탈래!"
+
+#: scene/pinnaParco5:16
+msgid "md5:166335fde8bb50cff0cc07955fd8877b"
+msgstr ""
+"라라라! 라라라라라! 난 버키즈의\n"
+"더키! 히히! 이제 롤러코스터가 제일\n"
+"재밌어!"
+
+#: scene/pinnaParco5:17
+msgid "md5:b186411c729a5efc539c2f708386b057"
+msgstr ""
+"라디라! 다다! 난 버키즈의 플러키!\n"
+"하하! 롤러코스터가 최고 중의\n"
+"최고야!"
+
+#: scene/pinnaParco5:18
+msgid "md5:ef4e04e2c965fa1a949356f09ffa479b"
+msgstr ""
+"와디다! 와! 난 버키즈의 러키!\n"
+"와하! 롤러코스터가 제일 끝내줘!"
+
+#: scene/pinnaParco5:19
+msgid "md5:547e6fb38d70d1599a68da3b7224a6e4"
+msgstr ""
+"뿌뿌! 뿌뿌! 뿌뿌루뚜! 밥디밥 뚜!"
+
+#: scene/pinnaParco6:0
+msgid "md5:5da18b014f63a55edde0285133feafaa"
+msgstr ""
+"놀랍군요! 정말 볼만해요! 이거 우리\n"
+"공원의 새 공연인가요?! 두 분\n"
+"최고예요!\n"
+"두 분을 뽑은 사람은 월급을 올려\n"
+"줘야겠어요! 당신은 겁 없는\n"
+"영웅이고, 저쪽은 뭐랄까...\n"
+"당신의 나쁜 모습인데 생긴 건\n"
+"똑같다니, 정말 멋져요!! 그럼\n"
+"원장으로서 성공을 돕고 싶군요.\n"
+"영웅에게 어울리는 탈것을 드리면\n"
+"어떨까요? 따라오세요!"
+
+#: scene/pinnaParco6:6 scene/pinnaParco7:6
+msgid "md5:365d74a0eee26ae36be9d265e3eecce4"
+msgstr ""
+"어? 방금 뭐 봤어?"
+
+#: scene/pinnaParco6:7
+msgid "md5:353f20ae0ae86f3ee780ca337304e5f2"
+msgstr ""
+"저건 대체--? 저 녀석은\n"
+"누구지?"
+
+#: scene/pinnaParco7:0
+msgid "md5:29f1487045f31c1d6edb69e12b8f9112"
+msgstr ""
+"훌륭합니다! 숨이 막힐 정도예요!\n"
+"정말 걸작이군요! 입소문이 나서\n"
+"손님이 더 올지도 모르겠어요!"
+
+#: scene/pinnaParco7:7
+msgid "md5:b219855cf7d655dc283166885bafb57f"
+msgstr ""
+"저건 대체...? 저 녀석은 누구지?"
+
+#: scene/ricco0:0 scene/ricco8:0
+msgid "md5:fa8a00b494dbcd731266e8b0a2865cf6"
+msgstr ""
+"항구 저쪽 끝 화물 구역에 뭔가\n"
+"수상한 게 있어. 여기선 잘 안\n"
+"보이지만 틀림없어..."
+
+#: scene/ricco0:1 scene/ricco8:1
+msgid "md5:fabba918bb8e914187b7ed992b623e5c"
+msgstr ""
+"저 끈적끈적한 물 좀 봐! 더러워!\n"
+"\n"
+"\n"
+"멋진 우리 항구가 엉망이야!!"
+
+#: scene/ricco0:2 scene/ricco8:2
+msgid "md5:675498d9c7050946555d1f5016a7d8ab"
+msgstr ""
+"{close}항구 저편까지 던져 달라고?\n"
+"미안하지만 아직 그런 힘은 없어.{speed:50} {speed:0}"
+
+#: scene/ricco0:3 scene/ricco8:3
+msgid "md5:c4ff0f72e05e607e70e160e07758c8d0"
+msgstr ""
+"저기 있는 게 우리 형이야. 보여?\n"
+"\n"
+"\n"
+"사람 던지기를 연습하고 있어.\n"
+"\n"
+"\n"
+"아직 멀었지만, 연습하면\n"
+"완벽해지겠지!"
+
+#: scene/ricco0:4 scene/ricco8:4
+msgid "md5:abd7d3eff14426159bcc33e35bbbcafc"
+msgstr ""
+"도대체 이건 뭐야?\n"
+"\n"
+"\n"
+"일을 할 수가 없잖아!"
+
+#: scene/ricco0:5 scene/ricco8:5
+msgid "md5:0ce04d29cbaa25402faee6bcde710e86"
+msgstr ""
+"지금 비상사태라는 건 알지만...\n"
+"벽도 좀 닦아 줄 수 있을까? 시간\n"
+"날 때 말이야. 급하진 않아.\n"
+
+#: scene/ricco0:6
+msgid "md5:68e3b256c076ebd2fb3f793b8638ecf7"
+msgstr ""
+"저 상자들에서 진흙이 나오고 있어.\n"
+"저렇게 더러운 건 처음 봐..."
+
+#: scene/ricco0:7 scene/ricco8:7
+msgid "md5:2e7c8fc6458859f304ce76f369caabfb"
+msgstr ""
+"저걸 돌리면 잠수함을 끌어 올릴 수\n"
+"있대... 그런데 도대체 어떻게 하는\n"
+"거지? 혹시 알아?"
+
+#: scene/ricco0:8 scene/ricco8:8
+msgid "md5:da4c20d94f55f7df3445e028f8f33a96"
+msgstr ""
+"응?! 화살표가 일부러 저쪽을\n"
+"가리킨다는 거야? 저, 저, 정말?"
+
+#: scene/ricco1:0
+msgid "md5:f61d91f657883fc4f8ad5e3d9f843c97"
+msgstr ""
+"세상엔 참 별난 사람도 많아...\n"
+"작은 징오징오를 길들이는 것도\n"
+"이상한데 등에 올라탄다고?\n"
+"정말 정신 나간 사람들이라니까!"
+
+#: scene/ricco1:1
+msgid "md5:20c6543f010322c8f4af7afb6d3ecf9d"
+msgstr ""
+"저 부두에 있는 사람? 징오징오\n"
+"서핑의 빅 대디야. 정말 대단한\n"
+"사람이라고! 나?\n"
+"아니, 난 징오징오 안 타!\n"
+"사양하겠어!"
+
+#: scene/ricco1:2
+msgid "md5:9f23585def91aeefa00647e5c00efc03"
+msgstr ""
+"{close}기슭으로 가고 싶어? 나야 좋지!\n"
+"우우우우우!!{speed:50} {speed:0}"
+
+#: scene/ricco1:3
+msgid "md5:4d2a3bc662d34eb5f0059b3f58234730"
+msgstr ""
+"있잖아, 언젠가...\n"
+"\n"
+"\n"
+"나도 우리 형처럼 사람들을 던질\n"
+"거야! 두고 봐!"
+
+#: scene/ricco1:4
+msgid "md5:633c3eb49d33fa4be3be7867b675b6e7"
+msgstr ""
+"그 크고 못된 징오징오가 없어져서\n"
+"정말 속이 시원해!"
+
+#: scene/ricco1:5
+msgid "md5:cbf20b7986cfbcf5e2af6f380200c2a2"
+msgstr ""
+"커다란 징오징오는 없어졌는데 물은\n"
+"아직도 엉망이야!"
+
+#: scene/ricco1:6
+msgid "md5:db168252012d4d8b0f0880a48c48a9ef"
+msgstr ""
+"저 진흙은 어디서 나오는 거지?"
+
+#: scene/ricco1:7
+msgid "md5:dcc579239d25733fa74bb7de977ce239"
+msgstr ""
+"이 근처에서 징오징오 서핑을 할 수\n"
+"있대. 어딘지 알아?"
+
+#: scene/ricco1:8
+msgid "md5:e7b08618163c11c0668e574fc04a7e6e"
+msgstr ""
+"그래! 내가 징오징오 서핑의 빅\n"
+"대디다! 서핑 좋아해? 징오징오에\n"
+"올라타서 한번 해 봐!\n"
+"아, 한 가지! 사고가 나도 빅\n"
+"대디는 책임 안 져. 자, 느긋하게\n"
+"즐기라고, 친구!"
+
+#: scene/ricco1:9
+msgid "md5:3f9ad6700c2a31e659b40521631bb626"
+msgstr ""
+"갑판은 배의 생명이라고, 육지 친구!\n"
+"그래서 날마다 반짝반짝 닦는 거야!"
+
+#: scene/ricco1:10
+msgid "md5:43166b399b663182b58007220e74f2ca"
+msgstr ""
+"갑판이 더러우면 선원 노릇은\n"
+"끝이야! 그게 바다 사나이의\n"
+"삶이지, 친구!\n"
+"그리고 그 더러운 신발 조심해!"
+
+#: scene/ricco2:0
+msgid "md5:3bdc4666f4ef621e5870ba16eb8cd86f"
+msgstr ""
+"오늘은 항구가 이상하게 조용하네,\n"
+"그렇지?\n"
+"\n"
+"조용하고 평화로운 걸 고맙게\n"
+"여겨야겠지... 하지만 솔직히 좀 더\n"
+"떠들썩하면 좋겠어."
+
+#: scene/ricco2:1
+msgid "md5:efcdf52812d3d4417fd5bbda8a908566"
+msgstr ""
+"이봐! 이런 데를 기어다니면 위험해.\n"
+"게다가 그 고리에 매달려? 사고\n"
+"나기 딱 좋네!"
+
+#: scene/ricco2:2
+msgid "md5:8f203af2218f20da87147fb4b74b4303"
+msgstr ""
+"{close}우와! 또 너구나!\n"
+"\n"
+"\n"
+"이제 널 저 건너편까지 던질 수\n"
+"있을 것 같아. 아마도...\n"
+"후르응가아르!!{speed:50} {speed:0}"
+
+#: scene/ricco2:3
+msgid "md5:6ae0526ff3bbbe5b421fa325a099a115"
+msgstr ""
+"우리 형은 자기 멀리 던지기 기록을\n"
+"계속 깨고 있어! 사람을 마구 던져\n"
+"댄다니까! 거리는 들쭉날쭉하지만...\n"
+"뭐, 좋아서 하는 거니까."
+
+#: scene/ricco2:4
+msgid "md5:b34c7430f1df4459f40cef0c387dc4a8"
+msgstr ""
+"으으... 목이 너무 아파. 일할\n"
+"기분이 아니야."
+
+#: scene/ricco2:5
+msgid "md5:bd2c449d94577513ca9b5549e78e6468"
+msgstr ""
+"아름다운 우리 항구가 다시\n"
+"깨끗해졌어! 아, 정말 기쁜 날이야!\n"
+"그런데...\n"
+"왠지 불길한 예감이 들어... 내가\n"
+"걱정이 많은가 봐!"
+
+#: scene/ricco2:6
+msgid "md5:efc8a168f0523e93c672d30a5473799a"
+msgstr ""
+"저 꼭대기까지 도대체 어떻게\n"
+"올라간담!?"
+
+#: scene/ricco2:7
+msgid "md5:37e0330ac1590d140981eeea46aee7f4"
+msgstr ""
+"저 위에 샤인 보여? 우리 안에?\n"
+"내가 먼저 찾았어! 대단하지?\n"
+"와하하하하!\n"
+"그런데 도대체 저기까지 어떻게\n"
+"올라가지...?"
+
+#: scene/ricco2:8
+msgid "md5:bd80c75fc339a0de82e1bb8a19d0251f"
+msgstr ""
+"우와, 여기까지 올라왔구나!\n"
+"그나저나... 저기 지붕 위에 있는\n"
+"사람이랑 얘기해 봤어?"
+
+#: scene/ricco2:9
+msgid "md5:0885fbf7d57576e925ab28366e298494"
+msgstr ""
+"어, 꼭 영화 같네! 그 장면 알지?\n"
+"맨홀 위에 뭐가 있어서 못 여는\n"
+"장면 말이야."
+
+#: scene/ricco2:10
+msgid "md5:66d452c1a399e0c9a6487139efe82c87"
+msgstr ""
+"해님이 웃어 줄 때까지 이 갑판을\n"
+"닦을 거야! 아직 멀었지만. 응,\n"
+"아직 아니야."
+
+#: scene/ricco2:11
+msgid "md5:033d5692ca902cd4fc6991a082a827f4"
+msgstr ""
+"신발에서 뽀드득 소리가 날 때까지\n"
+"닦을 거야! 이봐! 거기 밟지 마!"
+
+#: scene/ricco3:0
+msgid "md5:47ad055a34d07eaeb80613866f4f9e80"
+msgstr ""
+"우와, 큰일이 날 것 같은데!!"
+
+#: scene/ricco3:1
+msgid "md5:5c20e11a3061ddbf2a98dc40d6982680"
+msgstr ""
+"이번엔 저 탑 주변 바다가 온통\n"
+"더러워졌어!"
+
+#: scene/ricco3:2
+msgid "md5:2d3e16979e57d060fb4a3d08da1ad3b8"
+msgstr ""
+"{close}저번엔 거의 건너편까지 보낼\n"
+"뻔했잖아! 이번엔 믿어 봐...\n"
+"후르응갸아르!{speed:50} {speed:0}"
+
+#: scene/ricco3:3
+msgid "md5:b45e3c9fd4da0a652c6a5000e7a8cedf"
+msgstr ""
+"나도 우리 형처럼 스스로한테 도전해\n"
+"볼 거야!"
+
+#: scene/ricco3:4
+msgid "md5:1785e67b36c3cb2f78eb937c1b72a65b"
+msgstr ""
+"난 가끔 쓸모 있는 정보를 알려\n"
+"주기도 해. 예를 들면 저 벽\n"
+"말이야... 음, 아무것도 아니야."
+
+#: scene/ricco3:5
+msgid "md5:bd99078f0560e4bc7751f68c92cdb536"
+msgstr ""
+"바다가 다시 깨끗해져서 정말 기뻐!"
+
+#: scene/ricco3:6
+msgid "md5:b591a24ad2ed6eee0638c176d73fde88"
+msgstr ""
+"이야, 햇빛이 정말 눈부셔!"
+
+#: scene/ricco3:7
+msgid "md5:429df8ad3bb0e6d33edb32dc804537c9"
+msgstr ""
+"네 머리로는 이해하기 어려울지\n"
+"모르지만... ...이 탑엔 뭔가\n"
+"수상한 게 있어.\n"
+"그나저나 이런 걸 도대체 어떻게\n"
+"올라가지? 너도 모르지?"
+
+#: scene/ricco3:8
+msgid "md5:2f8e173f2c599c874981c7aa07a0cd61"
+msgstr ""
+"내 생각을 말해 줄까? 선원도\n"
+"가끔은 쉬어야 해..."
+
+#: scene/ricco3:9
+msgid "md5:e990847585c8ae388f0080be41a5ccf6"
+msgstr ""
+"내가 뭔가 다른 말을 하길 기다리는\n"
+"거 다 알아... 귀찮아! 자, 저리\n"
+"가!"
+
+#: scene/ricco4:0
+msgid "md5:bc3e7b7b78283acc862cd5ef7dca4346"
+msgstr ""
+"그 커다란 징오징오가 이번엔\n"
+"헬기장에 있나 봐!"
+
+#: scene/ricco4:1
+msgid "md5:52c0201b9475bd5cb94e18e1b29d7d2e"
+msgstr ""
+"여기선 아무것도 안 보이잖아!!"
+
+#: scene/ricco4:2
+msgid "md5:619a9082a887dfac4e2ab6168791bcee"
+msgstr ""
+"{close}좋아! 나한테 맡겨! 헬기장까지\n"
+"던져 줄게!! 우르그라하아아아르!!{speed:50} {speed:0}"
+
+#: scene/ricco4:3
+msgid "md5:6539d695d8521840773c1496ef003072"
+msgstr ""
+"{close}저 커다란 징오징오를 잡으러 가는\n"
+"거지? 우르그라아!{speed:50} {speed:0}"
+
+#: scene/ricco4:4
+msgid "md5:5c35453116443b50c460b4ec1323e93f"
+msgstr ""
+"그 망할 징오징오가 또 왔다고!?\n"
+"\n"
+"\n"
+"그럼 일은 그만해야겠네!!\n"
+"그래그래!!"
+
+#: scene/ricco4:5
+msgid "md5:1fb467c854c845eb6447cd329bb9908e"
+msgstr ""
+"안 돼! 이를 어째! 왜 또 온\n"
+"거야!? 저 냄새나는 징오징오 정말\n"
+"싫어!"
+
+#: scene/ricco4:6
+msgid "md5:af0ff72139e47695c338d8c448339a1a"
+msgstr ""
+"뭐? 응? 징오징오? 뭐어어?"
+
+#: scene/ricco4:7
+msgid "md5:290fdc87fb563dfd8bb2f3994d68b1da"
+msgstr ""
+"그 성가신 징오징오가 또 왔나 봐!\n"
+"\n"
+"\n"
+"뭐, 너라면 알아서 잘 처리하겠지.\n"
+"나? 난 여기 있을게... 줄곧\n"
+"여기에..."
+
+#: scene/ricco4:8
+msgid "md5:3e88ee5f31ebe04c6b26b262d104da45"
+msgstr ""
+"우리 애인의 웃음처럼 빛날 때까지\n"
+"닦을 거야! 사실은 선장님이 벌로\n"
+"시키신 거야.\n"
+"저번에 농땡이 부리다 들켰거든."
+
+#: scene/ricco4:9
+msgid "md5:9a5796fd6a54b009f39b915990da3ae3"
+msgstr ""
+"제발... 이제 그만... 너무...\n"
+"지쳤어..."
+
+#: scene/ricco5:0
+msgid "md5:368f3f6935a1f10bca24bf33f809b654"
+msgstr ""
+"징오징오 서핑의 빅 대디가 또\n"
+"시작했나 보네..."
+
+#: scene/ricco5:1
+msgid "md5:c6a1a5387a4edf00755ffb0b9d3dc2be"
+msgstr ""
+"이번엔 탈 수 있는 징오징오가 더\n"
+"많은 것 같은데..."
+
+#: scene/ricco5:2
+msgid "md5:35f401a0c5159ff216e266242a9b3f24"
+msgstr ""
+"{close}난 점점 더 실력이 늘고 있어!\n"
+"후갸라아아아르!{speed:50} {speed:0}"
+
+#: scene/ricco5:3
+msgid "md5:8a375b859f10fbb1d9253100122a22df"
+msgstr ""
+"{close}그렇게 멀리까지 갈 수 있을까...\n"
+"우르우우르그!{speed:50} {speed:0}"
+
+#: scene/ricco5:4
+msgid "md5:1817085907c321e74272d125ad778a25"
+msgstr ""
+"일 그만두고 하루 종일 징오징오\n"
+"서핑이나 하고 싶어. 뭐? 어차피\n"
+"일 안 하지 않냐고? 이런!\n"
+"그건 너무하잖아!"
+
+#: scene/ricco5:5
+msgid "md5:501950fae7bea10a7ad53b3b242eb324"
+msgstr ""
+"\"영웅\"이라는 말이 너한테 어울릴\n"
+"줄은 몰랐어... 이젠 알겠어!! 정말\n"
+"멋진 녀석이야, 고마워!!\n"
+
+#: scene/ricco5:6
+msgid "md5:32652a448071b93ccc6439e4903b0d93"
+msgstr ""
+"드디어 우리 항구가 원래대로 돌아갈\n"
+"것 같아."
+
+#: scene/ricco5:7
+msgid "md5:af93c8cf59af91d1e8e1c9cb2f6f86ee"
+msgstr ""
+"그 커다란 징오징오, 알고 보니 물러\n"
+"터진 녀석이었네? 나에 비하면 완전\n"
+"깃털이지! 헤헤헤!"
+
+#: scene/ricco5:8
+msgid "md5:bfefcb8cf16d25a378d69943c7a361e9"
+msgstr ""
+"나야 나, 징오징오 서핑의 빅 대디!\n"
+"줄여서 징오... 아, 맞다... 저기\n"
+"저 스위치를 밟아도 될까?"
+
+#: scene/ricco5:9
+msgid "md5:1316be7cba1448aa9ac6249fb3ce66a0"
+msgstr ""
+"싱싱한 생선이요! 뽀꼬뽀꼬가 싸요!\n"
+"생선, 생선이요오! 바다에 떨어뜨리면\n"
+"헤엄쳐 가 버릴 만큼 싱싱해요!"
+
+#: scene/ricco5:10
+msgid "md5:213f53836cebac1b882536e5b011aa94"
+msgstr ""
+"꽤 싸긴 한데, 교통비를 생각하면\n"
+"싼 것도 아니야."
+
+#: scene/ricco5:11
+msgid "md5:1c9adfff0d330e087c4c079d7f61132d"
+msgstr ""
+"입술을 쭉 내민 저 주황색 물고기도\n"
+"먹을 수 있을까..."
+
+#: scene/ricco5:12
+msgid "md5:9d3b346ae79d797932503e820855c50f"
+msgstr ""
+"창피하지만 난 돌덩이처럼 가라앉아.\n"
+"그런데 기분은 좋아!"
+
+#: scene/ricco6:0
+msgid "md5:0e38499fde40f9816bf3fc3c483af9bc"
+msgstr ""
+"잠깐! 네가 여기 있다면... 저\n"
+"녀석은 누구야?"
+
+#: scene/ricco6:1
+msgid "md5:39cee6de905578895afde68e2c4d4bd9"
+msgstr ""
+"어라, 방금 여기 지나가지 않았어?"
+
+#: scene/ricco6:2
+msgid "md5:9ad98adb102c30ebe79446db70b688cf"
+msgstr ""
+"{close}언젠가 널 똑바로 위로 던져 줄까?\n"
+"훙그갸라아르!{speed:50} {speed:0}"
+
+#: scene/ricco6:3
+msgid "md5:667fb3d1b04e409b03a3502d1a9c7391"
+msgstr ""
+"{close}이제 똑바로 위로 던지기를 연습하고\n"
+"있어!\n"
+"\n"
+"후그휴가르!{speed:30} {speed:0}"
+
+#: scene/ricco6:4
+msgid "md5:036a17e034ab3b56a664d9d7f063be25"
+msgstr ""
+"전부터 말하고 싶었는데, 네 점프\n"
+"정말 대단해! 초보자 아니지?\n"
+"얼마나 됐어?"
+
+#: scene/ricco6:5
+msgid "md5:5ad10f4d7353813d396f8585840df015"
+msgstr ""
+"거기서 뛰어다니지 마! 위험해!!"
+
+#: scene/ricco6:6
+msgid "md5:a0c8d1b30e6f3785c636b445a981b1bc"
+msgstr ""
+"항구가 이렇게 활기차니 정말\n"
+"흐뭇하네."
+
+#: scene/ricco6:7
+msgid "md5:c4f32e8e54c29984fbc1c8c9121b3fcd"
+msgstr ""
+"방금 저기 철골 위에 있지\n"
+"않았어...? 그런데 지금 여기\n"
+"있으니까, 그러면...\n"
+"그 넌 네가 아니었구나! 네가 너고!\n"
+"잠깐, 넌 도대체 누구야?!"
+
+#: scene/ricco6:8
+msgid "md5:a28682d9e94c2d0cdcce68a5a330aebd"
+msgstr ""
+"새우, 새우, 새우, 새우... 새우\n"
+"있는 사람?!"
+
+#: scene/ricco6:9
+msgid "md5:ac3a359970ca189f5e7c62808b078180"
+msgstr ""
+"얇게 썰어 팔면 훨씬 많이 팔 수\n"
+"있을 텐데..."
+
+#: scene/ricco6:10
+msgid "md5:1e6d45f81c150d45d148aa51afa284b4"
+msgstr ""
+"당분간 징오징오를 사는 사람은\n"
+"없겠지..."
+
+#: scene/ricco6:11
+msgid "md5:d3de9714bc18429024b1f1aa1b5e00da"
+msgstr ""
+"기념품이라도 살까? 아니,\n"
+"관두자..."
+
+#: scene/ricco6:12
+msgid "md5:10dc8b71ea9b76a314d142eb2d225c0d"
+msgstr ""
+"언젠가 북적거리는 곳이 될 것\n"
+"같은데, 아직은 아니야."
+
+#: scene/ricco6:13
+msgid "md5:643e5854e5d5ddcc4eeb74a0f869ba44"
+msgstr ""
+"물속에 너무 오래 있어서 손이\n"
+"쭈글쭈글해졌어!!"
+
+#: scene/ricco6:14
+msgid "md5:c7dcb240034e5e74973323d926a90ee4"
+msgstr ""
+"쳇! 두고 보자!"
+
+#: scene/ricco7:0
+msgid "md5:40ec738765350a3f7a9a0192416a48cb"
+msgstr ""
+"저 안쪽 시장이 요즘 정말 북적거려!"
+
+#: scene/ricco7:1
+msgid "md5:f2f09fa020ee4ea949c71225a6502ebc"
+msgstr ""
+"뚜뚜 자매가 왔대! 놓칠 수 없지!"
+
+#: scene/ricco7:2
+msgid "md5:2d108af1d9df75c4b3f3df1eb513aeac"
+msgstr ""
+"{close}오오오! 오늘은 왠지 느낌이 달라!\n"
+"널 다른 세상까지 날려 보낼 수\n"
+"있을 만큼 힘이 넘쳐!!\n"
+"후르그라라라라아아!{speed:30} {speed:0}"
+
+#: scene/ricco7:3
+msgid "md5:99eea84c40cadd651a6d4ecb8b584534"
+msgstr ""
+"{close}우리 형을 뛰어넘는 건 시간문제야!\n"
+"난 알아! 라아르!{speed:30} {speed:0}"
+
+#: scene/ricco7:4
+msgid "md5:3462fc54279b103ec9de6fb358a2bc25"
+msgstr ""
+"뚜뚜 자매가 왔다고!?\n"
+"\n"
+"\n"
+"우와, 오늘은 일찍 일을 끝내야겠어!"
+
+#: scene/ricco7:5
+msgid "md5:247514b9cf7f7e9faa8c3a27147f64af"
+msgstr ""
+"우리의 영웅이 곧 집으로 돌아가는\n"
+"건가? 섭섭하네..."
+
+#: scene/ricco7:6
+msgid "md5:56ea80d17ae9875f9efd9d7674d6dddb"
+msgstr ""
+"야호! 뚜뚜! 영원히 춤추고 싶어!!"
+
+#: scene/ricco7:7
+msgid "md5:3f659fb6d44c5f4e41c56ebe7882c388"
+msgstr ""
+"여가는 인생에서 중요한 거란다,\n"
+"얘야! 하지만 일도 그렇지!\n"
+"\n"
+"난 이제 자가용 헬리콥터를 타고\n"
+"집에 갈 시간이야. 넌 계속 열심히\n"
+"하렴. 참 씩씩한 아이야!"
+
+#: scene/ricco7:8
+msgid "md5:31440e45ef5db96ff759f083efeb8c84"
+msgstr ""
+"생선 가게에선 보통 과일을 안\n"
+"팔지? 그런데 저기 물탱크에 과일\n"
+"그림이 있었어...\n"
+"하지만 과일 가게는 하나도 못\n"
+"봤는데..."
+
+#: scene/ricco7:9
+msgid "md5:9a9abc19f2b4612947644f18948e2e43"
+msgstr ""
+"여기 있는 생선을 다 먹으면 정말\n"
+"똑똑해질까..."
+
+#: scene/ricco7:10
+msgid "md5:f03837d738ef5784996423295fe7d05d"
+msgstr ""
+"징오징오를 팔 수 있을지도\n"
+"모르겠네... 혹시 있어?"
+
+#: scene/ricco7:11
+msgid "md5:0c48e8ae78ae84faf82c33a04a4555a5"
+msgstr ""
+"살짝 안 맞을 때의 춤이 난 정말\n"
+"좋더라. 뚜뚜뚜..."
+
+#: scene/ricco7:12
+msgid "md5:8654c577f359b25896265d7b9bb367bd"
+msgstr ""
+"최고였어! 뚜뚜 뚜뚜!"
+
+#: scene/ricco7:13
+msgid "md5:b37060e9b076a86ceea6f5cc5637f7e4"
+msgstr ""
+"흐음... 어느 걸 사 가야 할지\n"
+"모르겠네... 그만둘까..."
+
+#: scene/ricco7:14
+msgid "md5:7b913eb738c6ac4ece75ec0df495ce23"
+msgstr ""
+"여긴 날마다 점점 더 활기차지네!!"
+
+#: scene/ricco7:15
+msgid "md5:5aa95419c1893a510796717983b7c040"
+msgstr ""
+"이 문제는 확실히 해 둬야겠어... 이\n"
+"유행은 내가 시작했다고! 나! 원조\n"
+"오리 튜브 라이더!"
+
+#: scene/ricco7:16
+msgid "md5:133d60378d4ec89ff9532d98d57518e6"
+msgstr ""
+"으아악! 두고 보자!"
+
+#: scene/ricco7:17
+msgid "md5:cf4189f833f6898fc4e1281520437968"
+msgstr ""
+"어렵네... 발장구를 못 치겠어! 난\n"
+"아직 새끼 오리인가 봐."
+
+#: scene/ricco7:18
+msgid "md5:69c8fea8595dd1ac16dbffef5d40799c"
+msgstr ""
+"우웨엑! 속이 울렁거리기\n"
+"시작했어..."
+
+#: scene/ricco7:19
+msgid "md5:217a4d57d23fa644768d489c4801841c"
+msgstr ""
+"팬들은 왜 저렇게 지저분하고\n"
+"촌스럽지? 신경에 거슬려. 뚜뚜\n"
+"뚜뚜..."
+
+#: scene/ricco7:20
+msgid "md5:12a8fcf9f48480179c2f7f688394afc2"
+msgstr ""
+"저기, 손님. 조금만 뒤로 가\n"
+"주시겠어요? 뚜뚜, 뚜뚜!"
+
+#: scene/ricco7:21
+msgid "md5:0f3ba257928ea0b2904a23493fdedffd"
+msgstr ""
+"리코는 노래에 나올 법한 곳이야..."
+
+#: scene/ricco7:22
+msgid "md5:26fd44076fbb89d3b70b3632fc4755bd"
+msgstr ""
+"그럼 여기선 아무도 과일을 안 파는\n"
+"거야?"
+
+#: scene/ricco7:23
+msgid "md5:d23625a84b00cd4791b926d6daef99cd"
+msgstr ""
+"나도 오리 튜브 타고 헤엄치고 싶어!"
+
+#: scene/ricco7:24
+msgid "md5:d69564e1ce7f873f88018027eb8adf7e"
+msgstr ""
+"이걸 산다 해도 한 번에 다 못\n"
+"먹겠어. 더 작게 나눠 팔까..."
+
+#: scene/ricco7:25
+msgid "md5:76aff945196ba260642b18ee5c20950e"
+msgstr ""
+"아, 저기! 부탁 하나 해도 될까?\n"
+"이 물탱크 위로 올라가 줘.\n"
+"\n"
+"거기 있는 스위치를 뛰어서 밟아\n"
+"주면 좋겠어. 파이프에 과일이 걸린\n"
+"모양이야."
+
+#: scene/ricco7:26
+msgid "md5:05422d0c2f0a3c09799d772a518fc815"
+msgstr ""
+"정말로 오리 튜브 탄 셋이랑 다\n"
+"얘기했어? 대단해! 자, 받아!\n"
+"보상이야!"
+
+#: scene/ricco8:6
+msgid "md5:def32ebedcafc82f78dcc3160973bc29"
+msgstr ""
+"우와아아아아! 저게... 뭐야?"
+
+#: scene/rico_ex0:0
+msgid "md5:47d0be1619e8abd90536bb8e85379b9a"
+msgstr ""
+"와후우! 타 보고 싶어, 친구?\n"
+"마음에 드는 징오징오에 올라타 봐.\n"
+"어서!\n"
+"멋진 징오징오 서핑을 보여 주면\n"
+"상품을 줄게!"
+
+#: scene/rico_ex0:1
+msgid "md5:01989619fabaa45640ed895bb547a2aa"
+msgstr ""
+"친구, 넌 내가 말하는 최고급\n"
+"초특급으로 멋진 녀석이야! 징오징오\n"
+"서핑의 전설이 탄생한 기념으로...\n"
+"이걸 줄게!"
+
+#: scene/rico_ex0:2
+msgid "md5:066be385d6f1e4d1c9b7e30f5d144a94"
+msgstr ""
+"시시한데, 친구! 그런 기록은 말할\n"
+"가치도 없어! 어린이 풀장부터\n"
+"정복하고 다시 와!"
+
+#: scene/rico_ex0:3
+msgid "md5:e6a32f286dff12c325347797a171cbc1"
+msgstr ""
+"너 정말 최고야!\n"
+"\n"
+"\n"
+"너무 감동해서 이걸 하나 더 주고\n"
+"싶어!"
+
+#: scene/rico_ex0:4
+msgid "md5:0b8b7cb2c31776f8996a0c04adad1cb5"
+msgstr ""
+"그만 꾸물거리고 징오징오에 올라타!"
+
+#: scene/sirena0:0
+msgid "md5:3226165c7ef09f1ddd9fb1e3425c9dde"
+msgstr ""
+"아아, 제발 이 악몽이 끝났다고\n"
+"말해 주세요! 당신이라면 날 구할\n"
+"수 있어요!\n"
+"왠지 모르지만 당신은 정말...\n"
+"믿음직해 보여요. 들어 보세요...\n"
+"모든 건 정오쯤 시작됐어요.\n"
+"만타처럼 생긴 거대한... ...뭔가가\n"
+"나타났어요. 종이처럼 얇은...\n"
+"떠다니는 그림자였죠.\n"
+"그게 호텔 마당을 전기 진흙으로\n"
+"뒤덮었어요. 그러더니... 아아,\n"
+"끔찍해라! 내 아름다운 호텔이!\n"
+"가엾은 내 건물이! 그 끔찍한 진흙\n"
+"속으로 가라앉아 버렸어요! 왜 하필\n"
+"나야? 왜???\n"
+"지금 직원들이 청소하고 있지만 내\n"
+"호텔은 어디 있는 거죠? 난\n"
+"어떡하면 좋아요? 가만히 앉아서...\n"
+"으아악! 또 나타났어! 저\n"
+"하늘하늘한 유령이! 어떻게 좀 해\n"
+"줘요!"
+
+#: scene/sirena0:1
+msgid "md5:dacc3670d64621fc94b0342d61b3beb6"
+msgstr ""
+"정말 멋진 노을이다. 장관이야!"
+
+#: scene/sirena0:2
+msgid "md5:725c6cea8f0979e0ff51b0466174385c"
+msgstr ""
+"여기 호텔이 정말 좋대! 빨리 내\n"
+"방을 보고 싶어."
+
+#: scene/sirena0:3
+msgid "md5:b2168c29843761bccc33ddd8ee74b5c7"
+msgstr ""
+"아아아아... 난 세상에서 제일 운이\n"
+"없나 봐... 할 수 없지! 오늘 밤도\n"
+"해변에서 야영이네."
+
+#: scene/sirena0:4
+msgid "md5:ccdd661d8b487982c37831a30cada685"
+msgstr ""
+"이 사람이 정말 날 행복하게 해 줄\n"
+"수 있을까..."
+
+#: scene/sirena0:5
+msgid "md5:5b209b189661d5f8cc0d3de2e2010ae8"
+msgstr ""
+"뭐... 뭐? 뭐라고? 호텔이\n"
+"사라졌다고? 무슨 소리야?"
+
+#: scene/sirena0:6
+msgid "md5:81333c2cade3a03dcfda83fba6c2ac53"
+msgstr ""
+"이봐! 무슨 일이야! 이게 무슨 말도\n"
+"안 되는 소리야? 너! 고쳐 놔!\n"
+"당장!"
+
+#: scene/sirena0:7
+msgid "md5:833da7c9b0fd37abf05faa4f5d84aadd"
+msgstr ""
+"흥! 새 일자리를 알아봐야겠네, 안\n"
+"그래?"
+
+#: scene/sirena0:8
+msgid "md5:a8581d8996363c819388fd290003b5e4"
+msgstr ""
+"내 다른 바지가 사물함에 있는데.\n"
+"이젠 호텔이 통째로 사라졌잖아!"
+
+#: scene/sirena0:9
+msgid "md5:e5e8d63ad5513b0084aca69d13f5991e"
+msgstr ""
+"굉장해요! 정말 대단해요! 당신은 내\n"
+"영웅이에요! 저걸 없애 달라고 그냥\n"
+"떠들어 본 건데...\n"
+"정말로 해낼 줄은 몰랐어요!"
+
+#: scene/sirena0:10
+msgid "md5:7768c312c8b1f317279204a47685f47b"
+msgstr ""
+"좋아. 이제 체크인할 시간이군."
+
+#: scene/sirena0:11
+msgid "md5:461bc21246f1aace04f8af5495b6ec50"
+msgstr ""
+"낭만적이야... 히히!"
+
+#: scene/sirena0:12
+msgid "md5:2db6b8f39d98a4131faacb622be5b6c7"
+msgstr ""
+"글쎄, 누가 알아? 내 운도 트이기\n"
+"시작한 걸지도..."
+
+#: scene/sirena0:13
+msgid "md5:308656b2e53f4a7c0f880da1bf85decc"
+msgstr ""
+"드디어 한 줄기 희망이 보이는 것\n"
+"같아..."
+
+#: scene/sirena0:14
+msgid "md5:f58962ad82da26005f325af4d656163e"
+msgstr ""
+"뭐... 뭐? 호텔이 돌아왔다고?\n"
+"정말 말도 안 돼!"
+
+#: scene/sirena0:15
+msgid "md5:fb771b439c41da69281e6b3136b1ef28"
+msgstr ""
+"이봐! 이게 뭐야? 장난이야? 날\n"
+"속일 생각 마!"
+
+#: scene/sirena0:16
+msgid "md5:6de50fda807657290091c26617190804"
+msgstr ""
+"아, 정말 잘됐다! 덕분에 아직\n"
+"일자리가 있네!"
+
+#: scene/sirena0:17
+msgid "md5:ed4e7edc6298e00d45a905c94ccee70c"
+msgstr ""
+"내 바지가 무사해야 할 텐데..."
+
+#: scene/sirena0:18
+msgid "md5:cecc56c2746d0e508d39a661830d79eb"
+msgstr ""
+"왠지 모르지만 진흙이 떨어질 때\n"
+"여긴 안전했어..."
+
+#: scene/sirena0:19
+msgid "md5:82364386589e97f3c6384ad54312b20b"
+msgstr ""
+"지붕 밑에 있어서 진흙을 안\n"
+"뒤집어썼어."
+
+#: scene/sirena1:0
+msgid "md5:afff947c02d4097cc18b4d1ca17767f5"
+msgstr ""
+"저기요! 으으음... 마리오... 맞죠?\n"
+"그래요. 마리오. 저기, 왠지 당신이\n"
+"또 도와줄 수 있을 것 같아서요...\n"
+"그러니까, 호텔이... 저, 호텔에...\n"
+"유령이 가득해요! 그래서 말인데,\n"
+"혹시...\n"
+"자, 일단 안으로 들어오세요,\n"
+"제발요. 당신이 기적을 일으키는\n"
+"사람이란 걸 알아요.\n"
+"겸손해하지 마세요.\n"
+
+#: scene/sirena1:1
+msgid "md5:2b7714586175c2f2f1a4ad5a94eb81ff"
+msgstr ""
+"왜 이렇게 오래 걸려? 체크인되는\n"
+"거야, 안 되는 거야?"
+
+#: scene/sirena1:2
+msgid "md5:76adaaeb5f102da8d2905b03242f7ab9"
+msgstr ""
+"완전히 지쳤어. 제발 쉬게 해 줘."
+
+#: scene/sirena1:3
+msgid "md5:bc12425c7a390d4578f457a9732bb579"
+msgstr ""
+"아직 못 들어가지?\n"
+"\n"
+"\n"
+"그래, 그럴 줄 알았어.\n"
+"\n"
+"\n"
+"우리 예약도 잃어버렸을 게 뻔해..."
+
+#: scene/sirena1:4
+msgid "md5:6fbc1c509f272efc51afd27c5a1cc3ad"
+msgstr ""
+"이 사람이 슬슬 의심스러워지는데..."
+
+#: scene/sirena1:5
+msgid "md5:17d56936f3ecf267e9e0efb129a44a7d"
+msgstr ""
+"뭐... 뭐? 아직도 못 들어가?\n"
+"무슨 일이야?"
+
+#: scene/sirena1:6
+msgid "md5:6a6dabd4f84c8cad2552253158085f0b"
+msgstr ""
+"잘 들어! 우린 이런 거 못 참아!\n"
+"절대 절대 절대!"
+
+#: scene/sirena1:7
+msgid "md5:7b57974845be012ff7e01ba7f7af5e22"
+msgstr ""
+"죄송합니다만, 호텔은 아직 준비\n"
+"중입니다. 준비되는 대로\n"
+"모시겠습니다. 조금만 기다려 주세요."
+
+#: scene/sirena1:8
+msgid "md5:509e928d74e2848c260da718f335316c"
+msgstr ""
+"저기, 죄송합니다. 정말 죄송합니다.\n"
+"진짜 너무너무 죄송합니다. 전 그냥\n"
+"직원이라 아무것도 몰라요.\n"
+"그러니 제발 소리 지르지 마세요."
+
+#: scene/sirena1:9
+msgid "md5:8fbd5be67a9f6f3e9539e01196d7a8bb"
+msgstr ""
+"솔직히 무슨 일이 생길까 봐\n"
+"걱정했어..."
+
+#: scene/sirena2:0
+msgid "md5:6a3c964af5261af5ec0a46b9cb9ef992"
+msgstr ""
+"아아, 마리오 님! 어서 들어오세요!\n"
+"\n"
+"\n"
+"혹시 망설이시나요? 자, 꾸물거리지\n"
+"마시고요."
+
+#: scene/sirena2:1
+msgid "md5:c9ad0cf17c8b507b591661ea0f37e376"
+msgstr ""
+"저기, 거기 서 계시면 노을이 안\n"
+"보이는데요."
+
+#: scene/sirena2:2
+msgid "md5:73f833d74151f13d8e04e8f6b1b0f848"
+msgstr ""
+"정말 아름다워! 오길 정말 잘했어."
+
+#: scene/sirena2:3
+msgid "md5:73f540d5e4e1449497149d23a2f6e315"
+msgstr ""
+"앞사람이 마지막 걸 가져갔어. 난\n"
+"정말 운이 없어..."
+
+#: scene/sirena2:4
+msgid "md5:d5c18dbe4ac0b124a9f90fef2647f215"
+msgstr ""
+"목이 말라..."
+
+#: scene/sirena2:5
+msgid "md5:496eaf8f54fc43deb5ae1bddf6867f4c"
+msgstr ""
+"뚜뚜 자매를 우리가 독차지한 거야?\n"
+"뚜뚜!"
+
+#: scene/sirena2:6
+msgid "md5:631d31555460ce20fa8e38925c090e33"
+msgstr ""
+"노을! 음악! 정말 벅차다!"
+
+#: scene/sirena2:7
+msgid "md5:876e290952c94cce04c232842b076d5e"
+msgstr ""
+"바닷가에서 느긋하게 하루를 보내면\n"
+"근심이 싹 씻겨 내려가."
+
+#: scene/sirena2:8
+msgid "md5:a0fb06604031619252e86c1bbbaad62b"
+msgstr ""
+"죄송합니다, 다 팔렸어요. 이건\n"
+"견본이에요. 죄송해요..."
+
+#: scene/sirena2:9
+msgid "md5:dc6d52584ea4994d53a666574978af78"
+msgstr ""
+"한가롭게 산책 중이야?"
+
+#: scene/sirena2:10
+msgid "md5:8aaedcabbd7d5dab7bc63323a721bc96"
+msgstr ""
+"저기서 저기까지 45걸음쯤\n"
+"되겠지?"
+
+#: scene/sirena2:11
+msgid "md5:8d6dcc90d5686331af385853c270f922"
+msgstr ""
+"여자 친구가 벌떡 일어나 바다로\n"
+"달려갔어. 아..."
+
+#: scene/sirena2:12
+msgid "md5:b35588e19474fe79f9f551db5608b4d8"
+msgstr ""
+"노을을 보니 마음껏 달리고\n"
+"싶어졌어..."
+
+#: scene/sirena2:13
+msgid "md5:fadc35bcb9f560ed173e58d43b1b1141"
+msgstr ""
+"웃어요... 울고 싶을 때... 뚜디\n"
+"뚜뚜... 웃어요... 소리치고 싶을\n"
+"때... 뚜뚜디 뚜!"
+
+#: scene/sirena2:14
+msgid "md5:ace2a4f2dbcdd1e79824154b01234cfa"
+msgstr ""
+"사람들이 다 들으면 우리 춤도\n"
+"끝이야... 뚜뚜!"
+
+#: scene/sirena2:15
+msgid "md5:6d01c21cfd0a9222a556c5bbf562054b"
+msgstr ""
+"여기서 춤추면 아무도 못 보잖아...\n"
+"뚜뚜!"
+
+#: scene/sirena3:0
+msgid "md5:beefbc6092575ee33962caa855969b72"
+msgstr ""
+"이런, 마리오 님! 카지노에 꼭 들러\n"
+"보세요. 직원들에게 말해 둘게요.\n"
+"자, 어서요!"
+
+#: scene/sirena3:1
+msgid "md5:405522ab990edbd46b074eb4bc96bab3"
+msgstr ""
+"저기, 당신 머리 때문에 노을이 안\n"
+"보여요."
+
+#: scene/sirena3:2
+msgid "md5:7eaaf2319129f522a2a7915a5f04c736"
+msgstr ""
+"정말 멋져! 여기 온 건 정말 좋은\n"
+"생각이었어."
+
+#: scene/sirena3:3
+msgid "md5:895dcc3a4a0d0cbb323eb6349d5a01ec"
+msgstr ""
+"이 여자가 나한테 뭔가 숨기는 것\n"
+"같아..."
+
+#: scene/sirena3:4
+msgid "md5:15b1541d7843bd65d719f244df8b516f"
+msgstr ""
+"목이 너무 말라..."
+
+#: scene/sirena3:5
+msgid "md5:4f01e31bede2345c0f02bdcc4e647608"
+msgstr ""
+"와아아아 후우우우! 영원히 춤추고\n"
+"싶어! 뚜뚜!"
+
+#: scene/sirena3:6
+msgid "md5:4f1b36b6626968acaa9e6c597a94130f"
+msgstr ""
+"이보다 더 행복할 수 있을까?\n"
+"뚜디뚜뚜!"
+
+#: scene/sirena3:7
+msgid "md5:44a1724eb99e68cacf22add6e397e69e"
+msgstr ""
+"이런 날엔 모든 근심을 잊을 수\n"
+"있어. 암. 느긋한 공기... 바다의\n"
+"힘... 최고야."
+
+#: scene/sirena3:8
+msgid "md5:3993d470653ed532970a946ae12b11a7"
+msgstr ""
+"정말 다 팔렸어요. 진짜예요! 이건\n"
+"견본이에요. 죄송해요..."
+
+#: scene/sirena3:9
+msgid "md5:9fc2b4635395edde11b679959282aa91"
+msgstr ""
+"저녁 산책하며 노을 구경 중이야?"
+
+#: scene/sirena3:10
+msgid "md5:6e6de9eec1a9c952412e6b3b3e7cf0af"
+msgstr ""
+"저기서 저기까지 분명\n"
+"45걸음쯤이야..."
+
+#: scene/sirena3:11
+msgid "md5:d4defe0870c57f0602eadeba5386d2f8"
+msgstr ""
+"여자 친구는 왜 갑자기 해변으로\n"
+"달려간 걸까?"
+
+#: scene/sirena3:12
+msgid "md5:42fc3377342953ab52cb3566e855ae6d"
+msgstr ""
+"노을을 보니 그냥 달리게 되더라.\n"
+"설명할 수가 없어..."
+
+#: scene/sirena3:13
+msgid "md5:7b737c245499bb2fda17e71edeaf0a56"
+msgstr ""
+"이제 집에 가야지... 뚜뚜뚜뚜!\n"
+"이렇게 어두운데 혼자잖아...\n"
+"뚜디뚜뚜 뚜!"
+
+#: scene/sirena3:14
+msgid "md5:067de84aa7bc527aa6fa1944285d0662"
+msgstr ""
+"이 사람들이 빨리 집에 갔으면...\n"
+"뚜뚜!"
+
+#: scene/sirena3:15
+msgid "md5:e7c7914544862529ab10f370c43081c1"
+msgstr ""
+"여긴 춤추기에 최악이야... 뚜뚜!"
+
+#: scene/sirena4:0
+msgid "md5:0fb3924261be74bf76dace028e286829"
+msgstr ""
+"아! 마리오 님! 마리오 님!\n"
+"카지노는 이쪽입니다! 저, 실은...\n"
+"\n"
+"말씀드리기 죄송하지만 오늘은\n"
+"카지노가 문을 닫았습니다. 지하에서\n"
+"으스스한 소리가 나거든요...\n"
+"저희가 속여서... 아니, 도움을\n"
+"부탁드려도 될까요? 오,\n"
+"고맙습니다!"
+
+#: scene/sirena4:1
+msgid "md5:f3de76100bb54491f64f366ba18191fb"
+msgstr ""
+"네 머리통 너머로 노을을 즐기기는\n"
+"정말 힘들어."
+
+#: scene/sirena4:2
+msgid "md5:a63888d576ba0d9ffec352304c62e2d1"
+msgstr ""
+"이 노을은 내가 본 것 중에 제일\n"
+"예쁜 것 같아!"
+
+#: scene/sirena4:3
+msgid "md5:676f63fb345b8c379f82375a083a1726"
+msgstr ""
+"물 있어? 주스는? ...휴우..."
+
+#: scene/sirena4:4
+msgid "md5:8d454840123c90c92a11387060b8fa28"
+msgstr ""
+"그냥 우리 방으로 갈까..."
+
+#: scene/sirena4:5
+msgid "md5:8a9424fc74a84286b636d450eabdb7e9"
+msgstr ""
+"오오, 느껴져! 리듬이 온다!\n"
+"밤새도록 춤출 거야! 뚜디뚜, 예!"
+
+#: scene/sirena4:6
+msgid "md5:946c04503f14d0ba1f0ee146005f94e5"
+msgstr ""
+"예, 나도 느껴져! 정말 멋진\n"
+"음악이야! 뚜뚜, 자!"
+
+#: scene/sirena4:7
+msgid "md5:553badaee45ed683469b550b6657d5d0"
+msgstr ""
+"난 이렇게 앉아서 잔잔한 바다를\n"
+"바라보는 게 정말 좋아. 자질구레한\n"
+"일들은 아무래도 좋아지거든."
+
+#: scene/sirena4:8
+msgid "md5:8985db39d094b31d55229f7b2f4cea5e"
+msgstr ""
+"죄송해요... 주스가 없어요..."
+
+#: scene/sirena4:9
+msgid "md5:ca1ef611ba55aecbbc39ae11bf6958a1"
+msgstr ""
+"너도 느긋하게 산책 중이야? 좋네."
+
+#: scene/sirena4:10
+msgid "md5:9cb8219c0e27e507120c9c2da2b68842"
+msgstr ""
+"저기서 저기까지 45걸음쯤이라고\n"
+"생각해. 그래, 맞아."
+
+#: scene/sirena4:11
+msgid "md5:008071adcd088ffb307eb727e86642ee"
+msgstr ""
+"여자들은 원래 갑자기 바다로\n"
+"달려가나? 아아..."
+
+#: scene/sirena4:12
+msgid "md5:f981def80808bf9240f8e35d90bcd863"
+msgstr ""
+"왜 날 쫓아오지 않는 거지?"
+
+#: scene/sirena4:13
+msgid "md5:30ff39052d31473900b4ddb27a42d8b0"
+msgstr ""
+"무슨 생각 해? 갈 시간이야!\n"
+"디뚜디뚜... 눈치 좀 채, 이제 더는\n"
+"못 놀아! 디뚜뚜 뚜!"
+
+#: scene/sirena4:14
+msgid "md5:9f968e5bfdc3430cb5b3e39a703a3500"
+msgstr ""
+"나 곧 쓰러질 것 같아... 뚜뚜."
+
+#: scene/sirena4:15
+msgid "md5:f7b86630036eaf57c06e37de06cbaa53"
+msgstr ""
+"최악의 관객이야... 뚜뚜."
+
+#: scene/sirena5:0
+msgid "md5:723db4f0dbd66d8fe87b647d16887ed8"
+msgstr ""
+"마리오! 큰일이야!\n"
+"\n"
+"\n"
+"그 전기 진흙이 또 나타났어!\n"
+"어디냐고? 사방에!"
+
+#: scene/sirena5:1
+msgid "md5:a482568827825d643d36b803df99d388"
+msgstr ""
+"네가 있어서 우린 정말 운이\n"
+"좋았어! 우리가? 운이 좋다고?\n"
+"이럴 수가."
+
+#: scene/sirena5:2
+msgid "md5:41374f8c0ae7761aad215c82d596edb2"
+msgstr ""
+"우린 정말 운이 좋아!"
+
+#: scene/sirena5:3
+msgid "md5:4e30b0dff575ade3ef66e7f7f6d597d4"
+msgstr ""
+"그런데 왜, 도대체 왜 우리한테 이런\n"
+"일이? 난 정말 운이 없어..."
+
+#: scene/sirena5:4
+msgid "md5:a0853e109009723011ca28e523a0e101"
+msgstr ""
+"우린 정말 운이 없어, 그렇지?"
+
+#: scene/sirena5:5
+msgid "md5:c677b223d8c72f9ba56c820dc023744b"
+msgstr ""
+"협조해 줘서 고마워. 자, 다시\n"
+"닦아야지..."
+
+#: scene/sirena5:6
+msgid "md5:387ef7f19c1cb74986ce8c201a8d6224"
+msgstr ""
+"우린 신발 밑창이 아주 두꺼워서\n"
+"전기쯤은 끄떡없어!"
+
+#: scene/sirena5:7
+msgid "md5:3b9731d8beb7c2acf0cbbad015fc69b2"
+msgstr ""
+"시간이 없어! 빨리! 빨리!"
+
+#: scene/sirena5:8
+msgid "md5:4f87ca04859cddd7a241562e776fa2c8"
+msgstr ""
+"우와! 정말 훌륭해! 그렇게 쉽게\n"
+"해낼 줄은 몰랐어. 최고야, 마리오!"
+
+#: scene/sirena5:9
+msgid "md5:9fb9feae82444220e3c1765fca701813"
+msgstr ""
+"정말 고마워!"
+
+#: scene/sirena6:0
+msgid "md5:03fc6fd971e7354b4b9c4cc08d80fe03"
+msgstr ""
+"아! 마리오! 너랑 똑같이 생긴\n"
+"말썽꾼이 안에 있어! 빨리! 들어가\n"
+"봐!"
+
+#: scene/sirena6:1
+msgid "md5:d27803a0c2ff7258052b6ff776feb62c"
+msgstr ""
+"무슨 일이야? 적어도 그 정도는\n"
+"알아야겠어!"
+
+#: scene/sirena6:2
+msgid "md5:11da46b5369de463520640068b365c41"
+msgstr ""
+"대피하라고? 모두? 도대체 안에서\n"
+"무슨 일이 있었던 거야?"
+
+#: scene/sirena6:3
+msgid "md5:6c285522870d28a3cf73fbf53d8d571b"
+msgstr ""
+"이런 소동을 겪다 보니 이제 여행\n"
+"베테랑이 다 됐어! 더 해 봐!\n"
+"얼마든지 덤벼! 하하하하!"
+
+#: scene/sirena6:4
+msgid "md5:d610f3ecddea2da694491b47591518ae"
+msgstr ""
+"있잖아, 이거 점점 재밌어지는데!"
+
+#: scene/sirena6:5
+msgid "md5:e2a90336c686f95ebe9d2a77fb3f2946"
+msgstr ""
+"뭐... 뭐? 대피? 무슨 뜻이야?"
+
+#: scene/sirena6:6
+msgid "md5:d886dca4e03c8b77ac0fe36196b7cb4c"
+msgstr ""
+"뭐? 잠깐-- 무슨 일이야? 너!\n"
+"어떻게 좀 해!"
+
+#: scene/sirena6:7
+msgid "md5:1748f8b92f9f94ee88ae497b25e141f1"
+msgstr ""
+"저, 실은 저도 무슨 일인지 잘\n"
+"모르겠어요."
+
+#: scene/sirena6:8
+msgid "md5:2eab3d01a2dadf7dc7e45a57ccfaeca9"
+msgstr ""
+"정말 죄송하지만 저도 무슨 일인지\n"
+"전혀 몰라요."
+
+#: scene/sirena6:9
+msgid "md5:2d6c2e52be41c219ad7dcdfd0df7a3ed"
+msgstr ""
+"이봐요! 여자 화장실엔 얼씬도 하지\n"
+"마요!"
+
+#: scene/sirena6:10
+msgid "md5:76fe43d249a59e74a8c75c133be48d31"
+msgstr ""
+"무슨 일이 생긴 걸까?"
+
+#: scene/sirena6:11
+msgid "md5:fe84f9e727643dce136a35d339b7c82b"
+msgstr ""
+"또 유령일까, 아니면 뭐지?"
+
+#: scene/sirena6:12
+msgid "md5:0aae7a59c289a72bf0cc85d6a8ab97c7"
+msgstr ""
+"이 호텔은 이제 지긋지긋해."
+
+#: scene/sirena7:0
+msgid "md5:d282e9716a5f3e91f18b78e8f0fcbfce"
+msgstr ""
+"마리오 님! 어서 들어오세요."
+
+#: scene/sirena7:1
+msgid "md5:ad1f03d43304de2ef2c5b2fa05fef892"
+msgstr ""
+"지금 네가 뭘 가리고 있는지 알아?\n"
+"노을이야."
+
+#: scene/sirena7:2
+msgid "md5:d43ffe65eda74f56e2cfd3e0972e17eb"
+msgstr ""
+"정말 훌륭해. 이번 휴가는 정말 좋은\n"
+"생각이었어!"
+
+#: scene/sirena7:3
+msgid "md5:67828c64271fc0630410069ae0e97093"
+msgstr ""
+"있잖아, 여긴 음료가 있는 날이\n"
+"없는 것 같아!"
+
+#: scene/sirena7:4
+msgid "md5:bdd2fb9bb4526ecfc30896d451a41c57"
+msgstr ""
+"목이 너무 말라서 저 더러운\n"
+"진흙이라도 마시겠어..."
+
+#: scene/sirena7:5
+msgid "md5:6bbd514babab1eb90c8de877891aac32"
+msgstr ""
+"야호! 자, 모두 함께! 춤추자! 뚜뚜\n"
+"춤을 추자!"
+
+#: scene/sirena7:6
+msgid "md5:de169d3b37a5d051f29b6adb8d8b9a3e"
+msgstr ""
+"최고야! 멈출 수가 없어! 뚜뚜가\n"
+"절로 나와!"
+
+#: scene/sirena7:7
+msgid "md5:418aac9c98c3015b5895572094186ed4"
+msgstr ""
+"휴... 이제 방으로 돌아갈\n"
+"시간이야..."
+
+#: scene/sirena7:8
+msgid "md5:73a8197505ae46f487c2a35cde05c557"
+msgstr ""
+"금방 물건이 들어올 거예요,\n"
+"틀림없어요..."
+
+#: scene/sirena7:9
+msgid "md5:85f57ac8d3989d95f36636e140efed8f"
+msgstr ""
+"배고파지네..."
+
+#: scene/sirena7:10
+msgid "md5:ee3195df1763b67454d67d7894311a07"
+msgstr ""
+"나 살이 좀 빠진 것 같아..."
+
+#: scene/sirena7:11
+msgid "md5:ae61fcf3e2842f4000f3c1efa28bc739"
+msgstr ""
+"아! 이 자유! 이 노을! 달리는 건\n"
+"정말 최고야!"
+
+#: scene/sirena7:12
+msgid "md5:3b0182d60e7deb5b092b1fa8eb9a0073"
+msgstr ""
+"드디어 알아챘구나... 히히히!"
+
+#: scene/sirena7:13
+msgid "md5:5ed67b80c01324f4fd92138c4f1f7558"
+msgstr ""
+"우, 노을 속의 댄스... 밤새도록\n"
+"춤출 거야! 뚜뚜! 밤새 춤을...\n"
+"오늘 밤은 안 자! 뚜디뚜!\n"
+
+#: scene/sirena7:14
+msgid "md5:4238203eb76652028229dfc37a6e881a"
+msgstr ""
+"발은 아프고 팔은 납덩이 같아. 아,\n"
+"그리고 뚜뚜!"
+
+#: scene/sirena7:15
+msgid "md5:52c3862777462510f8c58407e70aa533"
+msgstr ""
+"이대로 계속하면 누가 알아챌지도\n"
+"몰라... 디뚜뚜!"

@@ -2,7 +2,8 @@
 
 The translations the SMS Launcher builds from the player's own disc: Super Mario Sunshine in Svenska,
 Dansk and Norsk (bokmål), and Super Mario Eclipse in those and in Français, Deutsch, Español, Italiano,
-Polski and Português (Brasil).
+Polski and Português (Brasil). Both games' text also in Suomi, Українська, Русский, 한국어, हिन्दी and العربية (their
+menu pictures in English).
 
 Each folder is one pack, named as the game plays it (`<code>` for Sunshine, `<code>-eclipse` for Eclipse):
 `text.po` (the lines, in the game's places), `pictures/` (pictures drawn in the language, with an HD version
@@ -30,12 +31,17 @@ from the disc into the game's mods/languages/<code>.
 
 The zips are stored, not compressed, with a fixed date, so the same folders make the same zips anywhere.
 
+`uk`, `ru`, `ar`, `ko` and `hi` have letters the game's fonts lack: `letters.json`, `standard.letters` and
+`demo.letters` are theirs (builder/translation-kit/letters.py). Korean and Hindi make the game's fonts two-byte ones, as
+the Japanese game's are. These languages and `fi` are made by `tools/world/make.py` from `tools/world/text/<code>.txt`.
+
 ## Tools
 
 `tools/` holds what the translations were made with: drawing the pictures (make.py, make_eclipse.py,
 pal_eclipse.py, render.py, tex.py), the HD Polish fonts (hd_polish_font.py), and the text (eclipse/, nordic/,
 eclipse-languages/). See tools/README.md.
 
+Letters: Balsamiq Sans, Jua, Baloo 2 and Baloo Bhaijaan 2 (SIL Open Font License).
 Fonts used for the pictures: Luckiest Guy, Nunito and Fredoka (SIL Open Font License).
 The Polish HD fonts are made from the Super Mario Eclipse HiRes Texture Pack's fonts
 (https://github.com/iZePlayzYT/SuperMarioEclipse-TexturePacks).

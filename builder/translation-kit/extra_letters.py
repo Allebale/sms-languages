@@ -158,6 +158,8 @@ LANGUAGES = {'pl': (POLISH, build)}
 def encode(text, slots=None):
     """Text to the font's bytes: a language's extra letters' slots, else
     Windows-1252 (UnicodeEncodeError for a letter the fonts lack)."""
+    if hasattr(slots, 'two_byte'):      # a translation's own letters (letters.py)
+        return slots.encode(text)
     out = bytearray()
     for ch in text:
         out += bytes([slots[ch]]) if slots and ch in slots else ch.encode('cp1252')

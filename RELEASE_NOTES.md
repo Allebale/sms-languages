@@ -1,3 +1,7 @@
+## 1.2.0
+- Super Mario Sunshine and Super Mario Eclipse in Suomi, Українська, Русский, 한국어, हिन्दी and العربية (all the text; menu pictures stay English).
+- The builder can take a translation's own letters (Cyrillic, Korean, Devanagari, Arabic), drawn from free fonts.
+
 ## 1.1.0
 - The builder (build.py and the translation kit) is released here too, so the launcher downloads it instead of carrying it. The translations are the same as 1.0.0's.
 

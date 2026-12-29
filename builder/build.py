@@ -456,8 +456,9 @@ def build_disc_text(code, folder, disc, out, sunshine=None):
     # letters the fonts lack (Polish), drawn into the disc's own fonts as the kit does
     used = set(''.join(re.sub(r'\{[^}]*\}', '', ms) + ''.join(re.findall(r'\{choice\d:([^}]*)\}', ms))
                        for f in texts.values() for _, ms in f.values()))
-    slots, builder = None, None
-    if any(ch != '\n' and not T._cp1252(ch) for ch in used):
+    import letters as own_letters
+    slots, builder = own_letters.letters_of(folder), None
+    if not slots and any(ch != '\n' and not T._cp1252(ch) for ch in used):
         slots, builder = extra_letters.LANGUAGES.get(code.split('-')[0], (None, None))  # pl-eclipse as pl
     us = Disc(disc)
     archives, loose, lines, stale = {}, {}, 0, 0
@@ -488,7 +489,7 @@ def build_disc_text(code, folder, disc, out, sunshine=None):
         english = {k: tag_text(t) for k, t in messages(old)}
         new = {}
         for i, (mid, ms) in texts[f].items():
-            if english.get(i) != mid:
+            if not T.same_line(english.get(i), mid):
                 stale += 1
                 continue
             new[i] = T.encode_text(ms, slots)
@@ -519,6 +520,13 @@ def build_disc_text(code, folder, disc, out, sunshine=None):
                     except ValueError as e:
                         sys.exit('error: the extra letters for %s could not be taken from the Sunshine pack (%s)' % (member, e))
                 font = bytes(f.d)
+                archive(arc).put(member, font)
+                changed.setdefault(arc, {})[member] = font
+    if isinstance(slots, own_letters.Letters):
+        for arc, member, which in (('/data/nintendo.szs', '/font/standard_fontex.bfn', 'standard'),
+                                   ('/data/subtitle.szs', '/font/demo_font.bfn', 'demo')):
+            if arc in us.files and archive(arc).has(member):
+                font = slots.font(T.Font(archive(arc).get(member)), which)
                 archive(arc).put(member, font)
                 changed.setdefault(arc, {})[member] = font
     # HD pictures made for the translation (the fonts with its letters: textures/, named for the textures

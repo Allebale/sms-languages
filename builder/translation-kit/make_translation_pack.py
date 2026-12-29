@@ -15,13 +15,14 @@ the pictures. When the text needs letters the fonts lack (Polish: ą ć ę ł ń
 The pack is used as a language (mods/languages/<CODE>, `language = CODE`)
 by a port that knows the code, or as a mod by any: `mod = /path/to/<CODE>`.
 """
-import os, re, struct, sys
+import hashlib, os, re, struct, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from make_language_packs import Disc, Rarc, yaz0_decode, bmg_sections, bmg_build  # noqa: E402
 from make_translation_kit import text_files, messages, tag_text, ICONS  # noqa: E402
 from bfn import Font  # noqa: E402
 import extra_letters  # noqa: E402
+import letters as own_letters  # noqa: E402
 
 ICON_CHAR = {v: k for k, v in ICONS.items()}
 # where each of the kit's text files lives: (archive, file in it); None: kept
@@ -77,6 +78,13 @@ def parse_po(path):
 
 
 TAG = re.compile(r'\{([a-zA-Z0-9]+)(?::([^}]*))?\}')
+
+
+def same_line(english, mid):
+    """Whether a msgid is this line: the line itself, or its MD5 (md5:...)."""
+    if mid.startswith('md5:'):
+        return english is not None and hashlib.md5(english.encode()).hexdigest() == mid[4:]
+    return english == mid
 
 
 def encode_text(s, slots):
@@ -148,8 +156,8 @@ def main():
     used = set(''.join(re.sub(r'\{[^}]*\}', '', ms) + ''.join(re.findall(r'\{choice\d:([^}]*)\}', ms))
                        for _, ms, _ in entries))
     missing = sorted(ch for ch in used if ch not in '\n' and not _cp1252(ch))
-    slots, builder = None, None
-    if missing:
+    slots, builder = own_letters.letters_of(os.path.dirname(os.path.abspath(po_path))), None
+    if missing and not slots:
         slots, builder = extra_letters.LANGUAGES.get(code, (None, None))
         lacking = [ch for ch in missing if not slots or ch not in slots]
         if lacking:
@@ -161,7 +169,7 @@ def main():
         if not ms:
             continue
         for ref in refs:
-            if english.get(ref) != mid:
+            if not same_line(english.get(ref), mid):
                 stale += 1
                 continue
             try:
@@ -202,6 +210,11 @@ def main():
         subf = Rarc(yaz0_decode(us.read('/data/subtitle.szs'))).get('/font/demo_font.bfn')
         put('data/nintendo.szs/font/standard_fontex.bfn', bytes(builder(Font(sysf), False).d))
         put('data/subtitle.szs/font/demo_font.bfn', bytes(builder(Font(subf), True).d))
+    elif isinstance(slots, own_letters.Letters):
+        sysf = Rarc(yaz0_decode(us.read('/data/nintendo.szs'))).get('/font/standard_fontex.bfn')
+        subf = Rarc(yaz0_decode(us.read('/data/subtitle.szs'))).get('/font/demo_font.bfn')
+        put('data/nintendo.szs/font/standard_fontex.bfn', slots.font(Font(sysf), 'standard'))
+        put('data/subtitle.szs/font/demo_font.bfn', slots.font(Font(subf), 'demo'))
     print('%s: %d text files, %d lines translated%s%s%s' % (
         os.path.join(out, code), written, lines,
         ', letters added to the fonts: %s' % ' '.join(missing) if builder else '',
