@@ -1,3 +1,6 @@
+## 1.3.0
+- Suomi, Українська, Русский, 한국어, हिन्दी and العربية have their pictures too: the menus, HUD, pause menu, guide, level names and episode select, for Super Mario Sunshine and Super Mario Eclipse, with an HD version of each.
+
 ## 1.2.0
 - Super Mario Sunshine and Super Mario Eclipse in Suomi, Українська, Русский, 한국어, हिन्दी and العربية (all the text; menu pictures stay English).
 - The builder can take a translation's own letters (Cyrillic, Korean, Devanagari, Arabic), drawn from free fonts.

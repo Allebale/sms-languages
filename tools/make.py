@@ -88,7 +88,23 @@ WORDS = {
                  spettro='KASYNO SPETTRO', starglow='GWIEZDNA DROGA', warship='WYSPA OKRĘTU', waterpark='PARK WODNY',
                  yoshi_v='WIOSKA YOSHI')),
 }
+if LANG in ('fi', 'uk', 'ru', 'ko', 'hi', 'ar'):
+    os.environ['PACK_LANG'] = LANG
+    import world_pictures
+    WORDS[LANG] = world_pictures.words(LANG)
 W = WORDS[LANG]
+
+
+def press_letters(word):
+    """PRESS's five pictures: a letter each; Hindi's letters with their marks, Arabic's word whole in the middle one."""
+    if LANG == 'ar':
+        return [' ', ' ', word, ' ', ' ']
+    if LANG == 'hi':
+        import re
+        # a letter and the marks on it (vowel signs, nukta, a joined letter after a halant)
+        word = re.findall(u'[\u0904-\u0939](?:[\u093a-\u094c\u0900-\u0903]|\u094d[\u0915-\u0939]?)*', word)
+        return ([' '] * ((5 - len(word)) // 2) + word + [' '] * 5)[:5]
+    return word.ljust(5)
 # kit name, archive, file in it, format, words, kind, same size
 MENU = [(n, W['menu'][n]) for n in ('start', 'copy', 'erase', 'score', 'new', 'options', 'yes', 'no', 'quit', 'rumble',
                                     'sound', 'subtitles', 'on', 'off', 'total')]
@@ -96,7 +112,7 @@ JOBS = [('option/select_%s' % n, '/data/option.szs', '/timg/select_%s.bti' % n, 
 JOBS += [('option/stage_airport', '/data/option.szs', '/timg/stage_airport.bti', 2, W['airport'], 'menu', True)]
 # PRESS: one picture a letter, five of them (a shorter word leaves the rest empty)
 JOBS += [('option/title_start_%02d' % (i + 1), '/data/option.szs', '/timg/title_start_%02d.bti' % (i + 1), 2, ch, 'title', True)
-         for i, ch in enumerate(W['press'].ljust(5))]
+         for i, ch in enumerate(press_letters(W['press']))]
 JOBS += [
     ('game_6/water_text_0', '/data/game_6.szs', '/timg/water_text_0.bti', 5, W['water'], 'hud', True),
     ('game_6/juice_text_0', '/data/game_6.szs', '/timg/juice_text_0.bti', 5, W['juice'], 'hud', True),
@@ -141,6 +157,14 @@ if LANG == 'pl':  # Fredoka has no ą ę ś ż...: Nunito, with the Latin Extend
     FREDOKA = '/tmp/fonts/full/nunito-latin-%d-normal.ttf'
 
 
+if R.WORLD:
+    FREDOKA = R._P
+
+
+def _w(font, weight):
+    return font % weight if '%' in font else font
+
+
 def colour_field(o, k):
     """The English picture's letters' colours, smoothed into a field (no detail of the
     picture, only where it is which colour), at k times its size."""
@@ -152,7 +176,7 @@ def colour_field(o, k):
     col = Image.fromarray(np.uint8(a[..., :3] * m[..., None]))
     msk = Image.fromarray(np.uint8(m * 255))
     out = None
-    for r in (4, 10, 30):
+    for r in (4, 10, 30) + ((90,) if LANG in ('fi', 'uk', 'ru', 'ko', 'hi', 'ar') else ()):
         c = np.asarray(col.filter(ImageFilter.GaussianBlur(r))).astype(np.float32)
         w = np.asarray(msk.filter(ImageFilter.GaussianBlur(r))).astype(np.float32)[..., None] / 255
         f = c / np.maximum(w, 1e-3)
@@ -183,13 +207,13 @@ def letter_stops(c):
 def draw(name, fmt, sv, kind, same):
     o = R.orig(name + '.png'); w, h = o.size
     if kind == 'para':
-        return R.plain(sv, (w, h), 9, 'left')
+        return R.plain(sv, (w, h), 9, 'right' if LANG == 'ar' else 'left')
     if kind == 'para2':
         return R.plain(sv, (w, h), 9, 'right')
     if kind == 'end':
-        return R.word(sv, (w, h), 14, 39, WHITE, outline=(20, 20, 40), r=0.01, shadow=(0, 0), font=R.NUNITO % 900, jitter=0, fit=True, glow=5)
+        return R.word(sv, (w, h), 14, 39, WHITE, outline=(20, 20, 40), r=0.01, shadow=(0, 0), font=_w(R.NUNITO, 900), jitter=0, fit=True, glow=5)
     if kind == 'end2':
-        return R.word(sv, (w, h), 16, 32, WHITE, outline=(20, 20, 40), r=0.01, shadow=(0, 0), font=R.NUNITO % 800, jitter=0, fit=True, glow=5, margin=16)
+        return R.word(sv, (w, h), 16, 32, WHITE, outline=(20, 20, 40), r=0.01, shadow=(0, 0), font=_w(R.NUNITO, 800), jitter=0, fit=True, glow=5, margin=16)
     if kind == 'gtitle':     # I4: white, no edge
         return R.word(sv, (w, h), 3, h - 4, [(255, 255, 255)], outline=(0, 0, 0), r=0.01, shadow=(0, 0), fit=True, margin=1, jitter=0.6)
     if kind == 'place':      # black, a white edge, mixed case
@@ -198,7 +222,7 @@ def draw(name, fmt, sv, kind, same):
         lh = h // len(lines)
         for i, l in enumerate(lines):
             p = R.word(l, (w, lh), 3, lh - 5, [(20, 20, 20)], outline=(255, 255, 255), r=1.6, shadow=(0, 0),
-                       font=FREDOKA % 600, fit=True, margin=1, jitter=0)
+                       font=_w(FREDOKA, 600), fit=True, margin=1, jitter=0)
             im.alpha_composite(p, (0, i * lh * R.K))
         return im
     if kind == 'sign':       # a yellow sign with its name
@@ -208,7 +232,7 @@ def draw(name, fmt, sv, kind, same):
         d.rounded_rectangle([0, 0, w * k - 1, h * k - 1], radius=3 * k, fill=(40, 30, 10, 255))
         d.rounded_rectangle([k, k, w * k - 1 - k, h * k - 1 - k], radius=2 * k, fill=(250, 215, 30, 255))
         p = R.word(sv, (w - 4, h - 4), 2, h - 8, [(20, 20, 20)], outline=(0, 0, 0), r=0.01, shadow=(0, 0),
-                   font=FREDOKA % 600, fit=True, margin=0, jitter=0)
+                   font=_w(FREDOKA, 600), fit=True, margin=0, jitter=0)
         im.alpha_composite(p, (2 * k, 2 * k))
         return im
     if kind == 'banner':

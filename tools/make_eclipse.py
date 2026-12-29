@@ -76,7 +76,7 @@ def banner():
 def pushstart(p):
     o, _ = orig(p); w, h = o.size
     return R.word(W['press_start'], (w, h), 1, h - 3, [(255, 240, 60), (250, 225, 30)], outline=(0, 0, 0), r=0.01,
-                  shadow=(0, 0), font=R.NUNITO % 700, jitter=0, fit=True, margin=0)
+                  shadow=(0, 0), font=make._w(R.NUNITO, 700), jitter=0, fit=True, margin=0)
 
 NEW = [  # (file on the disc, picture, format, patch from x: None = whole)
     ('data/game_6.szs/timg/pause_tx_3.bti', pause3, None),

@@ -21,6 +21,15 @@ NUNITO = '/tmp/fonts/nunito/files/nunito-latin-%d-normal.woff'
 if __import__('os').environ.get('PACK_LANG') == 'pl':
     LUCKY = '/tmp/fonts/full/luckiest-guy-latin-400-normal.ttf'
     NUNITO = '/tmp/fonts/full/nunito-latin-%d-normal.ttf'
+# Українська, Русский, 한국어, हिन्दी, العربية: other fonts, a capital's height measured by a letter of theirs
+# (world_pictures.py), and letters that join drawn together
+WORLD = None
+if __import__('os').environ.get('PACK_LANG') in ('uk', 'ru', 'ko', 'hi', 'ar'):
+    import world_pictures as _w
+    WORLD = __import__('os').environ['PACK_LANG']
+    LUCKY, NUNITO, _P = [_w.path(n) for n in _w.STYLE[WORLD][:3]]
+    REF, REF_K = _w.STYLE[WORLD][3:]
+    DIR = 'rtl' if WORLD == 'ar' else 'ltr'
 K = 1  # the picture's scale: 1 the game's size, 4 an HD texture pack's
 S = 4  # drawn 4x (of K), then scaled down
 
@@ -51,6 +60,45 @@ def grad_img(stops, w, h):
         d.line([(0, y), (w, y)], fill=c + (255,))
     return g
 
+def world_units(text):
+    """The pieces drawn (and tilted) by themselves: letters; words where letters join; an Arabic line whole."""
+    if WORLD == 'ar':
+        return [text]
+    if WORLD == 'hi':
+        out = []
+        for i, w in enumerate(text.split(' ')):
+            out += ([' '] if i else []) + [w]
+        return out
+    return list(text)
+
+def world_size(font, cap):
+    """The font's size at which its REF letter is `cap` high (times REF_K), and that letter's middle over the line."""
+    f = ImageFont.truetype(font, 1000)
+    b = f.getbbox(REF, anchor='ls')
+    fs = max(1, int(1000 * cap * REF_K / (b[3] - b[1])))
+    b = ImageFont.truetype(font, fs).getbbox(REF, anchor='ls')
+    return fs, (b[1] + b[3]) / 2
+
+def world_glyphs(text, font, cap, rnd, jitter, small_caps):
+    """word()'s glyph pictures (each cap * 4 high, REF's middle at its middle) and the space's width."""
+    fs, mid = world_size(font, cap)
+    big, out = ImageFont.truetype(font, fs), []
+    small = ImageFont.truetype(font, int(fs * small_caps)) if small_caps != 1.0 and WORLD in ('uk', 'ru') else big
+    gh = int(cap * 4)
+    prev = ' '
+    for u in world_units(text):
+        if u == ' ':
+            out.append(None); prev = u; continue
+        F = big if prev == ' ' else small
+        prev = u
+        kw = dict(direction=DIR)
+        bb = F.getbbox(u, anchor='ls', **kw)
+        g = Image.new('L', (int(bb[2] - bb[0]) + 8 * S, gh), 0)
+        ImageDraw.Draw(g).text((4 * S - bb[0], gh / 2 - mid), u, font=F, fill=255, anchor='ls', **kw)
+        a = rnd.uniform(-5, 5) * jitter * {'uk': 1.0, 'ru': 1.0, 'ko': 0.8, 'hi': 0.3, 'ar': 0}[WORLD]
+        out.append((g.rotate(a, resample=Image.BICUBIC), bb, 0 if WORLD == 'ar' else rnd.uniform(-0.8, 0.8) * jitter * S))
+    return out, fs * 0.26, gh
+
 def word(text, size, cap_top, cap_bot, stops, outline=(0, 0, 0), r=2.0, shadow=(1, 3), fit=False,
          per_letter=None, jitter=1.0, font=LUCKY, margin=3, arch=0.0, seed=None, glow=0, shadow_color=None, small_caps=1.0):
     """One line of Mario lettering. size: (w, h) or (None, h) for as wide as it needs."""
@@ -64,7 +112,9 @@ def word(text, size, cap_top, cap_bot, stops, outline=(0, 0, 0), r=2.0, shadow=(
     Fbig = F
     Fsmall = ImageFont.truetype(font, int(fs * small_caps)) if small_caps != 1.0 else F
     base = fs // 2 + Fbig.getmetrics()[0]     # the base line, in a glyph's picture
-    for idx, ch in enumerate(text):
+    if WORLD:
+        glyphs, wspace, wgh = world_glyphs(text, font, cap, rnd, jitter, small_caps)
+    for idx, ch in enumerate(() if WORLD else text):
         if ch == ' ':
             glyphs.append(None); continue
         # the game's words have a big first letter and the rest smaller (small_caps)
@@ -77,11 +127,15 @@ def word(text, size, cap_top, cap_bot, stops, outline=(0, 0, 0), r=2.0, shadow=(
         a = rnd.uniform(-5, 5) * jitter
         g = g.rotate(a, resample=Image.BICUBIC, center=(g.width / 2, fs // 2 + hb[3] / 2))
         glyphs.append((g, bb, rnd.uniform(-0.8, 0.8) * jitter * S))
-    track = -0.3 * S; space = fs * 0.28
+    track = -0.3 * S; space = wspace if WORLD else fs * 0.28
+    if WORLD in ('uk', 'ru', 'ko'):
+        track = 0.4 * S
     # lay out on a wide canvas, base line at y0
     total = sum((g[0].width - 8 * S + track) if g else space for g in glyphs)
     cw = int(total + 40 * S); chh = H * S * 3
     base_y = chh // 2 - (hb[1] + hb[3]) // 2 - fs // 2   # glyph image y so H's middle sits at canvas middle
+    if WORLD:
+        base_y = chh // 2 - wgh // 2
     mask = Image.new('L', (cw, chh), 0); colmask = []
     x = 20 * S; n = len([g for g in glyphs if g])
     k = 0
@@ -97,6 +151,12 @@ def word(text, size, cap_top, cap_bot, stops, outline=(0, 0, 0), r=2.0, shadow=(
         x += im.width - 8 * S + track; k += 1
     # fill colours
     top = chh // 2 - cap // 2
+    if per_letter and len(colmask) != len(per_letter):   # letters that join: a colour a stretch of the word
+        mb = mask.getbbox(); n = min(5, len(per_letter)); per_letter = per_letter[:n]; colmask = []
+        for i in range(n):
+            strip = Image.new('L', (cw, chh), 0)
+            x0, x1 = (mb[0] + (mb[2] - mb[0]) * (i + d) // n for d in (0, 1))
+            strip.paste(mask.crop((x0, 0, x1 + 1, chh)), (x0, 0)); colmask.append(strip)
     if per_letter:
         fill = Image.new('RGBA', (cw, chh), (0, 0, 0, 0))
         for m1, st in zip(colmask, per_letter):
@@ -134,6 +194,17 @@ def word(text, size, cap_top, cap_bot, stops, outline=(0, 0, 0), r=2.0, shadow=(
     elif w4 / S > W - 2 * margin:
         if not fit: print('  %r wider than %d (%d)' % (text, W, w4 / S), file=sys.stderr)
         sx = (W - 2 * margin) * S / w4
+    if WORLD and fit:             # smaller, hardly squeezed: marks over and under the letters need the room
+        mid = capy + cap / 2
+        k = min(1.0, (H - 0.5) * S / h4)
+        sx = min(sx, k)
+        sy = min(k, sx * 1.18)
+        out = out.resize((max(1, int(w4 * sx)), max(1, int(h4 * sy))), Image.LANCZOS)
+        ty = (cap_top + cap_bot + 1) / 2 * S - mid * sy
+        ty = max(0, min(ty, H * S - out.height))
+        full = Image.new('RGBA', (W * S, H * S), (0, 0, 0, 0))
+        full.alpha_composite(out, (int((W * S - out.width) / 2), int(ty)))
+        return full.resize((W * K, H * K), Image.LANCZOS)
     # a word too long for its picture: half narrower, half smaller (squeezed only, it looked fat)
     sy = (sx + 1) / 2
     if h4 * sy / S > H:
@@ -148,6 +219,21 @@ def word(text, size, cap_top, cap_bot, stops, outline=(0, 0, 0), r=2.0, shadow=(
 def plain(lines, size, px, align='left', weight=700, glow=0, bold_glow=(0, 0, 0)):
     """White plain text (I4 pictures: intensity is the alpha), optional dark glow."""
     W, H = size
+    if WORLD:                    # its own font; every line the same size, a line's height at most the space for it
+        F = ImageFont.truetype(NUNITO, 100)
+        kw = dict(direction=DIR)
+        lh = H * S / len(lines)
+        wid = max(F.getlength(l, **kw) for l in lines)
+        tall = max(F.getbbox(l, anchor='ls', **kw)[3] - F.getbbox(l, anchor='ls', **kw)[1] for l in lines)
+        px = min(100 * (W - 4) * S / wid, 100 * (lh - 0.6 * S) / tall, px * S * 1.12)
+        F = ImageFont.truetype(NUNITO, px)
+        big = Image.new('RGBA', (W * S, H * S), (0, 0, 0, 0)); d = ImageDraw.Draw(big)
+        top = min(F.getbbox(l, anchor='ls', **kw)[1] for l in lines); bot = max(F.getbbox(l, anchor='ls', **kw)[3] for l in lines)
+        for i, l in enumerate(lines):
+            w1 = F.getlength(l, **kw)
+            x = {'left': 2 * S, 'right': W * S - w1 - 2 * S, 'center': (W * S - w1) / 2}[align]
+            d.text((x, i * lh + (lh - (bot - top)) / 2 - top), l, font=F, fill=(255, 255, 255, 255), anchor='ls', **kw)
+        return big.resize((W * K, H * K), Image.LANCZOS)
     F = ImageFont.truetype(NUNITO % weight, px * S)
     big = Image.new('RGBA', (W * S, H * S), (0, 0, 0, 0)); d = ImageDraw.Draw(big)
     lh = H * S / len(lines)
@@ -169,11 +255,14 @@ def title_letter(ch, orig_im):
     w, h = orig_im.size
     bb = orig_im.split()[3].point(lambda a: 255 if a > 128 else 0).getbbox()
     F = ImageFont.truetype(LUCKY, 60 * S)
-    gb = F.getbbox(ch)
+    kw = dict(direction=DIR) if WORLD else {}
+    gb = F.getbbox(ch, **kw)
     g = Image.new('L', (gb[2] - gb[0] + 40 * S, gb[3] - gb[1] + 40 * S), 0)
-    ImageDraw.Draw(g).text((20 * S - gb[0], 20 * S - gb[1]), ch, font=F, fill=255)
+    ImageDraw.Draw(g).text((20 * S - gb[0], 20 * S - gb[1]), ch, font=F, fill=255, **kw)
     g = g.transform(g.size, Image.AFFINE, (1, 0.18, -0.09 * g.height, 0, 1, 0), resample=Image.BICUBIC)
     g = g.crop(g.getbbox())
+    if WORLD == 'ar' and len(ch) > 1:      # the whole word: as wide as the picture
+        bb = (3, bb[1], w - 3, bb[3])
     bw, bh = (bb[2] - bb[0] - 6) * S, (bb[3] - bb[1] - 6) * S
     k = min(bw / g.width, bh / g.height)
     g = g.resize((max(1, int(g.width * k)), max(1, int(g.height * k))), Image.LANCZOS)

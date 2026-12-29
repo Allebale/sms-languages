@@ -1,0 +1,153 @@
+"""The words on the pictures in Suomi, Українська, Русский, 한국어, हिन्दी and العربية (make.py's WORDS, for PACK_LANG=fi, uk,
+ru, ko, hi or ar). The places' names are the text's own (world/text/<lang>.txt), so the pictures and the text say the
+same. Letters (SIL Open Font License, npm @fontsource): Rubik Black and Nunito (Cyrillic), Bagel Fat One and Nanum
+Gothic (Korean), Baloo 2 and Noto Sans Devanagari (Hindi), Lalezar and Cairo (Arabic); Luckiest Guy, Nunito and Fredoka
+for Suomi as for Swedish. Each family's parts are merged by fonts() into $WORLD_FONTS (default /tmp/fk/full)."""
+import glob, os, re, sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+FONTS = os.environ.get('WORLD_FONTS', '/tmp/fk')       # the families' parts: ttf/<family>/*.ttf; merged: full/
+CODES = ('fi', 'uk', 'ru', 'ko', 'hi', 'ar')
+SHAPED = ('hi', 'ar')                                   # their letters join: drawn a word (hi), a line (ar) at once
+
+# (display, plain, place names) and the letter whose height is a capital's, and how big it is beside one
+STYLE = {
+    'uk': ('rubik-900', 'nunito-800', 'rubik-800', 'Н', 1.0),
+    'ru': ('rubik-900', 'nunito-800', 'rubik-800', 'Н', 1.0),
+    'ko': ('bagel', 'nanum-800', 'bagel', '마', 1.08),
+    'hi': ('baloo2-800', 'noto-700', 'baloo2-700', 'क', 0.86),
+    'ar': ('lalezar', 'cairo-700', 'lalezar', 'ا', 0.98),
+}
+
+OWN = {
+    'fi': dict(
+        menu=dict(start='ALOITA', copy='KOPIOI', erase='POISTA', score='PISTEET', new='UUSI', options='ASETUKSET', yes='KYLLÄ',
+                  no='EI', quit='LOPETA', rumble='TÄRINÄ', sound='ÄÄNI', subtitles='TEKSTITYS', on='PÄÄLLÄ', off='POIS',
+                  total='SUMMA'),
+        press='PAINA', water='VESI', juice='MEHU', life='HENKI', time='AIKA', resume='JATKA', save='TALLENNA',
+        exit='POISTU', yes='KYLLÄ', no='EI', end='LOPPU', holiday='Rentouttavaa lomaa!',
+        guide1=['Tervetuloa Delfinosaarelle, etelän', 'merten helmeen! Täällä paistaa', 'aina aurinko, joten tule käymään!'],
+        guide2=['Kauniita lahtia, vihreitä kukkuloita,', 'viehättäviä kyliä ja paljon muuta...', 'Suunnittele lomasi: Delfino Tours!'],
+        click='KLIK!', total='SUMMA', score='PISTEET', episode='JAKSO', restart='ALOITA ALUSTA', players='Valitse pelaaja',
+        press_start='PAINA START', starglow='TÄHTILOISTON TIE', waterpark='VESIPUISTO', lancia='LANCIA FREDDA -HUIPUT'),
+    'uk': dict(
+        menu=dict(start='ПОЧАТИ', copy='КОПІЯ', erase='СТЕРТИ', score='РАХУНОК', new='НОВА', options='НАЛАШТУВАННЯ', yes='ТАК',
+                  no='НІ', quit='ВИЙТИ', rumble='ВІБРАЦІЯ', sound='ЗВУК', subtitles='СУБТИТРИ', on='УВІМК.', off='ВИМК.',
+                  total='УСЬОГО'),
+        press='ТИСНИ', water='ВОДА', juice='СІК', life='ЖИТТЯ', time='ЧАС', resume='ДАЛІ', save='ЗБЕРЕГТИ',
+        exit='ВИЙТИ З РІВНЯ', yes='ТАК', no='НІ', end='КІНЕЦЬ', holiday='Гарної вам відпустки!',
+        guide1=['Ласкаво просимо на острів Дельфіно,', 'сяйливу перлину південних морів! Тут', 'завжди сонячно, тож приїжджайте!'],
+        guide2=['Мальовничі затоки, зелені пагорби, чарівні', 'села та багато іншого чекають на вас...', 'Плануйте відпустку з «Дельфіно Турс»!'],
+        click='КЛАЦ!', total='УСЬОГО', score='РАХУНОК', episode='ЕПІЗОД', restart='СПОЧАТКУ', players='Обери гравця',
+        press_start='ТИСНИ START', starglow='ЗОРЯНИЙ ШЛЯХ', waterpark='АКВАПАРК'),
+    'ru': dict(
+        menu=dict(start='НАЧАТЬ', copy='КОПИЯ', erase='СТЕРЕТЬ', score='СЧЁТ', new='НОВАЯ', options='НАСТРОЙКИ', yes='ДА',
+                  no='НЕТ', quit='ВЫЙТИ', rumble='ВИБРАЦИЯ', sound='ЗВУК', subtitles='СУБТИТРЫ', on='ВКЛ.', off='ВЫКЛ.',
+                  total='ВСЕГО'),
+        press='НАЖМИ', water='ВОДА', juice='СОК', life='ЖИЗНЬ', time='ВРЕМЯ', resume='ПРОДОЛЖИТЬ', save='СОХРАНИТЬ',
+        exit='ВЫЙТИ С УРОВНЯ', yes='ДА', no='НЕТ', end='КОНЕЦ', holiday='Приятного вам отпуска!',
+        guide1=['Добро пожаловать на остров Дельфино,', 'сияющую жемчужину южных морей! Здесь', 'всегда солнечно, так что приезжайте!'],
+        guide2=['Живописные бухты, зелёные холмы, уютные', 'деревни и многое другое ждут вас...', 'Планируйте отпуск с «Дельфино Турс»!'],
+        click='ЩЁЛК!', total='ВСЕГО', score='СЧЁТ', episode='ЭПИЗОД', restart='ЗАНОВО', players='Выбери игрока',
+        press_start='НАЖМИ START', starglow='ЗВЁЗДНЫЙ ПУТЬ', waterpark='АКВАПАРК'),
+    'ko': dict(
+        menu=dict(start='시작', copy='복사', erase='지우기', score='점수', new='새 파일', options='설정', yes='네', no='아니요',
+                  quit='종료', rumble='진동', sound='소리', subtitles='자막', on='켬', off='끔', total='합계'),
+        press='누르세요', water='물', juice='주스', life='체력', time='시간', resume='계속하기', save='저장하기',
+        exit='스테이지 나가기', yes='네', no='아니요', end='끝', holiday='편안한 휴가 보내세요!',
+        guide1=['남쪽 바다의 반짝이는 보석,', '델피노섬에 오신 것을 환영합니다!', '언제나 햇살 가득한 곳으로 놀러 오세요!'],
+        guide2=['그림 같은 만, 완만한 언덕, 정겨운 마을...', '더 많은 즐거움이 여러분을 기다립니다.', '델피노 투어에서 휴가를 계획하세요!'],
+        click='클릭!', total='합계', score='점수', episode='에피소드', restart='다시 시작', players='플레이어를 고르세요',
+        press_start='START를 누르세요', starglow='별빛 길', waterpark='워터파크'),
+    'hi': dict(
+        menu=dict(start='शुरू', copy='कॉपी', erase='मिटाएँ', score='स्कोर', new='नया', options='विकल्प', yes='हाँ', no='नहीं',
+                  quit='बंद करें', rumble='कंपन', sound='आवाज़', subtitles='सबटाइटल', on='चालू', off='बंद', total='कुल'),
+        press='दबाएँ', water='पानी', juice='रस', life='जान', time='समय', resume='जारी रखें', save='सेव करें',
+        exit='लेवल से बाहर', yes='हाँ', no='नहीं', end='समाप्त', holiday='छुट्टियों का मज़ा लें!',
+        guide1=['दक्षिणी सागर के चमकते रत्न,', 'डेल्फ़िनो द्वीप में आपका स्वागत है!', 'यहाँ हमेशा धूप रहती है, ज़रूर आइए!'],
+        guide2=['सुंदर खाड़ियाँ, हरी पहाड़ियाँ, प्यारे गाँव', 'और बहुत कुछ आपका इंतज़ार कर रहा है...', 'डेल्फ़िनो टूर्स के साथ छुट्टी की योजना बनाएँ!'],
+        click='क्लिक!', total='कुल', score='स्कोर', episode='एपिसोड', restart='फिर से शुरू', players='खिलाड़ी चुनें',
+        press_start='START दबाएँ', starglow='सितारों की राह', waterpark='वॉटर पार्क'),
+    'ar': dict(
+        menu=dict(start='ابدأ', copy='نسخ', erase='محو', score='النقاط', new='جديد', options='الإعدادات', yes='نعم', no='لا',
+                  quit='خروج', rumble='الاهتزاز', sound='الصوت', subtitles='الترجمة', on='تشغيل', off='إيقاف', total='المجموع'),
+        press='اضغط', water='ماء', juice='عصير', life='حياة', time='الوقت', resume='متابعة', save='حفظ',
+        exit='الخروج من المرحلة', yes='نعم', no='لا', end='النهاية', holiday='نتمنى لك عطلة مريحة!',
+        guide1=['أهلاً بكم في جزيرة دلفينو، جوهرة', 'البحار الجنوبية المتلألئة! الشمس', 'مشرقة هنا دائماً، فتعالوا لزيارتنا!'],
+        guide2=['خلجان خلابة وتلال خضراء وقرى جميلة', 'والمزيد بانتظاركم... خططوا لعطلتكم', 'مع دلفينو تورز اليوم!'],
+        click='انقر!', total='المجموع', score='النقاط', episode='الحلقة', restart='إعادة البدء', players='اختر اللاعب',
+        press_start='اضغط START', starglow='طريق النجوم', waterpark='الحديقة المائية'),
+}
+# the lines of world/text with the places' names: capitals 156-165, plain 302-311, Super Mario Eclipse's 1738-1752
+PLACE = ['airport', 'dolpictown', 'bianco', 'ricco', 'mamma', 'pinna', 'sirena', 'monte', 'mare', 'corona']
+ECL = dict(erto=1738, lighthouse=1739, warship=1740, lacrima=1741, monte_pit=1742, mario_d=1744, lancia=1745, yoshi_v=1747,
+           lily=1749, peach_b=1750, spettro=1751)
+
+
+def words(code):
+    w = dict(OWN[code])
+    text = {}
+    for line in open(os.path.join(HERE, 'world', 'text', code + '.txt'), encoding='utf-8'):
+        n, _, t = line.rstrip('\n').partition('|')
+        if n.isdigit():
+            text[int(n)] = t
+    caps = {k: text[156 + i] for i, k in enumerate(PLACE)}
+    w['airport'] = caps.pop('airport')
+    w['stages'] = caps
+    w['places'] = [text[302 + i] for i in range(10)]
+    if ' ' in w['places'][9]:
+        w['places'][9] = '\n'.join(w['places'][9].split(' ', 1))      # (two lines, as the English one)
+    w['ecl'] = {k: text[n] for k, n in ECL.items()}
+    for k in ('starglow', 'waterpark', 'lancia'):
+        if k in w:
+            w['ecl'][k] = w.pop(k)
+    return w
+
+
+def fonts():
+    """Each family's parts merged into one font: full/<name>.ttf."""
+    from fontTools.merge import Merger
+    from fontTools.ttLib import TTFont
+    from fontTools import subset
+    os.makedirs(os.path.join(FONTS, 'full'), exist_ok=True)
+    part = lambda *p: [os.path.join(FONTS, 'ttf', x) for x in p]
+    # Korean comes in 120 slices: the ones with the letters used
+    used = {c for v in OWN['ko'].values() for c in repr(v)} | set(open(os.path.join(HERE, 'world', 'text', 'ko.txt'), encoding='utf-8').read()[:0])
+    used |= {c for v in words('ko').values() for c in repr(v)}
+    def slices(fam, pat='*'):
+        out = []
+        for f in sorted(glob.glob(os.path.join(FONTS, 'ttf', fam, pat + '.ttf'))):
+            if any(ord(c) in TTFont(f).getBestCmap() for c in used if ord(c) > 0x20):
+                out.append(f)
+        return out
+    for name, files in {
+        'rubik-900': part('rubik/rubik-cyrillic-900-normal.ttf', 'rubik/rubik-latin-900-normal.ttf'),
+        'rubik-800': part('rubik/rubik-cyrillic-800-normal.ttf', 'rubik/rubik-latin-800-normal.ttf'),
+        'nunito-800': part('nunito/nunito-cyrillic-800-normal.ttf', 'nunito/nunito-latin-800-normal.ttf'),
+        'bagel': slices('bagel-fat-one'), 'nanum-800': slices('nanum-gothic'),
+        'baloo2-800': part('baloo-2/baloo-2-devanagari-800-normal.ttf', 'baloo-2/baloo-2-latin-800-normal.ttf'),
+        'baloo2-700': part('baloo-2/baloo-2-devanagari-700-normal.ttf', 'baloo-2/baloo-2-latin-700-normal.ttf'),
+        'noto-700': part('noto-sans-devanagari/noto-sans-devanagari-devanagari-700-normal.ttf', 'noto-sans-devanagari/noto-sans-devanagari-latin-700-normal.ttf'),
+        'lalezar': part('lalezar/lalezar-arabic-400-normal.ttf', 'lalezar/lalezar-latin-400-normal.ttf'),
+        'cairo-700': part('cairo/cairo-arabic-700-normal.ttf', 'cairo/cairo-latin-700-normal.ttf'),
+    }.items():
+        m = Merger().merge(files) if len(files) > 1 else TTFont(files[0])
+        m.save(os.path.join(FONTS, 'full', name + '.ttf'))
+        print(name, len(files), 'parts,', len(m.getBestCmap()), 'letters')
+
+
+def path(name):
+    return os.path.join(FONTS, 'full', name + '.ttf')
+
+
+def missing(code):
+    """Letters of the words that its fonts lack."""
+    from fontTools.ttLib import TTFont
+    text = re.sub(r"\\n|[{}\[\]'\",:]", '', ' '.join(repr(v) for v in words(code).values()))
+    return {n: ''.join(sorted({c for c in text if ord(c) > 0x7f and ord(c) not in TTFont(path(n)).getBestCmap()})) for n in STYLE[code][:3]}
+
+
+if __name__ == '__main__':
+    fonts()
+    for c in STYLE:
+        print(c, missing(c))

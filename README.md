@@ -2,8 +2,7 @@
 
 The translations the SMS Launcher builds from the player's own disc: Super Mario Sunshine in Svenska,
 Dansk and Norsk (bokmål), and Super Mario Eclipse in those and in Français, Deutsch, Español, Italiano,
-Polski and Português (Brasil). Both games' text also in Suomi, Українська, Русский, 한국어, हिन्दी and العربية (their
-menu pictures in English).
+Polski and Português (Brasil). Both games also in Suomi, Українська, Русский, 한국어, हिन्दी and العربية, with their pictures.
 
 Each folder is one pack, named as the game plays it (`<code>` for Sunshine, `<code>-eclipse` for Eclipse):
 `text.po` (the lines, in the game's places), `pictures/` (pictures drawn in the language, with an HD version
@@ -42,6 +41,7 @@ pal_eclipse.py, render.py, tex.py), the HD Polish fonts (hd_polish_font.py), and
 eclipse-languages/). See tools/README.md.
 
 Letters: Balsamiq Sans, Jua, Baloo 2 and Baloo Bhaijaan 2 (SIL Open Font License).
-Fonts used for the pictures: Luckiest Guy, Nunito and Fredoka (SIL Open Font License).
+Fonts used for the pictures: Luckiest Guy, Nunito and Fredoka, and in tools/world_pictures.py Rubik, Bagel Fat One, Nanum
+Gothic, Baloo 2, Noto Sans Devanagari, Lalezar and Cairo (SIL Open Font License). The words on them are there too.
 The Polish HD fonts are made from the Super Mario Eclipse HiRes Texture Pack's fonts
 (https://github.com/iZePlayzYT/SuperMarioEclipse-TexturePacks).
