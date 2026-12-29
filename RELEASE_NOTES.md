@@ -1,3 +1,6 @@
+## 1.5.2
+- 简体中文: a new Simplified Chinese translation of Super Mario Sunshine and Super Mario Eclipse, with its own menu pictures, HD pictures and HD letters.
+
 ## 1.5.1
 - 日本語: fixed ー and a few other letters being drawn as the Y button in Super Mario Sunshine.
 - Super Mario Sunshine's translations with letters of their own now get their HD letters, as Super Mario Eclipse's do.
