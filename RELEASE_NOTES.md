@@ -1,3 +1,6 @@
+## 1.5.0
+- 日本語: a new Japanese translation of Super Mario Sunshine and Super Mario Eclipse, with its own menu pictures and HD letters.
+
 ## 1.4.0
 - Українська, Русский, 한국어, हिन्दी and العربية have HD letters: with HD textures on, all text is as sharp as in the other languages.
 

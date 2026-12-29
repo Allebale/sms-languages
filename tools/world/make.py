@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Suomi, Українська, Русский, 한국어, हिन्दी and العربية: text/<lang>.txt (one line a message of source.txt: its
+"""Suomi, Українська, Русский, 한국어, 日本語, हिन्दी and العربية: text/<lang>.txt (one line a message of source.txt: its
 number|the translation, ⏎⏎ between paragraphs) into <lang>/ and <lang>-eclipse/: text.po (its lines fitted to the
 game's boxes by the letters' own widths) and, for the languages whose letters the game's fonts lack, their letters
 (translation-kit/letters.py), drawn from the free fonts in fonts/ (OFL).
@@ -24,6 +24,7 @@ LANGS = {
     'ru': dict(font='cyrillic-balsamiq', std=(18.5, 18.0), sub=(24.5, 26.4)),
     'ar': dict(font='arabic-baloo-bhaijaan2', std=(17.0, 14.5), sub=(23.0, 20.5)),
     'ko': dict(font='korean-jua', std=(17.5, 16.6), sub=(24.0, 23.6), two_byte=True),
+    'ja': dict(font='japanese-mplus-rounded-1c', std=(17.5, 16.3), sub=(24.0, 23.4), two_byte=True),
     'hi': dict(font='devanagari-baloo2', std=(15.0, 15.2), sub=(21.0, 21.5), two_byte=True),
 }
 SCALE = 6
@@ -46,6 +47,9 @@ def letters_in(lang, text):
     return list(text)
 
 
+TRIMMED = '、。，．・：！？…「」『』（）〜'          # Japanese marks: as wide as their ink, not a whole letter
+
+
 def drawn(lang, unit):
     """(text, direction) that draws a piece."""
     if lang != 'ar':
@@ -63,11 +67,17 @@ def cell_of(lang, unit, face, base, cw, ch, outlined, S=SCALE, kern=None, big_vi
     kerning the game's own has."""
     text, direction = drawn(lang, unit)
     adv = face.getlength(text, direction=direction) / S
-    given = kern
+    given, moved = kern, 0
+    if lang == 'ja' and unit in TRIMMED:
+        ink = face.getbbox(text, anchor='ls')
+        moved = 1.0 - ink[0] / S
+        adv = (ink[2] - ink[0]) / S + 2.0
+    elif lang == 'ja' and unit == '\u3000':
+        adv /= 2
     pad = 4 if outlined else 2
     big = Image.new('L', ((cw + 12) * S, (ch + 20) * S), 0)
     top = 10
-    ImageDraw.Draw(big).text(((pad + 2) * S, round((top + base) * S)), text, font=face, fill=255, anchor='ls', direction=direction)
+    ImageDraw.Draw(big).text((round((pad + 2 + moved) * S), round((top + base) * S)), text, font=face, fill=255, anchor='ls', direction=direction)
     bb = big.getbbox()
     if not bb:
         return Image.new('L', (cw * S, ch * S)) if big_view else (0, max(1, round(adv)), Image.new('L', (cw, ch)), Image.new('L', (cw, ch)))
@@ -161,6 +171,7 @@ class Fit:
     def __init__(self, lang, us, widths):
         self.lang, self.us, self.w = lang, us, widths
         self.cache = {}
+        self.tight = False
 
     def width(self, s, key='std'):
         got = self.cache.get((key, s))
@@ -177,7 +188,67 @@ class Fit:
             self.cache[(key, s)] = got
         return got
 
+    def join(self, a, b):
+        """Two pieces of a line put together: with a space, but not between Japanese letters."""
+        if not a or not b:
+            return a + b
+        x, y = TAG.sub('', a)[-1:], TAG.sub('', b)[:1]
+        return a + ('' if self.lang == 'ja' and not (x.isascii() and y.isascii() and x and y) else ' ') + b
+
+    def wrap_ja(self, text, limit, key):
+        """Japanese has no spaces: broken between phrases (budoux); between letters if a phrase is too long for a line, or
+        everywhere when tight. Never before a small letter or closing mark, after an opening one, or in a Latin word."""
+        places, plain = [], ''                       # each letter: what is before it that draws nothing, and itself
+        lead = ''
+        for p in TAG.split(text):
+            if p.startswith('{') and p[1:-1] not in ICONS and not p.startswith('{value'):
+                lead += p
+            elif p.startswith('{'):
+                places.append((lead, p)); plain += 'A'; lead = ''
+            else:
+                for c in p:
+                    places.append((lead, c)); plain += c; lead = ''
+        if not places:
+            return [text]
+        loose, k = set(), 0
+        for w in japanese_phrases(plain):
+            k += len(w)
+            loose.add(k)
+        def may(i):
+            a, b = plain[i - 1], plain[i]
+            if a == ' ' or b == ' ':
+                return True
+            return not (b in NOT_FIRST or a in NOT_LAST or (a.isascii() and b.isascii()) or (a == b == '…'))
+        ends = [i for i in range(1, len(plain)) if may(i)]
+        phrase = [i for i in ends if i in loose or plain[i - 1] in '。！？…、 \u3000']
+        # a tag that closes stays with what is before it
+        def cut(a, b):
+            s = ''.join(l + c for l, c in places[a:b])
+            m = re.match(r'(?:\{(?:color|speed):0\})+', s) if a else None
+            return (m.group(0) if m else ''), s[m.end() if m else 0:]
+        lines, at = [], 0
+        while at < len(places):
+            best = None
+            for kind in ((ends,) if self.tight else (phrase, ends)):
+                for i in [e for e in kind if e > at] + [len(places)]:
+                    if self.width(cut(at, i)[1].strip(' \u3000'), key) <= limit:
+                        best = i
+                    else:
+                        break
+                if best:
+                    break
+            best = best or min([e for e in ends if e > at] + [len(places)])
+            closing, s = cut(at, best)
+            if closing and lines:
+                lines[-1] += closing
+            lines.append(s.strip(' \u3000'))
+            at = best
+        lines[-1] += lead
+        return lines
+
     def wrap(self, text, limit, key='std'):
+        if self.lang == 'ja':
+            return self.wrap_ja(text, limit, key)
         lines, cur = [], ''
         for w in text.split(' '):
             if not w:
@@ -193,9 +264,11 @@ class Fit:
     def pages(self, par, limit, page=3):
         """Lines of 3 a page, a sentence kept on one page when it fits."""
         parts = [s.strip() for s in re.findall(r'.+?(?:[.!?؟।]+(?:\{[^}]*\})*["\')]*(?:\{[^}]*\})*(?=\s|$)|$)', par) if s.strip()]
+        if self.lang == 'ja':
+            parts = [s.strip() for s in re.findall(r'.+?(?:[。！？!?…]+(?:\{[^}]*\})*[」』）]*(?:\{(?:color|speed):0\})*|$)', par) if s.strip()]
         lines, cur = [], ''
         for s in parts:
-            both = cur + ' ' + s if cur else s
+            both = self.join(cur, s)
             if len(self.wrap(both, limit)) <= page:
                 cur = both
                 continue
@@ -205,8 +278,23 @@ class Fit:
             w = self.wrap(s, limit)
             full = len(w) - (len(w) % page or page)
             lines += w[:full]
-            cur = ' '.join(w[full:])
+            cur = ''
+            for x in w[full:]:
+                cur = self.join(cur, x)
         return lines + (self.wrap(cur, limit) if cur else [])
+
+
+NOT_FIRST = set('、。，．・：；！？…ー〜」』）々ぁぃぅぇぉっゃゅょゎァィゥェォッャュョヮヵヶ,.!?)')
+NOT_LAST = set('「『（(')
+_phrases = None
+
+
+def japanese_phrases(text):
+    global _phrases
+    if _phrases is None:
+        import budoux
+        _phrases = budoux.load_default_japanese_parser()
+    return _phrases.parse(text)
 
 
 _shaper = None
@@ -331,19 +419,23 @@ def fitted(en, t, refs, fit, problems, i):
                 got += [''] * (-len(got) % 3)
             lines += got
     elif kind in ('info', 'name') or (n == 1 and kind in ('guide', 'save', 'load')):
-        lines = [' '.join(pars) + choice]
+        lines = [(' ' if fit.lang != 'ja' else '').join(pars) + choice]
         lim = {'info': 1 << 30, 'name': 391}.get(kind, 392)
         if any('stagename' in f for f, _ in refs):
             lim = 274
         if fit.width(lines[0]) > lim:
             problems.append((i, kind, fit.width(lines[0]), lim, lines[0]))
     else:
-        lines = []
-        for k, p in enumerate(pars):
-            lines += ([''] if k else []) + fit.wrap(p, LIMIT[kind], key)
+        most = {'balloon': 6, 'subtitle': max(n, 2)}.get(kind, max(n, 5))
+        for fit.tight in (False, True):
+            lines = []
+            for k, p in enumerate(pars):
+                lines += ([''] if k else []) + fit.wrap(p, LIMIT[kind], key)
+            if len(lines) <= most:
+                break
+        fit.tight = False
         if choice:
             lines[0] += choice
-        most = {'balloon': 6, 'subtitle': max(n, 2)}.get(kind, max(n, 5))
         if len(lines) > most or any(fit.width(l, key) > LIMIT[kind] for l in lines):
             problems.append((i, kind, len(lines), most, '⏎'.join(lines)))
     s = '\n'.join(lines)
