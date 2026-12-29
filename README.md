@@ -18,6 +18,9 @@ install-language.py downloads the builder's zip from the same release (its MD5 p
 `src/language-packs.json`, as `builder`), and its `build()` downloads the pack's zip, checks it, and builds it
 from the disc into the game's mods/languages/<code>.
 
+Their `textures/` hold the HD pictures of those letters (`tools/world/hd_letters.py`): make them again whenever `letters.json` or a
+`.letters` file changes, as each is named after the font sheet the build makes.
+
 ## Releasing
 
 1. Change the folders, raise `VERSION`, add a line to `RELEASE_NOTES.md`.

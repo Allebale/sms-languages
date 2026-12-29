@@ -58,18 +58,19 @@ def drawn(lang, unit):
     return {'isolated': base, 'initial': base + ZWJ, 'medial': ZWJ + base + ZWJ, 'final': ZWJ + base}[m.group(1)], 'rtl'
 
 
-def cell_of(lang, unit, face, base, cw, ch, outlined):
-    """(kerning, width, I, A) of a piece's picture."""
-    S = SCALE
+def cell_of(lang, unit, face, base, cw, ch, outlined, S=SCALE, kern=None, big_view=False):
+    """(kerning, width, I, A) of a piece's picture; big_view: its light alone, S times as big (hd_letters.py), at the
+    kerning the game's own has."""
     text, direction = drawn(lang, unit)
     adv = face.getlength(text, direction=direction) / S
+    given = kern
     pad = 4 if outlined else 2
     big = Image.new('L', ((cw + 12) * S, (ch + 20) * S), 0)
     top = 10
     ImageDraw.Draw(big).text(((pad + 2) * S, round((top + base) * S)), text, font=face, fill=255, anchor='ls', direction=direction)
     bb = big.getbbox()
     if not bb:
-        return 0, max(1, round(adv)), Image.new('L', (cw, ch)), Image.new('L', (cw, ch))
+        return Image.new('L', (cw * S, ch * S)) if big_view else (0, max(1, round(adv)), Image.new('L', (cw, ch)), Image.new('L', (cw, ch)))
     edge = 2.6 if outlined else 0.4                  # room for the outline
     # too tall for the cell: moved, then what is under the line or over the letters pressed together
     y0, y1 = bb[1] / S - top, bb[3] / S - top
@@ -87,7 +88,7 @@ def cell_of(lang, unit, face, base, cw, ch, outlined):
         bb = big.getbbox()
     # the origin's place in the cell: as far left as the ink (and its outline) allows
     left = bb[0] / S - (pad + 2)
-    kern = max(0, -int(left // 1) + (3 if outlined else 1))
+    kern = max(0, -int(left // 1) + (3 if outlined else 1)) if given is None else given
     width = max(1, round(adv))
     wide = bb[2] / S - (pad + 2) + kern + (2.5 if outlined else 0.3)
     if wide > cw:                                    # too wide: pressed together
@@ -102,6 +103,8 @@ def cell_of(lang, unit, face, base, cw, ch, outlined):
         width = max(1, round(adv * k))
     x0 = (pad + 2 - kern) * S
     view = big.crop((x0, top * S, x0 + cw * S, (top + ch) * S))
+    if big_view:
+        return view
     small = lambda im: im.resize((cw, ch), Image.BOX)
     I = small(view)
     if not outlined:

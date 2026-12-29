@@ -1,3 +1,6 @@
+## 1.4.0
+- Українська, Русский, 한국어, हिन्दी and العربية have HD letters: with HD textures on, all text is as sharp as in the other languages.
+
 ## 1.3.0
 - Suomi, Українська, Русский, 한국어, हिन्दी and العربية have their pictures too: the menus, HUD, pause menu, guide, level names and episode select, for Super Mario Sunshine and Super Mario Eclipse, with an HD version of each.
 
