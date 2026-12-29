@@ -296,6 +296,17 @@ def hd_picture(pack, svtx_path, bti, old=None, hd_packs=()):
     png_write(dest, W, H, bytes(out))
 
 
+def put_hd_letters(folder, pack):
+    """HD pictures made for the translation (the fonts with its letters: textures/, named for the textures
+    the build makes), into the pack's textures/ for the HD texture pack to find."""
+    hd_dir = os.path.join(folder, 'textures')
+    if os.path.isdir(hd_dir):
+        for n in sorted(os.listdir(hd_dir)):
+            if n.endswith('.png'):
+                os.makedirs(os.path.join(pack, 'textures'), exist_ok=True)
+                shutil.copyfile(os.path.join(hd_dir, n), os.path.join(pack, 'textures', n))
+
+
 # archives the game unpacks into a fixed buffer (make_language_packs.py)
 BUFFER = {'/data/game_6.szs': 0x64000, '/data/guide.szs': 0x64000}
 
@@ -529,14 +540,7 @@ def build_disc_text(code, folder, disc, out, sunshine=None):
                 font = slots.font(T.Font(archive(arc).get(member)), which)
                 archive(arc).put(member, font)
                 changed.setdefault(arc, {})[member] = font
-    # HD pictures made for the translation (the fonts with its letters: textures/, named for the textures
-    # the build makes), into the pack's textures/ for the HD texture pack to find
-    hd_dir = os.path.join(folder, 'textures')
-    if os.path.isdir(hd_dir):
-        for n in sorted(os.listdir(hd_dir)):
-            if n.endswith('.png'):
-                os.makedirs(os.path.join(out, code, 'textures'), exist_ok=True)
-                shutil.copyfile(os.path.join(hd_dir, n), os.path.join(out, code, 'textures', n))
+    put_hd_letters(folder, os.path.join(out, code))
     pics = 0
     for rel in shared['pictures']:
         arc, _, member = rel.partition('.szs/')
@@ -682,6 +686,8 @@ def build(code, name, folder, md5, disc, sunshine_url=None, sunshine_md5=None):
         if not os.path.isdir(os.path.join(tmp, code, 'files')):
             sys.exit('error: the translation built no files')
         n = 0 if disc_places(folder) else put_pictures(disc, folder, os.path.join(tmp, code))
+        if not disc_places(folder):     # (build_disc_text puts them in itself)
+            put_hd_letters(folder, os.path.join(tmp, code))
         if n:
             print('%d pictures in %s' % (n, name), flush=True)
         with open(os.path.join(tmp, code, '.release'), 'w', encoding='utf-8') as f:

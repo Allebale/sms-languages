@@ -128,7 +128,8 @@ def make_letters(lang, units, out):
     L = LANGS[lang]
     two = L.get('two_byte', False)
     if two:
-        free = (hi << 8 | lo for hi in range(0x81, 0xA0) for lo in range(0x80, 0xFD))
+        # (none ending in 0xA5: the game draws the Y button for it)
+        free = (hi << 8 | lo for hi in range(0x81, 0xA0) for lo in range(0x80, 0xFD) if lo != 0xA5)
     else:
         free = iter([c for c in range(0x80, 0x100) if c != 0xA5])   # (0xA5: the Y button)
     allu = sorted(set(units['std']) | set(units['sub']))

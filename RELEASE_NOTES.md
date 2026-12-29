@@ -1,3 +1,7 @@
+## 1.5.1
+- 日本語: fixed ー and a few other letters being drawn as the Y button in Super Mario Sunshine.
+- Super Mario Sunshine's translations with letters of their own now get their HD letters, as Super Mario Eclipse's do.
+
 ## 1.5.0
 - 日本語: a new Japanese translation of Super Mario Sunshine and Super Mario Eclipse, with its own menu pictures and HD letters.
 
