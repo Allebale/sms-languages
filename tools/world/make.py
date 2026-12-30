@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Suomi, Íslenska, Bahasa Indonesia, Türkçe, Українська, Русский, 한국어, 日本語, 简体中文, हिन्दी, العربية and فارسی: text/<lang>.txt (one line a message of source.txt: its
+"""Suomi, Íslenska, Bahasa Indonesia, Türkçe, Українська, Русский, 한국어, 日本語, 简体中文, हिन्दी, العربية, فارسی and Ελληνικά: text/<lang>.txt (one line a message of source.txt: its
 number|the translation, ⏎⏎ between paragraphs) into <lang>/ and <lang>-eclipse/: text.po (its lines fitted to the
 game's boxes by the letters' own widths) and, for the languages whose letters the game's fonts lack, their letters
 (translation-kit/letters.py), drawn from the free fonts in fonts/ (OFL).
@@ -27,6 +27,7 @@ LANGS = {
     'ja': dict(font='japanese-mplus-rounded-1c', std=(17.5, 16.3), sub=(24.0, 23.4), two_byte=True),
     'zh': dict(font='chinese-noto-sans-sc', std=(16.9, 16.1), sub=(23.4, 23.0), two_byte=True),
     'hi': dict(font='devanagari-baloo2', std=(15.0, 15.2), sub=(21.0, 21.5), two_byte=True),
+    'el': dict(font='greek-mplus-rounded-1c', std=(17.6, 17.6), sub=(23.6, 25.8)),
     'is': None,
     'id': None,
     'fa': dict(font='arabic-baloo-bhaijaan2', std=(17.0, 14.5), sub=(23.0, 20.5)),

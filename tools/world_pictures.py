@@ -1,19 +1,20 @@
-"""The words on the pictures in Suomi, Íslenska, Bahasa Indonesia, Türkçe, فارسی, Українська, Русский, 한국어, 日本語, 简体中文, हिन्दी and العربية (make.py's WORDS, for PACK_LANG=fi, is, id, tr, fa,
-uk, ru, ko, ja, zh, hi or ar). The places' names are the text's own (world/text/<lang>.txt), so the pictures and the text say the
+"""The words on the pictures in Suomi, Íslenska, Bahasa Indonesia, Türkçe, فارسی, Українська, Русский, 한국어, 日本語, 简体中文, हिन्दी, العربية and Ελληνικά (make.py's WORDS, for PACK_LANG=fi, is, id, tr, fa,
+uk, ru, ko, ja, zh, hi, ar or el). The places' names are the text's own (world/text/<lang>.txt), so the pictures and the text say the
 same. Letters (SIL Open Font License, npm @fontsource): Rubik Black and Nunito (Cyrillic), Bagel Fat One and Nanum
-Gothic (Korean), Mochiy Pop One and M PLUS Rounded 1c (Japanese), ZCOOL KuaiLe and Noto Sans SC (Chinese), Baloo 2 and Noto Sans Devanagari (Hindi), Lalezar and Cairo (Arabic and Persian); Luckiest Guy, Nunito and Fredoka
+Gothic (Korean), Mochiy Pop One and M PLUS Rounded 1c (Japanese), ZCOOL KuaiLe and Noto Sans SC (Chinese), Baloo 2 and Noto Sans Devanagari (Hindi), Lalezar and Cairo (Arabic and Persian), M PLUS Rounded 1c (Greek); Luckiest Guy, Nunito and Fredoka
 for Suomi, Íslenska, Bahasa Indonesia and Türkçe as for Swedish. Each family's parts are merged by fonts() into $WORLD_FONTS (default /tmp/fk/full)."""
 import glob, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FONTS = os.environ.get('WORLD_FONTS', '/tmp/fk')       # the families' parts: ttf/<family>/*.ttf; merged: full/
-CODES = ('fi', 'uk', 'ru', 'ko', 'ja', 'zh', 'hi', 'ar', 'is', 'id', 'tr', 'fa')
+CODES = ('fi', 'uk', 'ru', 'ko', 'ja', 'zh', 'hi', 'ar', 'is', 'id', 'tr', 'fa', 'el')
 SHAPED = ('hi', 'ar', 'fa')                                 # their letters join: drawn a word (hi), a line (ar) at once
 
 # (display, plain, place names) and the letter whose height is a capital's, and how big it is beside one
 STYLE = {
     'uk': ('rubik-900', 'nunito-800', 'rubik-800', 'Н', 1.0),
     'ru': ('rubik-900', 'nunito-800', 'rubik-800', 'Н', 1.0),
+    'el': ('mplus-el-900', 'mplus-el-800', 'mplus-el-900', 'Η', 1.04),
     'ko': ('bagel', 'nanum-800', 'bagel', '마', 1.08),
     'ja': ('mochiy', 'mplus-800', 'mochiy', '日', 1.06),
     'zh': ('kuaile', 'noto-sc-700', 'kuaile', '日', 1.12),
@@ -137,6 +138,16 @@ OWN = {
         guide2=['خلیج‌های زیبا، تپه‌های سبز، دهکده‌های دلنشین', 'و خیلی چیزهای دیگر منتظر شماست...', 'تعطیلاتتان را با دلفینو تورز بچینید!'],
         click='کلیک!', total='مجموع', score='امتیاز', episode='قسمت', restart='شروع دوباره', players='انتخاب بازیکن',
         press_start='START را بزنید', starglow='راه نور ستاره', waterpark='پارک آبی'),
+    'el': dict(
+        menu=dict(start='ΕΝΑΡΞΗ', copy='ΑΝΤΙΓΡΑΦΗ', erase='ΔΙΑΓΡΑΦΗ', score='ΣΚΟΡ', new='ΝΕΟ', options='ΕΠΙΛΟΓΕΣ', yes='ΝΑΙ',
+                  no='ΟΧΙ', quit='ΕΞΟΔΟΣ', rumble='ΔΟΝΗΣΗ', sound='ΗΧΟΣ', subtitles='ΥΠΟΤΙΤΛΟΙ', on='ΝΑΙ', off='ΟΧΙ',
+                  total='ΣΥΝΟΛΟ'),
+        press='ΠΑΤΑ', water='ΝΕΡΟ', juice='ΧΥΜΟΣ', life='ΖΩΗ', time='ΧΡΟΝΟΣ', resume='ΣΥΝΕΧΕΙΑ', save='ΑΠΟΘΗΚΕΥΣΗ',
+        exit='ΕΞΟΔΟΣ ΠΙΣΤΑΣ', yes='ΝΑΙ', no='ΟΧΙ', end='ΤΕΛΟΣ', holiday='Καλές και ξεκούραστες διακοπές!',
+        guide1=['Καλώς ήρθατε στο Νησί Ντελφίνο, το', 'πετράδι των νότιων θαλασσών! Εδώ έχει', 'πάντα ήλιο, ελάτε να μας δείτε!'],
+        guide2=['Γραφικοί κόλποι, καταπράσινοι λόφοι, όμορφα', 'χωριά και άλλα πολλά σάς περιμένουν...', 'Κλείστε διακοπές με την Delfino Tours!'],
+        click='ΚΛΙΚ!', total='ΣΥΝΟΛΟ', score='ΣΚΟΡ', episode='ΕΠΕΙΣΟΔΙΟ', restart='ΑΠΟ ΤΗΝ ΑΡΧΗ', players='Διάλεξε παίκτη',
+        press_start='ΠΑΤΑ START', starglow='ΑΣΤΕΡΟΔΡΟΜΟΣ', waterpark='ΥΔΑΤΙΝΟ ΠΑΡΚΟ'),
 }
 # the lines of world/text with the places' names: capitals 156-165, plain 302-311, Super Mario Eclipse's 1738-1752
 PLACE = ['airport', 'dolpictown', 'bianco', 'ricco', 'mamma', 'pinna', 'sirena', 'monte', 'mare', 'corona']
@@ -187,6 +198,8 @@ def fonts():
         'rubik-900': part('rubik/rubik-cyrillic-900-normal.ttf', 'rubik/rubik-latin-900-normal.ttf'),
         'rubik-800': part('rubik/rubik-cyrillic-800-normal.ttf', 'rubik/rubik-latin-800-normal.ttf'),
         'nunito-800': part('nunito/nunito-cyrillic-800-normal.ttf', 'nunito/nunito-latin-800-normal.ttf'),
+        'mplus-el-900': part('mplus/m-plus-rounded-1c-latin-900-normal.ttf', 'mplus/m-plus-rounded-1c-greek-900-normal.ttf'),
+        'mplus-el-800': part('mplus/m-plus-rounded-1c-latin-800-normal.ttf', 'mplus/m-plus-rounded-1c-greek-800-normal.ttf'),
         'bagel': slices('bagel-fat-one'), 'nanum-800': slices('nanum-gothic'),
         'mochiy': slices('mochiy-pop-one'), 'mplus-800': [os.path.join(HERE, 'world', 'fonts', 'japanese-mplus-rounded-1c.ttf')],
         'kuaile': slices('zcool-kuaile'), 'noto-sc-700': [os.path.join(HERE, 'world', 'fonts', 'chinese-noto-sans-sc.ttf')],

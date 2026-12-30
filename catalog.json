@@ -25,6 +25,14 @@
       "file": "sms-language-build-de-eclipse-1.6.0.zip",
       "md5": "85deb32d5bdb566d7742412c9cb34eae"
     },
+    "el": {
+      "file": "sms-language-build-el-1.6.0.zip",
+      "md5": "34b0054e18b57cd39ea7aa5541f9ff80"
+    },
+    "el-eclipse": {
+      "file": "sms-language-build-el-eclipse-1.6.0.zip",
+      "md5": "b98b30671ff77b97757f7cc306eeef0f"
+    },
     "es-eclipse": {
       "file": "sms-language-build-es-eclipse-1.6.0.zip",
       "md5": "79bb4c3a973275f810ea05de19555940"
