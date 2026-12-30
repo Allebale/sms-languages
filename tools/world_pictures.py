@@ -1,13 +1,13 @@
-"""The words on the pictures in Suomi, Íslenska, Bahasa Indonesia, Türkçe, فارسی, Українська, Русский, 한국어, 日本語, 简体中文, हिन्दी, العربية and Ελληνικά (make.py's WORDS, for PACK_LANG=fi, is, id, tr, fa,
-uk, ru, ko, ja, zh, hi, ar or el). The places' names are the text's own (world/text/<lang>.txt), so the pictures and the text say the
+"""The words on the pictures in Suomi, Íslenska, Bahasa Indonesia, Türkçe, فارسی, Українська, Русский, 한국어, 日本語, 简体中文, हिन्दी, العربية, Ελληνικά, Tiếng Việt, ไทย and Čeština (make.py's WORDS, for PACK_LANG=fi, is, id, tr, fa,
+uk, ru, ko, ja, zh, hi, ar, el, vi, th or cs). The places' names are the text's own (world/text/<lang>.txt), so the pictures and the text say the
 same. Letters (SIL Open Font License, npm @fontsource): Rubik Black and Nunito (Cyrillic), Bagel Fat One and Nanum
-Gothic (Korean), Mochiy Pop One and M PLUS Rounded 1c (Japanese), ZCOOL KuaiLe and Noto Sans SC (Chinese), Baloo 2 and Noto Sans Devanagari (Hindi), Lalezar and Cairo (Arabic and Persian), M PLUS Rounded 1c (Greek); Luckiest Guy, Nunito and Fredoka
-for Suomi, Íslenska, Bahasa Indonesia and Türkçe as for Swedish. Each family's parts are merged by fonts() into $WORLD_FONTS (default /tmp/fk/full)."""
+Gothic (Korean), Mochiy Pop One and M PLUS Rounded 1c (Japanese), ZCOOL KuaiLe and Noto Sans SC (Chinese), Baloo 2 and Noto Sans Devanagari (Hindi), Lalezar and Cairo (Arabic and Persian), M PLUS Rounded 1c (Greek), Grandstander and Nunito (Vietnamese), Mitr (Thai); Luckiest Guy, Nunito and Fredoka
+for Suomi, Íslenska, Bahasa Indonesia, Türkçe and Čeština as for Swedish. Each family's parts are merged by fonts() into $WORLD_FONTS (default /tmp/fk/full)."""
 import glob, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FONTS = os.environ.get('WORLD_FONTS', '/tmp/fk')       # the families' parts: ttf/<family>/*.ttf; merged: full/
-CODES = ('fi', 'uk', 'ru', 'ko', 'ja', 'zh', 'hi', 'ar', 'is', 'id', 'tr', 'fa', 'el')
+CODES = ('fi', 'uk', 'ru', 'ko', 'ja', 'zh', 'hi', 'ar', 'is', 'id', 'tr', 'fa', 'el', 'vi', 'th', 'cs')
 SHAPED = ('hi', 'ar', 'fa')                                 # their letters join: drawn a word (hi), a line (ar) at once
 
 # (display, plain, place names) and the letter whose height is a capital's, and how big it is beside one
@@ -21,6 +21,8 @@ STYLE = {
     'hi': ('baloo2-800', 'noto-700', 'baloo2-700', 'क', 0.86),
     'ar': ('lalezar', 'cairo-700', 'lalezar', 'ا', 0.98),
     'fa': ('lalezar', 'cairo-700', 'lalezar', 'ا', 0.98),
+    'vi': ('grandstander-900', 'nunito-vi-800', 'grandstander-900', 'H', 1.0),
+    'th': ('mitr-600', 'mitr-500', 'mitr-600', 'บ', 0.84),
 }
 
 OWN = {
@@ -148,6 +150,35 @@ OWN = {
         guide2=['Γραφικοί κόλποι, καταπράσινοι λόφοι, όμορφα', 'χωριά και άλλα πολλά σάς περιμένουν...', 'Κλείστε διακοπές με την Delfino Tours!'],
         click='ΚΛΙΚ!', total='ΣΥΝΟΛΟ', score='ΣΚΟΡ', episode='ΕΠΕΙΣΟΔΙΟ', restart='ΑΠΟ ΤΗΝ ΑΡΧΗ', players='Διάλεξε παίκτη',
         press_start='ΠΑΤΑ START', starglow='ΑΣΤΕΡΟΔΡΟΜΟΣ', waterpark='ΥΔΑΤΙΝΟ ΠΑΡΚΟ'),
+    'vi': dict(
+        menu=dict(start='BẮT ĐẦU', copy='CHÉP', erase='XÓA', score='ĐIỂM', new='MỚI', options='CÀI ĐẶT', yes='CÓ',
+                  no='KHÔNG', quit='THOÁT', rumble='RUNG', sound='ÂM THANH', subtitles='PHỤ ĐỀ', on='BẬT', off='TẮT',
+                  total='TỔNG'),
+        press='NHẤN', water='NƯỚC', juice='NƯỚC ÉP', life='MẠNG', time='GIỜ', resume='TIẾP TỤC', save='LƯU',
+        exit='RỜI KHU VỰC', yes='CÓ', no='KHÔNG', end='HẾT', holiday='Chúc kỳ nghỉ thư giãn!', plaza='QUẢNG TRƯỜNG DELFINO',
+        guide1=['Chào mừng đến Đảo Delfino, viên ngọc', 'lấp lánh của biển phương nam! Ở đây', 'luôn đầy nắng, hãy ghé thăm nhé!'],
+        guide2=['Vịnh đẹp như tranh, đồi xanh thoai thoải,', 'làng quê duyên dáng và nhiều điều nữa...', 'Lên kế hoạch cùng Delfino Tours!'],
+        click='TÁCH!', total='TỔNG', score='ĐIỂM', episode='TẬP', restart='CHƠI LẠI', players='Chọn người chơi',
+        press_start='NHẤN START', starglow='ĐƯỜNG ÁNH SAO', waterpark='CÔNG VIÊN NƯỚC', lily='THÀNH PHỐ RED LILY'),
+    'th': dict(
+        menu=dict(start='เริ่ม', copy='คัดลอก', erase='ลบ', score='คะแนน', new='ใหม่', options='ตั้งค่า', yes='ใช่', no='ไม่',
+                  quit='ออก', rumble='การสั่น', sound='เสียง', subtitles='คำบรรยาย', on='เปิด', off='ปิด', total='รวม'),
+        press='กด', water='น้ำ', juice='น้ำผลไม้', life='ชีวิต', time='เวลา', resume='เล่นต่อ', save='บันทึก',
+        exit='ออกจากด่าน', yes='ใช่', no='ไม่', end='จบ', holiday='ขอให้เป็นวันหยุดแสนสบาย!',
+        guide1=['ยินดีต้อนรับสู่เกาะเดลฟิโน อัญมณี', 'ส่องประกายแห่งทะเลใต้! ที่นี่แดดออก', 'เสมอ แวะมาเที่ยวกันนะ!'],
+        guide2=['อ่าวงดงาม เนินเขาเขียวขจี หมู่บ้านน่ารัก', 'และอีกมากมายรอคุณอยู่...', 'วางแผนเที่ยวกับเดลฟิโนทัวร์!'],
+        click='คลิก!', total='รวม', score='คะแนน', episode='ตอน', restart='เริ่มใหม่', players='เลือกผู้เล่น',
+        press_start='กด START', starglow='เส้นทางแสงดาว', waterpark='สวนน้ำ'),
+    'cs': dict(
+        menu=dict(start='START', copy='KOPIE', erase='SMAZAT', score='SKÓRE', new='NOVÁ', options='NASTAVENÍ', yes='ANO',
+                  no='NE', quit='KONEC', rumble='VIBRACE', sound='ZVUK', subtitles='TITULKY', on='ZAP.', off='VYP.',
+                  total='CELKEM'),
+        press='STISK', water='VODA', juice='DŽUS', life='ŽIVOT', time='ČAS', resume='POKRAČOVAT', save='ULOŽIT',
+        exit='OPUSTIT OBLAST', yes='ANO', no='NE', end='KONEC', holiday='Přejeme klidnou dovolenou!',
+        guide1=['Vítejte na Ostrově Delfino, třpytivém', 'klenotu jižních moří! Tady vždy svítí', 'slunce, tak nás přijeďte navštívit!'],
+        guide2=['Malebné zátoky, zelené kopce, půvabné', 'vesničky a mnohem víc na vás čeká...', 'Naplánujte dovolenou s Delfino Tours!'],
+        click='CVAK!', total='CELKEM', score='SKÓRE', episode='EPIZODA', restart='ZNOVU', players='Vyber hráče',
+        press_start='STISKNI START', starglow='HVĚZDNÁ CESTA', waterpark='VODNÍ PARK'),
 }
 # the lines of world/text with the places' names: capitals 156-165, plain 302-311, Super Mario Eclipse's 1738-1752
 PLACE = ['airport', 'dolpictown', 'bianco', 'ricco', 'mamma', 'pinna', 'sirena', 'monte', 'mare', 'corona']
@@ -164,13 +195,15 @@ def words(code):
             text[int(n)] = t
     caps = {k: text[156 + i] for i, k in enumerate(PLACE)}
     w['airport'] = caps.pop('airport')
+    if 'plaza' in w:                                    # (its name in the text is shorter, to fit)
+        caps['dolpictown'] = w.pop('plaza')
     w['stages'] = caps
     w['places'] = [text[302 + i] for i in range(10)]
     if ' ' in w['places'][9]:
         w['places'][9] = '\n'.join(w['places'][9].split(' ', 1))      # (two lines, as the English one)
-    w['places'][9] = w['places'][9].replace('コロナマウンテン', 'コロナ\nマウンテン').replace('Corona-fjall', 'Corona-\nfjall')
+    w['places'][9] = w['places'][9].replace('コロナマウンテン', 'コロナ\nマウンテン').replace('Corona-fjall', 'Corona-\nfjall').replace('ภูเขาโคโรนา', 'ภูเขา\nโคโรนา')
     w['ecl'] = {k: text[n] for k, n in ECL.items()}
-    for k in ('starglow', 'waterpark', 'lancia'):
+    for k in ('starglow', 'waterpark', 'lancia', 'lily'):
         if k in w:
             w['ecl'][k] = w.pop(k)
     return w
@@ -207,6 +240,10 @@ def fonts():
         'baloo2-700': part('baloo-2/baloo-2-devanagari-700-normal.ttf', 'baloo-2/baloo-2-latin-700-normal.ttf'),
         'noto-700': part('noto-sans-devanagari/noto-sans-devanagari-devanagari-700-normal.ttf', 'noto-sans-devanagari/noto-sans-devanagari-latin-700-normal.ttf'),
         'lalezar': part('lalezar/lalezar-arabic-400-normal.ttf', 'lalezar/lalezar-latin-400-normal.ttf'),
+        'grandstander-900': part(*('grandstander/grandstander-%s-900-normal.ttf' % x for x in ('latin', 'latin-ext', 'vietnamese'))),
+        'nunito-vi-800': part(*('nunito/nunito-%s-800-normal.ttf' % x for x in ('latin', 'latin-ext', 'vietnamese'))),
+        'mitr-600': part('mitr/mitr-thai-600-normal.ttf', 'mitr/mitr-latin-600-normal.ttf'),
+        'mitr-500': part('mitr/mitr-thai-500-normal.ttf', 'mitr/mitr-latin-500-normal.ttf'),
         'cairo-700': part('cairo/cairo-arabic-700-normal.ttf', 'cairo/cairo-latin-700-normal.ttf'),
     }.items():
         m = Merger().merge(files) if len(files) > 1 else TTFont(files[0])

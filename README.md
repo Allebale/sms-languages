@@ -3,7 +3,7 @@
 The translations the SMS Launcher builds from the player's own disc: Super Mario Sunshine in Svenska,
 Dansk and Norsk (bokmål), and Super Mario Eclipse in those and in Français, Deutsch, Español, Italiano,
 Polski and Português (Brasil). Both games also in Suomi, Українська, Русский, 한국어, 日本語, 简体中文, हिन्दी, العربية, فارسی, Türkçe,
-Bahasa Indonesia, Íslenska and Ελληνικά, with their pictures.
+Bahasa Indonesia, Íslenska, Ελληνικά, Tiếng Việt, ไทย and Čeština, with their pictures.
 
 Each folder is one pack, named as the game plays it (`<code>` for Sunshine, `<code>-eclipse` for Eclipse):
 `text.po` (the lines, in the game's places), `pictures/` (pictures drawn in the language, with an HD version

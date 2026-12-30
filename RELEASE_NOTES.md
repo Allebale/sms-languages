@@ -1,5 +1,5 @@
 ## 1.6.0
-- Bahasa Indonesia, Türkçe, فارسی, Íslenska and Ελληνικά: new translations of Super Mario Sunshine and Super Mario Eclipse, all the text, with their own menu pictures, HD pictures and HD letters.
+- Bahasa Indonesia, Türkçe, فارسی, Íslenska, Ελληνικά, Tiếng Việt, ไทย and Čeština: new translations of Super Mario Sunshine and Super Mario Eclipse, all the text, with their own menu pictures, HD pictures and HD letters.
 
 ## 1.5.2
 - 简体中文: a new Simplified Chinese translation of Super Mario Sunshine and Super Mario Eclipse, with its own menu pictures, HD pictures and HD letters.

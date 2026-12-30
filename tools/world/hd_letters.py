@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""HD pictures of the fonts of the languages with letters of their own (uk, ru, el, ko, ja, zh, hi, ar, fa, tr), for the HD texture packs:
+"""HD pictures of the fonts of the languages with letters of their own (uk, ru, el, ko, ja, zh, hi, ar, fa, tr, vi, th, cs), for the HD texture packs:
 <lang>/textures/ and <lang>-eclipse/textures/, each named after the font sheet the build makes (the two games' fonts
 are the same). The plain letters and buttons are the Super Mario Eclipse HiRes Texture Pack's
 (https://github.com/iZePlayzYT/SuperMarioEclipse-TexturePacks), the language's own drawn anew from fonts/.

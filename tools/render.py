@@ -17,14 +17,14 @@ KIT = '/tmp/lang/kit/sms-translation-kit/images/'
 LUCKY = '/tmp/fonts/luckiest-guy/files/luckiest-guy-latin-400-normal.woff'
 CHEWY = '/tmp/fonts/chewy/files/chewy-latin-400-normal.woff'
 NUNITO = '/tmp/fonts/nunito/files/nunito-latin-%d-normal.woff'
-# Polish and Turkish need the fonts' Latin Extended letters too: latin and latin-ext merged (fontTools) into /tmp/fonts/full
-if __import__('os').environ.get('PACK_LANG') in ('pl', 'tr'):
+# Polish, Turkish and Czech need the fonts' Latin Extended letters too: latin and latin-ext merged (fontTools) into /tmp/fonts/full
+if __import__('os').environ.get('PACK_LANG') in ('pl', 'tr', 'cs'):
     LUCKY = '/tmp/fonts/full/luckiest-guy-latin-400-normal.ttf'
     NUNITO = '/tmp/fonts/full/nunito-latin-%d-normal.ttf'
 # Українська, Русский, 한국어, 日本語, हिन्दी, العربية: other fonts, a capital's height measured by a letter of theirs
 # (world_pictures.py), and letters that join drawn together
 WORLD = None
-if __import__('os').environ.get('PACK_LANG') in ('uk', 'ru', 'el', 'ko', 'ja', 'zh', 'hi', 'ar', 'fa'):
+if __import__('os').environ.get('PACK_LANG') in ('uk', 'ru', 'el', 'ko', 'ja', 'zh', 'hi', 'ar', 'fa', 'vi', 'th'):
     import world_pictures as _w
     WORLD = __import__('os').environ['PACK_LANG']
     LUCKY, NUNITO, _P = [_w.path(n) for n in _w.STYLE[WORLD][:3]]
@@ -70,6 +70,9 @@ def world_units(text):
         for i, w in enumerate(text.split(' ')):
             out += ([' '] if i else []) + [w]
         return out
+    if WORLD == 'th':                       # a consonant and what is over and under it
+        import re
+        return re.findall('[\u0e01-\u0e2e][\u0e31\u0e34-\u0e3a\u0e47-\u0e4e]*\u0e33?|.', text)
     return list(text)
 
 def world_size(font, cap):
@@ -84,7 +87,7 @@ def world_glyphs(text, font, cap, rnd, jitter, small_caps):
     """word()'s glyph pictures (each cap * 4 high, REF's middle at its middle) and the space's width."""
     fs, mid = world_size(font, cap)
     big, out = ImageFont.truetype(font, fs), []
-    small = ImageFont.truetype(font, int(fs * small_caps)) if small_caps != 1.0 and WORLD in ('uk', 'ru', 'el') else big
+    small = ImageFont.truetype(font, int(fs * small_caps)) if small_caps != 1.0 and WORLD in ('uk', 'ru', 'el', 'vi') else big
     gh = int(cap * 4)
     prev = ' '
     for u in world_units(text):
@@ -96,8 +99,13 @@ def world_glyphs(text, font, cap, rnd, jitter, small_caps):
         bb = F.getbbox(u, anchor='ls', **kw)
         g = Image.new('L', (int(bb[2] - bb[0]) + 8 * S, gh), 0)
         ImageDraw.Draw(g).text((4 * S - bb[0], gh / 2 - mid), u, font=F, fill=255, anchor='ls', stroke_width=round(fs * BOLD.get(font, 0)), **kw)
-        a = rnd.uniform(-5, 5) * jitter * {'uk': 1.0, 'el': 1.0, 'ru': 1.0, 'ko': 0.8, 'ja': 0.8, 'zh': 0.8, 'hi': 0.3, 'ar': 0, 'fa': 0}[WORLD]
-        out.append((g.rotate(a, resample=Image.BICUBIC), bb, 0 if WORLD in ('ar', 'fa') else rnd.uniform(-0.8, 0.8) * jitter * S))
+        a = rnd.uniform(-5, 5) * jitter * {'uk': 1.0, 'el': 1.0, 'ru': 1.0, 'ko': 0.8, 'ja': 0.8, 'zh': 0.8, 'hi': 0.3, 'ar': 0, 'fa': 0, 'vi': 1.0, 'th': 0.5}[WORLD]
+        g = g.rotate(a, resample=Image.BICUBIC)
+        if WORLD == 'vi' or WORLD == 'th' and '\u0e33' not in u:       # its place in the word: the letter's, not that of the marks beside it
+            import unicodedata
+            own = F.getbbox(unicodedata.normalize('NFD', u)[0], anchor='ls')
+            g.over = (max(0, own[0] - bb[0]), max(0, bb[2] - own[2]))
+        out.append((g, bb, 0 if WORLD in ('ar', 'fa') else rnd.uniform(-0.8, 0.8) * jitter * S))
     return out, fs * 0.26, gh
 
 def word(text, size, cap_top, cap_bot, stops, outline=(0, 0, 0), r=2.0, shadow=(1, 3), fit=False,
@@ -129,9 +137,10 @@ def word(text, size, cap_top, cap_bot, stops, outline=(0, 0, 0), r=2.0, shadow=(
         g = g.rotate(a, resample=Image.BICUBIC, center=(g.width / 2, fs // 2 + hb[3] / 2))
         glyphs.append((g, bb, rnd.uniform(-0.8, 0.8) * jitter * S))
     track = -0.3 * S; space = wspace if WORLD else fs * 0.28
-    if WORLD in ('uk', 'ru', 'el', 'ko', 'ja', 'zh'):
+    if WORLD in ('uk', 'ru', 'el', 'ko', 'ja', 'zh', 'vi', 'th'):
         track = 0.4 * S
     # lay out on a wide canvas, base line at y0
+    over = lambda im: getattr(im, 'over', (0, 0))
     total = sum((g[0].width - 8 * S + track) if g else space for g in glyphs)
     cw = int(total + 40 * S); chh = H * S * 3
     base_y = chh // 2 - (hb[1] + hb[3]) // 2 - fs // 2   # glyph image y so H's middle sits at canvas middle
@@ -143,13 +152,13 @@ def word(text, size, cap_top, cap_bot, stops, outline=(0, 0, 0), r=2.0, shadow=(
     for g in glyphs:
         if not g: x += space; continue
         im, bb, dy = g
-        ay = 0
+        ay, (left, right) = 0, over(im)
         if arch:
             t = (k + 0.5) / n - 0.5; ay = arch * S * (4 * t * t - 1)
             im = im.rotate(-t * arch * 9, resample=Image.BICUBIC)
-        m1 = Image.new('L', (cw, chh), 0); m1.paste(im, (int(x - 4 * S), int(base_y + dy + ay)))
+        m1 = Image.new('L', (cw, chh), 0); m1.paste(im, (int(x - 4 * S - left), int(base_y + dy + ay)))
         mask = ImageChops.lighter(mask, m1); colmask.append(m1)
-        x += im.width - 8 * S + track; k += 1
+        x += im.width - 8 * S - left - right + track; k += 1
     # fill colours
     top = chh // 2 - cap // 2
     if per_letter and len(colmask) != len(per_letter):   # letters that join: a colour a stretch of the word
@@ -161,7 +170,7 @@ def word(text, size, cap_top, cap_bot, stops, outline=(0, 0, 0), r=2.0, shadow=(
     if per_letter:
         fill = Image.new('RGBA', (cw, chh), (0, 0, 0, 0))
         for m1, st in zip(colmask, per_letter):
-            gi = Image.new('RGBA', (cw, chh)); gi.paste(grad_img(st, cw, cap + 8 * S), (0, top - 4 * S))
+            gi = Image.new('RGBA', (cw, chh), st[-1] + (255,) if WORLD in ('vi', 'th') else 0); gi.paste(grad_img(st, cw, cap + 8 * S), (0, top - 4 * S))
             fill.paste(gi, (0, 0), m1)
     else:
         fill = Image.new('RGBA', (cw, chh)); fill.paste(grad_img(stops, cw, cap + 8 * S), (0, top - 4 * S))

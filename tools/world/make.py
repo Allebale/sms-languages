@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Suomi, Íslenska, Bahasa Indonesia, Türkçe, Українська, Русский, 한국어, 日本語, 简体中文, हिन्दी, العربية, فارسی and Ελληνικά: text/<lang>.txt (one line a message of source.txt: its
+"""Suomi, Íslenska, Bahasa Indonesia, Türkçe, Українська, Русский, 한국어, 日本語, 简体中文, हिन्दी, العربية, فارسی, Ελληνικά, Tiếng Việt, ไทย and Čeština: text/<lang>.txt (one line a message of source.txt: its
 number|the translation, ⏎⏎ between paragraphs) into <lang>/ and <lang>-eclipse/: text.po (its lines fitted to the
 game's boxes by the letters' own widths) and, for the languages whose letters the game's fonts lack, their letters
 (translation-kit/letters.py), drawn from the free fonts in fonts/ (OFL).
@@ -8,7 +8,7 @@ python3 make.py US_FONTS [lang ...]
 US_FONTS: a folder with the disc's data/nintendo.szs/font/standard_fontex.bfn and data/subtitle.szs/font/demo_font.bfn
 (for the plain letters' widths; nothing of them goes into the translations).
 English lines are not in the .po files: each msgid is the MD5 of the line it translates."""
-import hashlib, json, os, re, struct, sys, unicodedata
+import hashlib, json, math, os, re, struct, sys, unicodedata
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
@@ -31,25 +31,36 @@ LANGS = {
     'is': None,
     'id': None,
     'fa': dict(font='arabic-baloo-bhaijaan2', std=(17.0, 14.5), sub=(23.0, 20.5)),
+    'th': dict(font='thai-mali', std=(16.6, 15.6), sub=(23.0, 22.5), two_byte=True),
     # the disc's own letters with marks on them (letters.py's "on"), in the places Windows-1254 has them
     'tr': dict(marks={'Ğ': 0xD0, 'İ': 0xDD, 'Ş': 0xDE, 'ğ': 0xF0, 'ı': 0xFD, 'ş': 0xFE}),
+    # (Czech: in places of letters it has no use for)
+    'cs': dict(marks={'č': 0xE8, 'Č': 0xC8, 'ď': 0xEF, 'Ď': 0xCF, 'ě': 0xEC, 'Ě': 0xCC, 'ň': 0xF2, 'Ň': 0xD2, 'ř': 0xF8, 'Ř': 0xD8,
+                      'ť': 0xFB, 'Ť': 0xDB, 'ů': 0xF9, 'Ů': 0xD9}),
 }
+# Vietnamese: in the places its own letters that the disc has (àáâã...) leave; the seven capitals that hardly occur have none
+VIETNAMESE = 'ăắằẳẵặấầẩẫậảạđẻẽẹếềểễệỉĩịỏọốồổỗộơớờởỡợủũụưứừửữựỳỷỹỵ'
+_theirs = [u for u in VIETNAMESE + VIETNAMESE.upper() if u not in 'ẲẴỠỲỶỸỴ']
+LANGS['vi'] = dict(marks=dict(zip(_theirs, (c for c in range(0x80, 0x100) if c != 0xA5 and chr(c) not in 'àáâãèéêìíòóôõùúýÀÁÂÃÈÉÊÌÍÒÓÔÕÙÚÝ'))))
+assert len(LANGS['vi']['marks']) == len(_theirs)
+
 RTL = ('ar', 'fa')                          # Arabic letters
 SCALE = 6
-NO_SPACES = ('ja', 'zh')                    # written without spaces between words
+NO_SPACES = ('ja', 'zh')                    # written without spaces between words (Thai too, but with them between phrases)
 
 # ---- letters ---------------------------------------------------------------------------------------------
 
 HINDI = re.compile('(?:[\u0915-\u0939]\u093c?\u094d)*[\u0915-\u0939]\u093c?(?:\u094d|[\u093e-\u094c])?[\u0900-\u0903]*'
                    '|[\u0904-\u0914][\u0900-\u0903]*')
+THAI = re.compile('[\u0e01-\u0e2e][\u0e31\u0e34-\u0e3a\u0e47-\u0e4e]*\u0e33?')     # a consonant with what is over and under it
 ZWJ = '\u200d'
 
 
 def letters_in(lang, text):
     """The text cut into the pieces a letter picture is made of."""
-    if lang == 'hi':
+    if lang in ('hi', 'th'):
         out, pos = [], 0
-        for m in HINDI.finditer(text):
+        for m in (HINDI if lang == 'hi' else THAI).finditer(text):
             out += list(text[pos:m.start()]) + [m.group(0)]
             pos = m.end()
         return out + list(text[pos:])
@@ -94,7 +105,15 @@ def cell_of(lang, unit, face, base, cw, ch, outlined, S=SCALE, kern=None, big_vi
     # too tall for the cell: moved, then what is under the line or over the letters pressed together
     y0, y1 = bb[1] / S - top, bb[3] / S - top
     lo, hi = edge, ch - edge
-    if y1 > hi or y0 < lo:
+    if lang == 'th' and (y1 > hi or y0 < lo):        # the consonant as it is: only the marks over and under it pressed together
+        body = (base + face.getbbox('บ', anchor='ls')[1] / S - 0.2, base + 0.4)
+        flat = Image.new('L', big.size, 0)
+        for a0, a1, b0, b1 in ((min(y0, body[0]), body[0], max(lo, y0), body[0]), body * 2, (body[1], max(y1, body[1]), body[1], min(hi, max(y1, body[1])))):
+            a0, a1, b0, b1 = (round((v + top) * S) for v in (a0, a1, b0, b1))
+            if a1 > a0 and b1 > b0:
+                flat.paste(big.crop((0, a0, big.width, a1)).resize((big.width, b1 - b0), Image.LANCZOS), (0, b0))
+        big, bb = flat, flat.getbbox()
+    elif y1 > hi or y0 < lo:
         ink = big.crop((0, bb[1], big.width, bb[3]))
         if y1 - y0 <= hi - lo and (y1 - hi <= 1.2 if y1 > hi else lo - y0 <= 1.2):
             ny0 = y0 - (y1 - hi) if y1 > hi else lo
@@ -148,6 +167,97 @@ MARKS = {
             'Ş': ('S', 0, -3, [(3.0, [(11.6, 22.0), (11.2, 24.4), (10.0, 26.0)])]),
             'ı': ('i', 13, 0, [(2.4, [(10.6, 14.9), (11.4, 14.9)])]), 'İ': ('I', 0, 0, [(3.6, [(13.2, 4.0), (13.21, 4.0)])])},
 }
+
+
+# Czech and Vietnamese marks. For each font: a letter's middle, the marks' heights over small letters and capitals, how big they
+# are, how far a letter goes up for a dot under it, the dot's height
+MIDDLE = {'std': dict(a=8.2, e=8.2, i=6.5, o=8.5, u=8.0, y=7.6, c=8.0, r=8.0, n=8.2, A=9.3, E=8.2, I=6.5, O=9.0, U=8.4, Y=8.3, C=9.2, R=8.2, N=8.5, T=8.5, D=8.0),
+          'sub': dict(a=13.8, e=14.4, i=12.4, o=14.0, u=14.2, y=13.6, c=14.4, r=13.4, n=13.8, A=15.8, E=15.2, I=12.8, O=16.0, U=15.2, Y=15.0, C=16.2, R=15.0, N=15.6, T=14.0, D=15.0)}
+PLACE = {'std': dict(low=5.9, high=2.3, size=1.0, up=1, dot=18.9, thick=1.7), 'sub': dict(low=9.4, high=5.6, size=1.35, up=2, dot=27.3, thick=2.3)}
+
+
+def _mark(kind, x, y, z, thick):
+    """A mark's lines, its middle at x, y; z: its size."""
+    at = lambda *pts: [(x + a * z, y + b * z) for a, b in pts]
+    if kind == 'breve':
+        return [(thick, at(*((2.5 * (t / 8 - 1), -0.9 + 1.7 * (1 - abs(t / 8 - 1) ** 3)) for t in range(17))))]
+    return [(thick, {'acute': at((-1.2, 1.0), (1.4, -0.8)), 'grave': at((1.2, 1.0), (-1.4, -0.8)), 'caron': at((-2.3, -1.0), (0, 0.8), (2.3, -1.0)),
+                     'tilde': at((-2.8, 0.7), (-1.9, -0.5), (-0.9, -0.5), (0.9, 0.5), (1.9, 0.5), (2.8, -0.7)),
+                     'hook': at((-1.1, -1.4), (0.2, -1.9), (1.1, -1.2), (0.9, -0.4), (0.0, 0.2), (0.0, 1.1)),
+                     'ring': at(*((1.5 * math.cos(t * math.pi / 8), 1.5 * math.sin(t * math.pi / 8)) for t in range(17))),
+                     'dot': at((0, 0), (0.01, 0))}[kind])]
+
+
+def _czech_marks(key):
+    P, M, out = PLACE[key], MIDDLE[key], {}
+    for u in 'čěňřČĎĚŇŘŤ':
+        b = unicodedata.normalize('NFD', u)[0]
+        out[u] = (b, 0, 0, _mark('caron', M[b], P['high'] + 0.1 if b.isupper() else P['low'], P['size'], P['thick']))
+    for u, b in (('ů', 'u'), ('Ů', 'U')):
+        out[u] = (b, 0, 0, _mark('ring', M[b], P['high'] - 0.1 if b.isupper() else P['low'] - 0.3, P['size'], P['thick'] * 0.72))
+    for u, b, x, y in (('ď', 'd', 14.4, 5.6), ('ť', 't', 10.6, 5.6)) if key == 'std' else (('ď', 'd', 23.6, 9.6), ('ť', 't', 17.6, 9.6)):
+        z = P['size']
+        out[u] = (b, 0, 0, [(P['thick'], [(x, y), (x - 0.1 * z, y + 0.8 * z), (x - 0.8 * z, y + 2.2 * z)])])
+    return out
+
+
+TONES = {'\u0301': 'acute', '\u0300': 'grave', '\u0309': 'hook', '\u0303': 'tilde', '\u0323': 'dot'}
+HORN = {'std': dict(o=(12.8, 10.2), u=(12.6, 9.8), O=(14.8, 6.4), U=(14.5, 6.4)), 'sub': dict(o=(19.4, 14.8), u=(19.6, 14.4), O=(22.4, 11.4), U=(21.6, 11.2))}
+
+
+def _vietnamese_marks(key):
+    P, M, out = PLACE[key], MIDDLE[key], {}
+    z, thick = P['size'], P['thick']
+    for u in VIETNAMESE:
+        for u in (u, u.upper()):
+            if u in 'đĐ':
+                bar = [(8.6, 7.3), (14.6, 7.3)] if key == 'std' else [(16.0, 11.4), (23.4, 11.4)]
+                out[u] = ('d', 0, 0, [(thick * 0.85, bar)]) if u == 'đ' else ('Ð', 0, 0, [])
+                continue
+            b, *rest = unicodedata.normalize('NFD', u)
+            big, tone = b.isupper(), next((TONES[c] for c in rest if c in TONES), None)
+            x, y = M[b], P['high'] if big else P['low']
+            on, first, down, lines = b, 0, 0, []
+            if tone == 'dot':
+                down = -P['up']
+                lines += _mark('dot', x + (3.2 * z if b in 'y' else 0) - (1 if key == 'sub' else 0), P['dot'] - (0.4 if b in 'y' else 0), z, thick * 1.2)
+            if '\u0302' in rest:                                  # a circumflex, the disc's: the tone beside it, a tilde over it
+                on = unicodedata.normalize('NFC', b + '\u0302')
+                if tone == 'tilde':
+                    if big:
+                        down = 1
+                    lines += _mark(tone, x + 0.4, y - (1.5 if big else 3.6) * z, z * 0.85, thick * 0.8)
+                elif tone in ('acute', 'hook'):
+                    lines += _mark(tone, x + 4.6 * z, y - (0.3 if big else 2.2) * z, z * 0.85, thick * 0.85)
+                elif tone == 'grave':
+                    lines += _mark(tone, x - 3.6 * z, y - (0.3 if big else 2.2) * z, z * 0.85, thick * 0.85)
+            elif '\u0306' in rest:                                # a breve, the tone over it (a capital's beside it)
+                lines += _mark('breve', x, y + down + (0.2 if big else 0.5), z, thick * 0.9)
+                if tone not in (None, 'dot'):
+                    side = {'acute': 4.4, 'hook': 4.4, 'grave': -4.4, 'tilde': 0}[tone] if big else 0
+                    if big and tone == 'tilde':
+                        down = 1
+                        lines = _mark('breve', x, y + 1.2, z, thick * 0.8)
+                    lines += _mark(tone, x + side * z, y - (0.2 if side else 1.6 if big else 2.9) * z, z * 0.85, thick * 0.85)
+            elif tone not in (None, 'dot'):
+                if unicodedata.normalize('NFC', b + rest[-1]) in 'áàãéèíìóòõúùýÁÀÃÉÈÍÌÓÒÕÚÙÝ':     # the disc has it
+                    on = unicodedata.normalize('NFC', b + rest[-1])
+                else:
+                    lines += _mark(tone, x, y, z, thick)
+                    if b == 'i':
+                        first = 8 if key == 'std' else 13
+                        lines += [] if key == 'std' else MARKS['sub']['ı'][3]
+            if '\u031b' in rest:
+                hx, hy = HORN[key][b]
+                hy += down
+                lines += [(thick, [(hx, hy), (hx + 1.3 * z, hy - 0.8 * z), (hx + 1.7 * z, hy - 2.0 * z)])]
+            out[u] = (on, first, down, lines)
+    return out
+
+
+for _key in MARKS:
+    MARKS[_key].update(_vietnamese_marks(_key))
+    MARKS[_key].update(_czech_marks(_key))
 
 
 def mark_view(key, unit, cw, ch, S=SCALE):
@@ -270,13 +380,16 @@ class Fit:
         if not places:
             return [text]
         loose, k = set(), 0
-        for w in (japanese_phrases if self.lang == 'ja' else chinese_words)(plain):
+        for w in {'ja': japanese_phrases, 'zh': chinese_words, 'th': thai_words}[self.lang](plain):
             k += len(w)
             loose.add(k)
         def may(i):
             a, b = plain[i - 1], plain[i]
             if a == ' ' or b == ' ':
                 return True
+            if self.lang == 'th':                    # (only between words)
+                return i in loose and not ('\u0e2f' <= b <= '\u0e3a' or '\u0e45' <= b <= '\u0e4e' or b in '”.,!?)"\'' or '\u0e40' <= a <= '\u0e44'
+                                           or a in '“("' or (a.isascii() and b.isascii()) or a == b == '.')
             return not (b in NOT_FIRST or a in NOT_LAST or (a.isascii() and b.isascii()) or (a == b and a in '…—'))
         ends = [i for i in range(1, len(plain)) if may(i)]
         phrase = [i for i in ends if i in loose or plain[i - 1] in '。！？…、 \u3000']
@@ -306,7 +419,7 @@ class Fit:
         return lines
 
     def wrap(self, text, limit, key='std'):
-        if self.lang in NO_SPACES:
+        if self.lang in NO_SPACES or self.lang == 'th':
             return self.wrap_ja(text, limit, key)
         lines, cur = [], ''
         for w in text.split(' '):
@@ -325,6 +438,8 @@ class Fit:
         parts = [s.strip() for s in re.findall(r'.+?(?:[.!?؟।]+(?:\{[^}]*\})*["\')]*(?:\{[^}]*\})*(?=\s|$)|$)', par) if s.strip()]
         if self.lang in NO_SPACES:
             parts = [s.strip() for s in re.findall(r'.+?(?:[。！？!?…]+(?:\{[^}]*\})*[」』）”’]*(?:\{(?:color|speed):0\})*|$)', par) if s.strip()]
+        if self.lang == 'th':                        # its spaces are between phrases
+            parts = CHOICE.sub('', par).split()
         lines, cur = [], ''
         for s in parts:
             both = self.join(cur, s)
@@ -339,7 +454,7 @@ class Fit:
             lines += w[:full]
             cur = ''
             for x in w[full:]:
-                cur = self.join(cur, x)
+                cur = cur + x if self.lang == 'th' else self.join(cur, x)
         return lines + (self.wrap(cur, limit) if cur else [])
 
 
@@ -360,6 +475,11 @@ def chinese_words(text):
     import jieba
     jieba.setLogLevel(60)
     return jieba.lcut(text)
+
+
+def thai_words(text):
+    from pythainlp.tokenize import word_tokenize
+    return word_tokenize(text, engine='newmm')
 
 
 _shaper = None

@@ -13,6 +13,14 @@
       "file": "sms-language-build-ar-eclipse-1.6.0.zip",
       "md5": "a965e384ca83ccfb77ea13fb39568df9"
     },
+    "cs": {
+      "file": "sms-language-build-cs-1.6.0.zip",
+      "md5": "93a173ca48e7f1ae84064e756257ed20"
+    },
+    "cs-eclipse": {
+      "file": "sms-language-build-cs-eclipse-1.6.0.zip",
+      "md5": "b94e6bf31c0ccfd603a6b43cbbb19f01"
+    },
     "da": {
       "file": "sms-language-build-da-1.6.0.zip",
       "md5": "9bafe4f7fc45a2d096223a7bc43f165f"
@@ -133,6 +141,14 @@
       "file": "sms-language-build-sv-eclipse-1.6.0.zip",
       "md5": "7d07d86796eaa6c814d2722288fd78bf"
     },
+    "th": {
+      "file": "sms-language-build-th-1.6.0.zip",
+      "md5": "225b9e0e689294aa6df4c8c4c810b55d"
+    },
+    "th-eclipse": {
+      "file": "sms-language-build-th-eclipse-1.6.0.zip",
+      "md5": "2e2e7e4c1480922fe070d0025e31ca5f"
+    },
     "tr": {
       "file": "sms-language-build-tr-1.6.0.zip",
       "md5": "24e33067c7d3d3e84886d13e28de1e03"
@@ -148,6 +164,14 @@
     "uk-eclipse": {
       "file": "sms-language-build-uk-eclipse-1.6.0.zip",
       "md5": "9bb86ca84b8c8777f160c7eb179f6ea0"
+    },
+    "vi": {
+      "file": "sms-language-build-vi-1.6.0.zip",
+      "md5": "ba1018942ccc0c349102803528201132"
+    },
+    "vi-eclipse": {
+      "file": "sms-language-build-vi-eclipse-1.6.0.zip",
+      "md5": "fa70461b1345ac1f8fe23e5644326762"
     },
     "zh": {
       "file": "sms-language-build-zh-1.6.0.zip",

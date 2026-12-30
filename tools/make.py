@@ -104,6 +104,8 @@ def press_letters(word):
         # a letter and the marks on it (vowel signs, nukta, a joined letter after a halant)
         word = re.findall(u'[\u0904-\u0939](?:[\u093a-\u094c\u0900-\u0903]|\u094d[\u0915-\u0939]?)*', word)
         return ([' '] * ((5 - len(word)) // 2) + word + [' '] * 5)[:5]
+    if LANG == 'th':
+        return [' ', ' '] + list(word) + [' '] * (3 - len(word))
     return word.ljust(5)
 # kit name, archive, file in it, format, words, kind, same size
 MENU = [(n, W['menu'][n]) for n in ('start', 'copy', 'erase', 'score', 'new', 'options', 'yes', 'no', 'quit', 'rumble',
@@ -153,7 +155,7 @@ BANNERS = [(n, ST[n]) for n in ('bianco', 'corona', 'mamma', 'mare', 'monte', 'p
 JOBS += [('select/sc_map_%s' % n, '/data/select.szs', '/timg/sc_map_%s.bti' % n, 5, sv, 'banner', True) for n, sv in BANNERS]
 
 FREDOKA = '/tmp/fonts/fredoka/files/fredoka-latin-%d-normal.woff'
-if LANG in ('pl', 'tr'):  # Fredoka has no ą ę ś ż, ğ ş...: Nunito, with the Latin Extended letters (render.py)
+if LANG in ('pl', 'tr', 'cs'):  # Fredoka has no ą ę ś ż, ğ ş, č ř...: Nunito, with the Latin Extended letters (render.py)
     FREDOKA = '/tmp/fonts/full/nunito-latin-%d-normal.ttf' if LANG == 'pl' else '/tmp/fonts/full/nunito-latin-800-normal.ttf'
 
 
