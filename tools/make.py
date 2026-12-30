@@ -88,16 +88,16 @@ WORDS = {
                  spettro='KASYNO SPETTRO', starglow='GWIEZDNA DROGA', warship='WYSPA OKRĘTU', waterpark='PARK WODNY',
                  yoshi_v='WIOSKA YOSHI')),
 }
-if LANG in ('fi', 'uk', 'ru', 'ko', 'ja', 'zh', 'hi', 'ar'):
+import world_pictures
+if LANG in world_pictures.CODES:
     os.environ['PACK_LANG'] = LANG
-    import world_pictures
     WORDS[LANG] = world_pictures.words(LANG)
 W = WORDS[LANG]
 
 
 def press_letters(word):
     """PRESS's five pictures: a letter each; Hindi's letters with their marks, Arabic's word whole in the middle one."""
-    if LANG == 'ar':
+    if LANG in ('ar', 'fa'):
         return [' ', ' ', word, ' ', ' ']
     if LANG == 'hi':
         import re
@@ -153,8 +153,8 @@ BANNERS = [(n, ST[n]) for n in ('bianco', 'corona', 'mamma', 'mare', 'monte', 'p
 JOBS += [('select/sc_map_%s' % n, '/data/select.szs', '/timg/sc_map_%s.bti' % n, 5, sv, 'banner', True) for n, sv in BANNERS]
 
 FREDOKA = '/tmp/fonts/fredoka/files/fredoka-latin-%d-normal.woff'
-if LANG == 'pl':  # Fredoka has no ą ę ś ż...: Nunito, with the Latin Extended letters (render.py)
-    FREDOKA = '/tmp/fonts/full/nunito-latin-%d-normal.ttf'
+if LANG in ('pl', 'tr'):  # Fredoka has no ą ę ś ż, ğ ş...: Nunito, with the Latin Extended letters (render.py)
+    FREDOKA = '/tmp/fonts/full/nunito-latin-%d-normal.ttf' if LANG == 'pl' else '/tmp/fonts/full/nunito-latin-800-normal.ttf'
 
 
 if R.WORLD:
@@ -176,7 +176,7 @@ def colour_field(o, k):
     col = Image.fromarray(np.uint8(a[..., :3] * m[..., None]))
     msk = Image.fromarray(np.uint8(m * 255))
     out = None
-    for r in (4, 10, 30) + ((90,) if LANG in ('fi', 'uk', 'ru', 'ko', 'ja', 'zh', 'hi', 'ar') else ()):
+    for r in (4, 10, 30) + ((90,) if LANG in world_pictures.CODES else ()):
         c = np.asarray(col.filter(ImageFilter.GaussianBlur(r))).astype(np.float32)
         w = np.asarray(msk.filter(ImageFilter.GaussianBlur(r))).astype(np.float32)[..., None] / 255
         f = c / np.maximum(w, 1e-3)
@@ -207,7 +207,7 @@ def letter_stops(c):
 def draw(name, fmt, sv, kind, same):
     o = R.orig(name + '.png'); w, h = o.size
     if kind == 'para':
-        return R.plain(sv, (w, h), 9, 'right' if LANG == 'ar' else 'left')
+        return R.plain(sv, (w, h), 9, 'right' if LANG in ('ar', 'fa') else 'left')
     if kind == 'para2':
         return R.plain(sv, (w, h), 9, 'right')
     if kind == 'end':

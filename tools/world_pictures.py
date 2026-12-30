@@ -1,14 +1,14 @@
-"""The words on the pictures in Suomi, Українська, Русский, 한국어, 日本語, 简体中文, हिन्दी and العربية (make.py's WORDS, for PACK_LANG=fi,
+"""The words on the pictures in Suomi, Íslenska, Bahasa Indonesia, Türkçe, فارسی, Українська, Русский, 한국어, 日本語, 简体中文, हिन्दी and العربية (make.py's WORDS, for PACK_LANG=fi, is, id, tr, fa,
 uk, ru, ko, ja, zh, hi or ar). The places' names are the text's own (world/text/<lang>.txt), so the pictures and the text say the
 same. Letters (SIL Open Font License, npm @fontsource): Rubik Black and Nunito (Cyrillic), Bagel Fat One and Nanum
-Gothic (Korean), Mochiy Pop One and M PLUS Rounded 1c (Japanese), ZCOOL KuaiLe and Noto Sans SC (Chinese), Baloo 2 and Noto Sans Devanagari (Hindi), Lalezar and Cairo (Arabic); Luckiest Guy, Nunito and Fredoka
-for Suomi as for Swedish. Each family's parts are merged by fonts() into $WORLD_FONTS (default /tmp/fk/full)."""
+Gothic (Korean), Mochiy Pop One and M PLUS Rounded 1c (Japanese), ZCOOL KuaiLe and Noto Sans SC (Chinese), Baloo 2 and Noto Sans Devanagari (Hindi), Lalezar and Cairo (Arabic and Persian); Luckiest Guy, Nunito and Fredoka
+for Suomi, Íslenska, Bahasa Indonesia and Türkçe as for Swedish. Each family's parts are merged by fonts() into $WORLD_FONTS (default /tmp/fk/full)."""
 import glob, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FONTS = os.environ.get('WORLD_FONTS', '/tmp/fk')       # the families' parts: ttf/<family>/*.ttf; merged: full/
-CODES = ('fi', 'uk', 'ru', 'ko', 'ja', 'zh', 'hi', 'ar')
-SHAPED = ('hi', 'ar')                                   # their letters join: drawn a word (hi), a line (ar) at once
+CODES = ('fi', 'uk', 'ru', 'ko', 'ja', 'zh', 'hi', 'ar', 'is', 'id', 'tr', 'fa')
+SHAPED = ('hi', 'ar', 'fa')                                 # their letters join: drawn a word (hi), a line (ar) at once
 
 # (display, plain, place names) and the letter whose height is a capital's, and how big it is beside one
 STYLE = {
@@ -19,6 +19,7 @@ STYLE = {
     'zh': ('kuaile', 'noto-sc-700', 'kuaile', '日', 1.12),
     'hi': ('baloo2-800', 'noto-700', 'baloo2-700', 'क', 0.86),
     'ar': ('lalezar', 'cairo-700', 'lalezar', 'ا', 0.98),
+    'fa': ('lalezar', 'cairo-700', 'lalezar', 'ا', 0.98),
 }
 
 OWN = {
@@ -97,6 +98,45 @@ OWN = {
         guide2=['خلجان خلابة وتلال خضراء وقرى جميلة', 'والمزيد بانتظاركم... خططوا لعطلتكم', 'مع دلفينو تورز اليوم!'],
         click='انقر!', total='المجموع', score='النقاط', episode='الحلقة', restart='إعادة البدء', players='اختر اللاعب',
         press_start='اضغط START', starglow='طريق النجوم', waterpark='الحديقة المائية'),
+    'is': dict(
+        menu=dict(start='BYRJA', copy='AFRITA', erase='EYÐA', score='STIG', new='NÝTT', options='STILLINGAR', yes='JÁ',
+                  no='NEI', quit='HÆTTA', rumble='TITRINGUR', sound='HLJÓÐ', subtitles='TEXTI', on='Á', off='AF',
+                  total='ALLS'),
+        press='ÝTTU', water='VATN', juice='SAFI', life='LÍF', time='TÍMI', resume='HALDA ÁFRAM', save='VISTA',
+        exit='YFIRGEFA SVÆÐI', yes='JÁ', no='NEI', end='ENDIR', holiday='Hafið það gott í fríinu!',
+        guide1=['Velkomin til Delfino-eyju, glitrandi', 'gimsteins suðurhafa! Hér skín sólin', 'alltaf, svo komdu í heimsókn!'],
+        guide2=['Fagrar víkur, grænar hæðir, heillandi', 'þorp og margt fleira bíður þín...', 'Skipuleggðu fríið með Delfino Tours!'],
+        click='SMELLT!', total='ALLS', score='STIG', episode='KAFLI', restart='BYRJA AFTUR', players='Veldu leikmann',
+        press_start='ÝTTU Á START', starglow='STJÖRNULJÓSAVEGUR', waterpark='VATNAGARÐUR'),
+    'id': dict(
+        menu=dict(start='MULAI', copy='SALIN', erase='HAPUS', score='SKOR', new='BARU', options='OPSI', yes='YA',
+                  no='TIDAK', quit='KELUAR', rumble='GETARAN', sound='SUARA', subtitles='SUBTITEL', on='NYALA', off='MATI',
+                  total='TOTAL'),
+        press='TEKAN', water='AIR', juice='JUS', life='NYAWA', time='WAKTU', resume='LANJUTKAN', save='SIMPAN',
+        exit='KELUAR AREA', yes='YA', no='TIDAK', end='TAMAT', holiday='Selamat berlibur santai!',
+        guide1=['Selamat datang di Pulau Delfino,', 'permata laut selatan! Di sini selalu', 'cerah, jadi datanglah berkunjung!'],
+        guide2=['Teluk yang indah, bukit hijau, desa yang', 'menawan, dan banyak lagi menanti Anda...', 'Rencanakan liburan dengan Delfino Tours!'],
+        click='KLIK!', total='TOTAL', score='SKOR', episode='EPISODE', restart='MULAI ULANG', players='Pilih Pemain',
+        press_start='TEKAN START', starglow='JALAN CAHAYA BINTANG', waterpark='TAMAN AIR'),
+    'tr': dict(
+        menu=dict(start='BAŞLA', copy='KOPYALA', erase='SİL', score='PUAN', new='YENİ', options='AYARLAR', yes='EVET',
+                  no='HAYIR', quit='ÇIK', rumble='TİTREŞİM', sound='SES', subtitles='ALTYAZI', on='AÇIK', off='KAPALI',
+                  total='TOPLAM'),
+        press='', water='SU', juice='MEYVE', life='CAN', time='SÜRE', resume='DEVAM ET', save='KAYDET',
+        exit='BÖLÜMDEN ÇIK', yes='EVET', no='HAYIR', end='SON', holiday='Keyifli tatiller dileriz!',
+        guide1=['Güney denizlerinin parlayan mücevheri', 'Delfino Adası\'na hoş geldiniz! Burada', 'güneş hep parlar, siz de gelin!'],
+        guide2=['Göz alıcı koylar, yemyeşil tepeler, şirin', 'köyler ve daha fazlası sizi bekliyor...', 'Tatilinizi Delfino Tours ile planlayın!'],
+        click='TIK!', total='TOPLAM', score='PUAN', episode='BÖLÜM', restart='YENİDEN BAŞLA', players='Oyuncu Seç',
+        press_start='START\'A BAS', starglow='YILDIZ IŞIĞI YOLU', waterpark='SU PARKI'),
+    'fa': dict(
+        menu=dict(start='شروع', copy='کپی', erase='پاک کردن', score='امتیاز', new='جدید', options='تنظیمات', yes='بله', no='نه',
+                  quit='خروج', rumble='لرزش', sound='صدا', subtitles='زیرنویس', on='روشن', off='خاموش', total='مجموع'),
+        press='بزنید', water='آب', juice='آبمیوه', life='جان', time='زمان', resume='ادامه', save='ذخیره',
+        exit='خروج از مرحله', yes='بله', no='نه', end='پایان', holiday='تعطیلات خوشی داشته باشید!',
+        guide1=['به جزیره دلفینو، نگین درخشان', 'دریاهای جنوب، خوش آمدید! اینجا همیشه', 'آفتابی است، پس به دیدن ما بیایید!'],
+        guide2=['خلیج‌های زیبا، تپه‌های سبز، دهکده‌های دلنشین', 'و خیلی چیزهای دیگر منتظر شماست...', 'تعطیلاتتان را با دلفینو تورز بچینید!'],
+        click='کلیک!', total='مجموع', score='امتیاز', episode='قسمت', restart='شروع دوباره', players='انتخاب بازیکن',
+        press_start='START را بزنید', starglow='راه نور ستاره', waterpark='پارک آبی'),
 }
 # the lines of world/text with the places' names: capitals 156-165, plain 302-311, Super Mario Eclipse's 1738-1752
 PLACE = ['airport', 'dolpictown', 'bianco', 'ricco', 'mamma', 'pinna', 'sirena', 'monte', 'mare', 'corona']
@@ -117,7 +157,7 @@ def words(code):
     w['places'] = [text[302 + i] for i in range(10)]
     if ' ' in w['places'][9]:
         w['places'][9] = '\n'.join(w['places'][9].split(' ', 1))      # (two lines, as the English one)
-    w['places'][9] = w['places'][9].replace('コロナマウンテン', 'コロナ\nマウンテン')
+    w['places'][9] = w['places'][9].replace('コロナマウンテン', 'コロナ\nマウンテン').replace('Corona-fjall', 'Corona-\nfjall')
     w['ecl'] = {k: text[n] for k, n in ECL.items()}
     for k in ('starglow', 'waterpark', 'lancia'):
         if k in w:

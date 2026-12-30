@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Suomi, Українська, Русский, 한국어, 日本語, 简体中文, हिन्दी and العربية: text/<lang>.txt (one line a message of source.txt: its
+"""Suomi, Íslenska, Bahasa Indonesia, Türkçe, Українська, Русский, 한국어, 日本語, 简体中文, हिन्दी, العربية and فارسی: text/<lang>.txt (one line a message of source.txt: its
 number|the translation, ⏎⏎ between paragraphs) into <lang>/ and <lang>-eclipse/: text.po (its lines fitted to the
 game's boxes by the letters' own widths) and, for the languages whose letters the game's fonts lack, their letters
 (translation-kit/letters.py), drawn from the free fonts in fonts/ (OFL).
@@ -27,7 +27,13 @@ LANGS = {
     'ja': dict(font='japanese-mplus-rounded-1c', std=(17.5, 16.3), sub=(24.0, 23.4), two_byte=True),
     'zh': dict(font='chinese-noto-sans-sc', std=(16.9, 16.1), sub=(23.4, 23.0), two_byte=True),
     'hi': dict(font='devanagari-baloo2', std=(15.0, 15.2), sub=(21.0, 21.5), two_byte=True),
+    'is': None,
+    'id': None,
+    'fa': dict(font='arabic-baloo-bhaijaan2', std=(17.0, 14.5), sub=(23.0, 20.5)),
+    # the disc's own letters with marks on them (letters.py's "on"), in the places Windows-1254 has them
+    'tr': dict(marks={'Ğ': 0xD0, 'İ': 0xDD, 'Ş': 0xDE, 'ğ': 0xF0, 'ı': 0xFD, 'ş': 0xFE}),
 }
+RTL = ('ar', 'fa')                          # Arabic letters
 SCALE = 6
 NO_SPACES = ('ja', 'zh')                    # written without spaces between words
 
@@ -54,7 +60,7 @@ TRIMMED = '、。，．・：；！？…「」『』（）〜“”‘’《》
 
 def drawn(lang, unit):
     """(text, direction) that draws a piece."""
-    if lang != 'ar':
+    if lang not in RTL:
         return unit, 'ltr'
     d = unicodedata.decomposition(unit)
     m = re.match(r'<(\w+)> (.+)', d)
@@ -125,9 +131,48 @@ def cell_of(lang, unit, face, base, cw, ch, outlined, S=SCALE, kern=None, big_vi
     return kern, width, I, small(view.filter(ImageFilter.MaxFilter(2 * r + 1)))
 
 
-def make_letters(lang, units, out):
+# Turkish marks. For each font: letter: (the disc's letter, its first row kept, rows moved down, the mark's lines: (width,
+# points in the cell's dots))
+def _breve(x, y, w, h, thick):
+    return [(thick, [(x + w * (t / 8 - 1), y + h * (1 - (t / 8 - 1) ** 2)) for t in range(17)])]
+
+
+MARKS = {
+    'std': {'ğ': ('g', 0, 0, _breve(8.0, 4.3, 2.6, 1.6, 1.7)), 'Ğ': ('G', 0, 0, _breve(9.2, 0.9, 2.7, 1.6, 1.7)),
+            'ş': ('s', 0, -2, [(2.2, [(8.6, 16.6), (8.3, 17.6), (7.5, 18.6)])]),
+            'Ş': ('S', 0, -2, [(2.2, [(8.4, 16.6), (8.1, 17.6), (7.3, 18.6)])]),
+            'ı': ('i', 8, 0, []), 'İ': ('I', 0, 0, [(3.0, [(6.6, 2.0), (6.61, 2.0)])])},
+    'sub': {'ğ': ('g', 0, 0, _breve(14.4, 5.6, 3.6, 2.2, 2.2)), 'Ğ': ('G', 0, 0, _breve(17.0, 2.9, 3.8, 2.2, 2.2)),
+            'ş': ('s', 0, -3, [(3.0, [(11.6, 22.8), (11.2, 24.6), (10.0, 26.0)])]),
+            'Ş': ('S', 0, -3, [(3.0, [(11.6, 22.0), (11.2, 24.4), (10.0, 26.0)])]),
+            'ı': ('i', 13, 0, [(2.4, [(10.6, 14.9), (11.4, 14.9)])]), 'İ': ('I', 0, 0, [(3.6, [(13.2, 4.0), (13.21, 4.0)])])},
+}
+
+
+def mark_view(key, unit, cw, ch, S=SCALE):
+    """A mark's picture, its light alone, S times as big."""
+    im = Image.new('L', (cw * S, ch * S), 0)
+    d = ImageDraw.Draw(im)
+    for w, pts in MARKS[key][unit][3]:
+        r = w * S / 2
+        for (x0, y0), (x1, y1) in zip(pts, pts[1:]):
+            n = max(1, int(max(abs(x1 - x0), abs(y1 - y0)) * S))
+            for i in range(n + 1):
+                x, y = (x0 + (x1 - x0) * i / n) * S, (y0 + (y1 - y0) * i / n) * S
+                d.ellipse([x - r, y - r, x + r, y + r], fill=255)
+    return im
+
+
+def mark_cell(key, unit, cw, ch, outlined, S=SCALE):
+    view = mark_view(key, unit, cw, ch)
+    small = lambda im: im.resize((cw, ch), Image.BOX)
+    return small(view), small(view.filter(ImageFilter.MaxFilter(2 * int(2.1 * S) + 1))) if outlined else small(view)
+
+
+def make_letters(lang, units, out, us):
     """letters.json and the two .letters files; returns {'std': {unit: width}, 'sub': ...}."""
     L = LANGS[lang]
+    marks = L.get('marks')
     two = L.get('two_byte', False)
     if two:
         # (none ending in 0xA5: the game draws the Y button for it)
@@ -135,16 +180,23 @@ def make_letters(lang, units, out):
     else:
         free = iter([c for c in range(0x80, 0x100) if c != 0xA5])   # (0xA5: the Y button)
     allu = sorted(set(units['std']) | set(units['sub']))
-    codes = {u: next(free) for u in allu}
+    if marks:
+        allu = [u for u in allu if u in marks]
+    codes = {u: marks[u] if marks else next(free) for u in allu}
     widths = {}
     for name, key, cw, ch, outlined in (('standard', 'std', 20, 20, False), ('demo', 'sub', 30, 30, True)):
-        size, base = L[key]
-        face = ImageFont.truetype(os.path.join(HERE, 'fonts', L['font'] + '.ttf'), round(size * SCALE), layout_engine=ImageFont.Layout.RAQM)
+        if not marks:
+            size, base = L[key]
+            face = ImageFont.truetype(os.path.join(HERE, 'fonts', L['font'] + '.ttf'), round(size * SCALE), layout_engine=ImageFont.Layout.RAQM)
         want = allu if not two or key == 'std' else sorted(units['sub'])
         body = struct.pack('>4sHHHH', b'SMSL', cw, ch, 2 if outlined else 0, len(want))
         widths[key] = {}
         for u in want:
-            kern, w, I, A = cell_of(lang, u, face, base, cw, ch, outlined)
+            if marks:
+                kern, w = us[key].width(MARKS[key][u][0].encode('cp1252')[0])
+                I, A = mark_cell(key, u, cw, ch, outlined)
+            else:
+                kern, w, I, A = cell_of(lang, u, face, base, cw, ch, outlined)
             i = I.tobytes()
             if outlined:
                 a = A.tobytes()
@@ -156,7 +208,10 @@ def make_letters(lang, units, out):
         with open(os.path.join(out, name + '.letters'), 'wb') as f:
             f.write(body)
     with open(os.path.join(out, 'letters.json'), 'w', encoding='utf-8') as f:
-        json.dump({'two_byte': two, 'codes': codes}, f, ensure_ascii=False, indent=0)
+        d = {'two_byte': two, 'codes': codes}
+        if marks:
+            d['on'] = {n: {u: list(MARKS[k][u][:3]) for u in allu} for n, k in (('standard', 'std'), ('demo', 'sub'))}
+        json.dump(d, f, ensure_ascii=False, indent=0)
         f.write('\n')
     return widths
 
@@ -312,7 +367,7 @@ _shaper = None
 def shape(lang, s):
     """Arabic letters in the forms they join in."""
     global _shaper
-    if lang != 'ar':
+    if lang not in RTL:
         return s
     if _shaper is None:
         import arabic_reshaper
@@ -321,7 +376,10 @@ def shape(lang, s):
                                                   'ARABIC LIGATURE LAM WITH ALEF': True, 'ARABIC LIGATURE LAM WITH ALEF WITH HAMZA ABOVE': True,
                                                   'ARABIC LIGATURE LAM WITH ALEF WITH HAMZA BELOW': True,
                                                   'ARABIC LIGATURE LAM WITH ALEF WITH MADDA ABOVE': True})
-    return _shaper.reshape(s)
+    return _shaper.reshape(s).replace(ZWNJ, '')
+
+
+ZWNJ = '\u200c'                             # Persian: the letters beside it not joined
 
 
 LTR = re.compile(r'[A-Za-z0-9](?:[A-Za-z0-9 .,:\'/&_+!*-]*[A-Za-z0-9])?')
@@ -353,6 +411,7 @@ def visual(line, state):
     items = [it for it, c in zip(items, text) if c != '\x01']
     text = text.replace('\x01', '')
     joined, k, out = shape('ar', text), 0, []
+    items = [it for it in items if it[0] != ZWNJ]
     for c in joined:
         out.append([items[k][0] if c == '\x00' else c, items[k][1]])
         k += 2 if len(unicodedata.decomposition(c).split()) == 3 else 1     # (a lam-alef is two letters)
@@ -448,7 +507,7 @@ def fitted(en, t, refs, fit, problems, i):
         if len(lines) > most or any(fit.width(l, key) > LIMIT[kind] for l in lines):
             problems.append((i, kind, len(lines), most, '⏎'.join(lines)))
     s = '\n'.join(lines)
-    if fit.lang == 'ar':
+    if fit.lang in RTL:
         s = arabic(s, fit, kind in ('scene', 'balloon'))
     return '\n' * lead + s + '\n' * trail
 
@@ -490,12 +549,12 @@ def main():
             for p in TAG.split(t.replace('⏎', '')):
                 if not p.startswith('{'):
                     k = 'sub' if kind_of([tuple(r) for r in e[1]]) == 'subtitle' else 'std'
-                    units[k] |= {u for u in letters_in(lang, shape(lang, p)) if ord(u[0]) > 126 and LANGS[lang]}
+                    units[k] |= {u for u in letters_in(lang, shape(lang, p)) if ord(u[0]) > 126 and LANGS[lang] and u in LANGS[lang].get('marks', [u])}
         problems = []
         for pack, src in ((lang, 'sunshine'), (lang + '-eclipse', 'eclipse')):
             out = os.path.join(ROOT, pack)
             os.makedirs(out, exist_ok=True)
-            widths = make_letters(lang, units, out) if LANGS[lang] else None
+            widths = make_letters(lang, units, out, us) if LANGS[lang] else None
             fit = Fit(lang, us, widths)
             n = 0
             with open(os.path.join(out, 'text.po'), 'w', encoding='utf-8') as f:

@@ -5,8 +5,11 @@ subtitles' 30 by 30, 8 bits: alpha and light).
 
 One-byte letters go into the disc's fonts in place of the accented letters the language has no use for. More
 letters than fit there (Korean, Hindi) make the fonts two-byte ones, as the Japanese game's are (Shift-JIS's lead
-bytes): the disc's own plain letters and button pictures, and the translation's letters after them. Nothing here
-needs Pillow."""
+bytes): the disc's own plain letters and button pictures, and the translation's letters after them.
+
+A letter that is one of the disc's with a mark (Turkish: g and a breve) can be made from the disc's own: "on" in
+letters.json, {"standard": {letter: [the disc's letter, the first row of it kept, rows moved down]}, "demo": ...};
+its picture then holds the mark alone. Nothing here needs Pillow."""
 import json
 import os
 import re
@@ -19,6 +22,7 @@ class Letters:
             d = json.load(f)
         self.two_byte = bool(d.get('two_byte'))
         self.codes = d['codes']
+        self.on = d.get('on', {})
         self.folder = folder
         # (the longest first: a Hindi syllable is one letter here)
         self.split = re.compile('|'.join(re.escape(k) for k in sorted(self.codes, key=len, reverse=True)) + r'|.', re.S)
@@ -60,10 +64,23 @@ class Letters:
             raise ValueError('the %s font is not laid out as expected' % which)
         if self.two_byte:
             return two_byte_font(disc_font, cells)
+        for u, (base, first, down) in self.on.get(which, {}).items():      # (all read before any is written)
+            base = base.encode('cp1252')[0]
+            cells[self.codes[u]] = tuple(disc_font.width(base)) + (
+                marked(read_cell(disc_font, base), cells[self.codes[u]][2], cw, ch, fmt, first, down),)
         for code, (kern, width, cell) in cells.items():
             write_cell(disc_font.d, lambda x, y, g=disc_font.index(code): disc_font._px(g, x, y), cell, cw, ch, fmt)
             disc_font.set_width(code, kern, width)
         return bytes(disc_font.d)
+
+
+def marked(cell, mark, cw, ch, fmt, first, down):
+    """The disc's letter from its row `first` on, moved `down` rows, with the mark's picture on it: the lighter of the
+    two, for each of a byte's halves (two dots, or a dot's alpha and light)."""
+    row = cw // 2 if fmt == 0 else cw
+    kept = bytes(first * row) + cell[first * row:]
+    kept = bytes(down * row) + kept[:len(kept) - down * row] if down >= 0 else kept[-down * row:] + bytes(-down * row)
+    return bytes(max(a & 0xF0, b & 0xF0) | max(a & 15, b & 15) for a, b in zip(kept, mark))
 
 
 def write_cell(out, where, cell, cw, ch, fmt):

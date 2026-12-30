@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""HD pictures of the fonts of the languages with letters of their own (uk, ru, ko, hi, ar), for the HD texture packs:
+"""HD pictures of the fonts of the languages with letters of their own (uk, ru, ko, ja, zh, hi, ar, fa, tr), for the HD texture packs:
 <lang>/textures/ and <lang>-eclipse/textures/, each named after the font sheet the build makes (the two games' fonts
 are the same). The plain letters and buttons are the Super Mario Eclipse HiRes Texture Pack's
 (https://github.com/iZePlayzYT/SuperMarioEclipse-TexturePacks), the language's own drawn anew from fonts/.
@@ -60,22 +60,38 @@ def main():
                 assert gcdisc.texture_name(fmt, disc.sw, disc.sh, bytes(disc.d[at:at + disc.sheet_size])) == name
                 big = Image.open(os.path.join(hd, name + '.png')).convert('RGBA')
                 k0, (cw, ch) = big.width // disc.sw, (disc.cw, disc.ch)
-                size, base = V[key]
-                face = ImageFont.truetype(os.path.join(HERE, 'fonts', V['font'] + '.ttf'), round(size * S), layout_engine=ImageFont.Layout.RAQM)
+                if 'marks' not in V:
+                    size, base = V[key]
+                    face = ImageFont.truetype(os.path.join(HERE, 'fonts', V['font'] + '.ttf'), round(size * S), layout_engine=ImageFont.Layout.RAQM)
                 cells = own.pictures(which)[3]
 
                 def plain(code):
                     r, c = divmod(disc.index(code), disc.cols)
                     return big.crop((c * cw * k0, r * ch * k0, (c + 1) * cw * k0, (r + 1) * ch * k0)).resize((cw * K, ch * K), Image.BOX)
 
+                def outlined(i):            # a light picture with the subtitles' outline round it
+                    far_off = distance_transform_edt(np.asarray(i) < 128)
+                    return Image.fromarray(np.maximum(np.clip((2.3 * K - far_off) * 255, 0, 255), np.asarray(i)).astype(np.uint8))
+
+                def marked(code):           # the disc's letter with a mark on it (letters.py's "on")
+                    base, first, down = own.on[which][back[code]]
+                    p = np.asarray(plain(base.encode('cp1252')[0])).astype(np.uint8)
+                    light = p[..., 0].copy()
+                    light[:first * K] = 0
+                    light = np.roll(light, down * K, 0)
+                    mark = np.asarray(make.mark_view(key, back[code], cw, ch, S).resize((cw * K, ch * K), Image.BOX))
+                    i = Image.fromarray(np.maximum(light, mark))
+                    return Image.merge('RGBA', (i, i, i, outlined(i) if which == 'demo' else i))
+
                 def drawn(code):
+                    if 'marks' in V:
+                        return marked(code)
                     if (which, back[code], cells[code][0]) not in made:
                         v = cell_of(lang, back[code], face, base, cw, ch, which == 'demo', S, cells[code][0], True)
                         i = v.resize((cw * K, ch * K), Image.BOX)
                         a = i
                         if which == 'demo':     # its outline, round it
-                            far_off = distance_transform_edt(np.asarray(i) < 128)
-                            a = Image.fromarray(np.maximum(np.clip((2.3 * K - far_off) * 255, 0, 255), np.asarray(i)).astype(np.uint8))
+                            a = outlined(i)
                         made[(which, back[code], cells[code][0])] = Image.merge('RGBA', (i, i, i, a))
                     return made[(which, back[code], cells[code][0])]
 
@@ -105,4 +121,5 @@ def main():
                 print(folder, which, len(ims), 'sheets', total // 1024, 'KB', flush=True)
 
 
-main()
+if __name__ == '__main__':
+    main()

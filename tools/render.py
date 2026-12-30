@@ -17,19 +17,19 @@ KIT = '/tmp/lang/kit/sms-translation-kit/images/'
 LUCKY = '/tmp/fonts/luckiest-guy/files/luckiest-guy-latin-400-normal.woff'
 CHEWY = '/tmp/fonts/chewy/files/chewy-latin-400-normal.woff'
 NUNITO = '/tmp/fonts/nunito/files/nunito-latin-%d-normal.woff'
-# Polish needs the fonts' Latin Extended letters too: latin and latin-ext merged (fontTools) into /tmp/fonts/full
-if __import__('os').environ.get('PACK_LANG') == 'pl':
+# Polish and Turkish need the fonts' Latin Extended letters too: latin and latin-ext merged (fontTools) into /tmp/fonts/full
+if __import__('os').environ.get('PACK_LANG') in ('pl', 'tr'):
     LUCKY = '/tmp/fonts/full/luckiest-guy-latin-400-normal.ttf'
     NUNITO = '/tmp/fonts/full/nunito-latin-%d-normal.ttf'
 # Українська, Русский, 한국어, 日本語, हिन्दी, العربية: other fonts, a capital's height measured by a letter of theirs
 # (world_pictures.py), and letters that join drawn together
 WORLD = None
-if __import__('os').environ.get('PACK_LANG') in ('uk', 'ru', 'ko', 'ja', 'zh', 'hi', 'ar'):
+if __import__('os').environ.get('PACK_LANG') in ('uk', 'ru', 'ko', 'ja', 'zh', 'hi', 'ar', 'fa'):
     import world_pictures as _w
     WORLD = __import__('os').environ['PACK_LANG']
     LUCKY, NUNITO, _P = [_w.path(n) for n in _w.STYLE[WORLD][:3]]
     REF, REF_K = _w.STYLE[WORLD][3:]
-    DIR = 'rtl' if WORLD == 'ar' else 'ltr'
+    DIR = 'rtl' if WORLD in ('ar', 'fa') else 'ltr'
 BOLD = {_w.path('kuaile'): 0.012} if WORLD == 'zh' else {}      # a light font, made heavier
 K = 1  # the picture's scale: 1 the game's size, 4 an HD texture pack's
 S = 4  # drawn 4x (of K), then scaled down
@@ -63,7 +63,7 @@ def grad_img(stops, w, h):
 
 def world_units(text):
     """The pieces drawn (and tilted) by themselves: letters; words where letters join; an Arabic line whole."""
-    if WORLD == 'ar':
+    if WORLD in ('ar', 'fa'):
         return [text]
     if WORLD == 'hi':
         out = []
@@ -96,8 +96,8 @@ def world_glyphs(text, font, cap, rnd, jitter, small_caps):
         bb = F.getbbox(u, anchor='ls', **kw)
         g = Image.new('L', (int(bb[2] - bb[0]) + 8 * S, gh), 0)
         ImageDraw.Draw(g).text((4 * S - bb[0], gh / 2 - mid), u, font=F, fill=255, anchor='ls', stroke_width=round(fs * BOLD.get(font, 0)), **kw)
-        a = rnd.uniform(-5, 5) * jitter * {'uk': 1.0, 'ru': 1.0, 'ko': 0.8, 'ja': 0.8, 'zh': 0.8, 'hi': 0.3, 'ar': 0}[WORLD]
-        out.append((g.rotate(a, resample=Image.BICUBIC), bb, 0 if WORLD == 'ar' else rnd.uniform(-0.8, 0.8) * jitter * S))
+        a = rnd.uniform(-5, 5) * jitter * {'uk': 1.0, 'ru': 1.0, 'ko': 0.8, 'ja': 0.8, 'zh': 0.8, 'hi': 0.3, 'ar': 0, 'fa': 0}[WORLD]
+        out.append((g.rotate(a, resample=Image.BICUBIC), bb, 0 if WORLD in ('ar', 'fa') else rnd.uniform(-0.8, 0.8) * jitter * S))
     return out, fs * 0.26, gh
 
 def word(text, size, cap_top, cap_bot, stops, outline=(0, 0, 0), r=2.0, shadow=(1, 3), fit=False,
@@ -262,7 +262,7 @@ def title_letter(ch, orig_im):
     ImageDraw.Draw(g).text((20 * S - gb[0], 20 * S - gb[1]), ch, font=F, fill=255, **kw)
     g = g.transform(g.size, Image.AFFINE, (1, 0.18, -0.09 * g.height, 0, 1, 0), resample=Image.BICUBIC)
     g = g.crop(g.getbbox())
-    if WORLD == 'ar' and len(ch) > 1:      # the whole word: as wide as the picture
+    if WORLD in ('ar', 'fa') and len(ch) > 1:      # the whole word: as wide as the picture
         bb = (3, bb[1], w - 3, bb[3])
     bw, bh = (bb[2] - bb[0] - 6) * S, (bb[3] - bb[1] - 6) * S
     k = min(bw / g.width, bh / g.height)

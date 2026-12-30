@@ -2,7 +2,8 @@
 
 The translations the SMS Launcher builds from the player's own disc: Super Mario Sunshine in Svenska,
 Dansk and Norsk (bokmål), and Super Mario Eclipse in those and in Français, Deutsch, Español, Italiano,
-Polski and Português (Brasil). Both games also in Suomi, Українська, Русский, 한국어, 日本語, 简体中文, हिन्दी and العربية, with their pictures.
+Polski and Português (Brasil). Both games also in Suomi, Українська, Русский, 한국어, 日本語, 简体中文, हिन्दी, العربية, فارسی, Türkçe,
+Bahasa Indonesia and Íslenska, with their pictures.
 
 Each folder is one pack, named as the game plays it (`<code>` for Sunshine, `<code>-eclipse` for Eclipse):
 `text.po` (the lines, in the game's places), `pictures/` (pictures drawn in the language, with an HD version
@@ -33,9 +34,10 @@ Their `textures/` hold the HD pictures of those letters (`tools/world/hd_letters
 
 The zips are stored, not compressed, with a fixed date, so the same folders make the same zips anywhere.
 
-`uk`, `ru`, `ar`, `ko`, `ja`, `zh` and `hi` have letters the game's fonts lack: `letters.json`, `standard.letters` and
+`uk`, `ru`, `ar`, `fa`, `tr`, `ko`, `ja`, `zh` and `hi` have letters the game's fonts lack: `letters.json`, `standard.letters` and
 `demo.letters` are theirs (builder/translation-kit/letters.py). Korean, Japanese, Chinese and Hindi make the game's fonts two-byte ones, as
-the Japanese game's are. These languages and `fi` are made by `tools/world/make.py` from `tools/world/text/<code>.txt`
+the Japanese game's are. Turkish's six are the disc's own letters with marks put on them while the pack is built ("on" in
+`letters.json`). These languages, `fi`, `is` and `id` are made by `tools/world/make.py` from `tools/world/text/<code>.txt`
 (Japanese lines are broken between phrases by budoux, Chinese ones between words by jieba: `pip install budoux jieba`).
 
 ## Tools
