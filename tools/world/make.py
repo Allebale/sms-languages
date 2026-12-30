@@ -45,6 +45,8 @@ LANGS['vi'] = dict(marks=dict(zip(_theirs, (c for c in range(0x80, 0x100) if c !
 assert len(LANGS['vi']['marks']) == len(_theirs)
 
 RTL = ('ar', 'fa')                          # Arabic letters
+# letters no line of the games has, but the launcher's mods and levels do (Christmas Additions' speech balloons)
+EXTRA = {'th': 'ขิ ว่ำ ตุ๊ ฬิ ลฟ์'}
 SCALE = 6
 NO_SPACES = ('ja', 'zh')                    # written without spaces between words (Thai too, but with them between phrases)
 
@@ -671,6 +673,7 @@ def main():
                 if not p.startswith('{'):
                     k = 'sub' if kind_of([tuple(r) for r in e[1]]) == 'subtitle' else 'std'
                     units[k] |= {u for u in letters_in(lang, shape(lang, p)) if ord(u[0]) > 126 and LANGS[lang] and u in LANGS[lang].get('marks', [u])}
+        units['std'] |= {u for u in letters_in(lang, EXTRA.get(lang, '')) if u != ' '}
         problems = []
         for pack, src in ((lang, 'sunshine'), (lang + '-eclipse', 'eclipse')):
             out = os.path.join(ROOT, pack)
