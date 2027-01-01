@@ -229,7 +229,7 @@
 228|Shadow Mario Comes Aboard
 229|The Red Booty o' the Inn
 230|Lost at sea
-231|Put a Memory Card in Slot A, arrr.
+231|Put a Memory Card in Slot A.
 232|Create game file on Memory Card in Slot A?
 233|The data be corrupt. Delete data?
 234|The data be corrupt. Do ye want to delete this data an' save?

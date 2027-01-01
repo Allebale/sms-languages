@@ -1384,7 +1384,7 @@ msgstr ""
 #: data/common.szs/2d/savemessage.bmg:1
 msgid "md5:fc81fbadbbcbfdf13f544b8bcdae637c"
 msgstr ""
-"Put a Memory Card in Slot A, arrr."
+"Put a Memory Card in Slot A."
 
 #: data/common.szs/2d/savemessage.bmg:10
 msgid "md5:84973fc6df228893b34dcce9c86311f7"

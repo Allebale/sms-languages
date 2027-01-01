@@ -1584,7 +1584,7 @@ msgstr ""
 #: common/savemessage:1
 msgid "md5:fc81fbadbbcbfdf13f544b8bcdae637c"
 msgstr ""
-"Put a Memory Card in Slot A, arrr."
+"Put a Memory Card in Slot A."
 
 #: common/savemessage:2
 msgid "md5:fb3b0f33e6954ad6b5ee4052cf40715b"
