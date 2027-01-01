@@ -104,6 +104,10 @@ def press_letters(word):
         # a letter and the marks on it (vowel signs, nukta, a joined letter after a halant)
         word = re.findall(u'[\u0904-\u0939](?:[\u093a-\u094c\u0900-\u0903]|\u094d[\u0915-\u0939]?)*', word)
         return ([' '] * ((5 - len(word)) // 2) + word + [' '] * 5)[:5]
+    if LANG in ('bn', 'ta'):
+        import re
+        word = re.findall(u'[\u0985-\u0994\u0b85-\u0b94]|[\u0995-\u09b9\u09dc-\u09df\u0b95-\u0bb9][\u09be-\u09cd\u0981\u0bbe-\u0bcd]*', word)
+        return ([' '] * ((5 - len(word)) // 2) + word + [' '] * 5)[:5]
     if LANG == 'th':
         return [' ', ' '] + list(word) + [' '] * (3 - len(word))
     return word.ljust(5)

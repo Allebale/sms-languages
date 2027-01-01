@@ -27,6 +27,8 @@ LANGS = {
     'ja': dict(font='japanese-mplus-rounded-1c', std=(17.5, 16.3), sub=(24.0, 23.4), two_byte=True),
     'zh': dict(font='chinese-noto-sans-sc', std=(16.9, 16.1), sub=(23.4, 23.0), two_byte=True),
     'hi': dict(font='devanagari-baloo2', std=(15.0, 15.2), sub=(21.0, 21.5), two_byte=True),
+    'bn': dict(font='bengali-baloo-da2', std=(15.5, 15.2), sub=(21.5, 21.5), two_byte=True),
+    'ta': dict(font='tamil-baloo-thambi2', std=(12.8, 15.0), sub=(18.5, 21.0), two_byte=True),
     'el': dict(font='greek-mplus-rounded-1c', std=(17.6, 17.6), sub=(23.6, 25.8)),
     'is': None,
     'id': None,
@@ -61,13 +63,30 @@ HINDI = re.compile('(?:[\u0915-\u0939]\u093c?\u094d)*[\u0915-\u0939]\u093c?(?:\u
                    '|[\u0904-\u0914][\u0900-\u0903]*')
 THAI = re.compile('[\u0e01-\u0e2e][\u0e31\u0e34-\u0e3a\u0e47-\u0e4e]*\u0e33?')     # a consonant with what is over and under it
 ZWJ = '\u200d'
+# Bengali and Tamil: the vowel signs beside a letter are letters of their own (so no cell is wider than the game's), the ones
+# before it put there (as drawn()): raw glyphs, not shaped (a sign alone would get a dotted circle)
+BENGALI = re.compile('(?:[\u0995-\u09b9\u09ce\u09dc-\u09df\u09f0\u09f1]\u09bc?\u09cd)*[\u0995-\u09b9\u09ce\u09dc-\u09df\u09f0\u09f1]\u09bc?\u09cd?[\u09c1-\u09c4\u0981]*'
+                     '|[\u0985-\u0994\u09e0](?:\u09cd\u09af)?\u0981?')
+TAMIL = re.compile('\u0b95\u0bcd\u0bb7[\u0bbf-\u0bc2\u0bcd]?|\u0bb8\u0bcd\u0bb0\u0bc0|[\u0b95-\u0bb9][\u0bbf-\u0bc2\u0bcd]?')
+SIGNS = {'bn': '\u09be\u09bf\u09c0\u09c7\u09c8\u09d7\u0982\u0983', 'ta': '\u0bbe\u0bc6\u0bc7\u0bc8\u0bd7'}
+_BN = re.compile('(' + BENGALI.pattern.split('|[')[0].rsplit('[\u09c1', 1)[0] + ')([\u09be-\u09cc])(\u0981?)')
+_TA = re.compile('(\u0b95\u0bcd\u0bb7|[\u0b95-\u0bb9])([\u0bc6-\u0bc8\u0bca-\u0bcc])')
+
+
+def signs_put(lang, s):
+    """The signs before and after a letter split from it, each where it is drawn."""
+    if lang == 'bn':
+        before, after = {0x9bf: '\u09bf', 0x9c7: '\u09c7', 0x9c8: '\u09c8', 0x9cb: '\u09c7', 0x9cc: '\u09c7'}, {0x9be: '\u09be', 0x9c0: '\u09c0', 0x9cb: '\u09be', 0x9cc: '\u09d7'}
+        return _BN.sub(lambda m: before.get(ord(m[2]), '') + m[1] + (m[2] if 0x9c1 <= ord(m[2]) <= 0x9c4 else '') + m[3] + after.get(ord(m[2]), ''), s)
+    before, after = {0xbca: '\u0bc6', 0xbcb: '\u0bc7', 0xbcc: '\u0bc6'}, {0xbca: '\u0bbe', 0xbcb: '\u0bbe', 0xbcc: '\u0bd7'}
+    return _TA.sub(lambda m: before.get(ord(m[2]), m[2]) + m[1] + after.get(ord(m[2]), ''), s)
 
 
 def letters_in(lang, text):
     """The text cut into the pieces a letter picture is made of."""
-    if lang in ('hi', 'th'):
+    if lang in ('hi', 'th', 'bn', 'ta'):
         out, pos = [], 0
-        for m in (HINDI if lang == 'hi' else THAI).finditer(text):
+        for m in {'hi': HINDI, 'th': THAI, 'bn': BENGALI, 'ta': TAMIL}[lang].finditer(text):
             out += list(text[pos:m.start()]) + [m.group(0)]
             pos = m.end()
         return out + list(text[pos:])
@@ -93,6 +112,8 @@ def cell_of(lang, unit, face, base, cw, ch, outlined, S=SCALE, kern=None, big_vi
     """(kerning, width, I, A) of a piece's picture; big_view: its light alone, S times as big (hd_letters.py), at the
     kerning the game's own has."""
     text, direction = drawn(lang, unit)
+    if unit in SIGNS.get(lang, ''):
+        face, direction = ImageFont.truetype(face.path, face.size, layout_engine=ImageFont.Layout.BASIC), None
     adv = face.getlength(text, direction=direction) / S
     given, moved = kern, 0
     if lang in NO_SPACES and unit in TRIMMED:
@@ -495,6 +516,8 @@ _shaper = None
 def shape(lang, s):
     """Arabic letters in the forms they join in."""
     global _shaper
+    if lang in SIGNS:
+        return signs_put(lang, s)
     if lang not in RTL:
         return s
     if _shaper is None:
@@ -635,6 +658,8 @@ def fitted(en, t, refs, fit, problems, i):
         if len(lines) > most or any(fit.width(l, key) > LIMIT[kind] for l in lines):
             problems.append((i, kind, len(lines), most, '⏎'.join(lines)))
     s = '\n'.join(lines)
+    if fit.lang in SIGNS:
+        s = ''.join(p if p.startswith('{') and not p.startswith('{choice') else p[:9] + signs_put(fit.lang, p[9:]) if p.startswith('{choice') else signs_put(fit.lang, p) for p in TAG.split(s))
     if fit.lang in RTL:
         s = arabic(s, fit, kind in ('scene', 'balloon'))
     return '\n' * lead + s + '\n' * trail

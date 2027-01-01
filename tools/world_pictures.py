@@ -9,7 +9,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 FONTS = os.environ.get('WORLD_FONTS', '/tmp/fk')       # the families' parts: ttf/<family>/*.ttf; merged: full/
 CODES = ('fi', 'uk', 'ru', 'ko', 'ja', 'zh', 'hi', 'ar', 'is', 'id', 'tr', 'fa', 'el', 'vi', 'th', 'cs',
          'en-rot', 'en-arr', 'sw', 'nl', 'bn', 'ta', 'hu', 'ro', 'sk', 'hr', 'bg', 'et', 'sl')
-SHAPED = ('hi', 'ar', 'fa')                                 # their letters join: drawn a word (hi), a line (ar) at once
+SHAPED = ('hi', 'bn', 'ta', 'ar', 'fa')                                 # their letters join: drawn a word (hi), a line (ar) at once
 
 # (display, plain, place names) and the letter whose height is a capital's, and how big it is beside one
 STYLE = {
@@ -21,6 +21,8 @@ STYLE = {
     'ja': ('mochiy', 'mplus-800', 'mochiy', '日', 1.06),
     'zh': ('kuaile', 'noto-sc-700', 'kuaile', '日', 1.12),
     'hi': ('baloo2-800', 'noto-700', 'baloo2-700', 'क', 0.86),
+    'bn': ('baloo-da-800', 'noto-bn-700', 'baloo-da-700', 'ক', 0.86),
+    'ta': ('baloo-thambi-800', 'noto-ta-700', 'baloo-thambi-700', 'க', 0.86),
     'ar': ('lalezar', 'cairo-700', 'lalezar', 'ا', 0.98),
     'fa': ('lalezar', 'cairo-700', 'lalezar', 'ا', 0.98),
     'vi': ('grandstander-900', 'nunito-vi-800', 'grandstander-900', 'H', 1.0),
@@ -94,6 +96,24 @@ OWN = {
         guide2=['सुंदर खाड़ियाँ, हरी पहाड़ियाँ, प्यारे गाँव', 'और बहुत कुछ आपका इंतज़ार कर रहा है...', 'डेल्फ़िनो टूर्स के साथ छुट्टी की योजना बनाएँ!'],
         click='क्लिक!', total='कुल', score='स्कोर', episode='एपिसोड', restart='फिर से शुरू', players='खिलाड़ी चुनें',
         press_start='START दबाएँ', starglow='सितारों की राह', waterpark='वॉटर पार्क'),
+    'bn': dict(
+        menu=dict(start='শুরু', copy='কপি', erase='মুছুন', score='স্কোর', new='নতুন', options='বিকল্প', yes='হ্যাঁ', no='না',
+                  quit='বেরোন', rumble='কম্পন', sound='শব্দ', subtitles='সাবটাইটেল', on='চালু', off='বন্ধ', total='মোট'),
+        press='চাপুন', water='জল', juice='রস', life='প্রাণ', time='সময়', resume='চালিয়ে যান', save='সেভ করুন',
+        exit='পর্ব থেকে বেরোন', yes='হ্যাঁ', no='না', end='সমাপ্ত', holiday='আরামে ছুটি কাটান!',
+        guide1=['দক্ষিণ সাগরের ঝলমলে রত্ন', 'ডেলফিনো দ্বীপে স্বাগতম! এখানে', 'সবসময় রোদ, ঘুরে যান একবার!'],
+        guide2=['সুন্দর উপসাগর, সবুজ পাহাড়, মনোরম গ্রাম', 'আর আরও অনেক কিছু আপনার অপেক্ষায়...', 'ডেলফিনো ট্যুরসের সঙ্গে ছুটির পরিকল্পনা করুন!'],
+        click='ক্লিক!', total='মোট', score='স্কোর', episode='পর্ব', restart='আবার শুরু', players='খেলোয়াড় বাছুন',
+        press_start='START চাপুন', starglow='তারার পথ', waterpark='জলপার্ক'),
+    'ta': dict(
+        menu=dict(start='தொடங்கு', copy='நகல்', erase='அழி', score='மதிப்பெண்', new='புதிது', options='விருப்பங்கள்', yes='ஆம்', no='இல்லை',
+                  quit='வெளியேறு', rumble='அதிர்வு', sound='ஒலி', subtitles='வசனங்கள்', on='இயக்கு', off='அணை', total='மொத்தம்'),
+        press='அழுத்து', water='நீர்', juice='சாறு', life='உயிர்', time='நேரம்', resume='தொடரவும்', save='சேமி',
+        exit='நிலையை விட்டு வெளியேறு', yes='ஆம்', no='இல்லை', end='முற்றும்', holiday='இனிய விடுமுறை அமையட்டும்!',
+        guide1=['தென் கடலின் ஒளிரும் ரத்தினமான', 'டெல்ஃபினோ தீவுக்கு வருக! இங்கே', 'எப்போதும் வெயில், வந்து பாருங்கள்!'],
+        guide2=['அழகிய விரிகுடாக்கள், பச்சை மலைகள்,', 'இனிய கிராமங்கள் உங்களுக்காக...', 'டெல்ஃபினோ டூர்ஸுடன் திட்டமிடுங்கள்!'],
+        click='கிளிக்!', total='மொத்தம்', score='மதிப்பெண்', episode='அத்தியாயம்', restart='மீண்டும் தொடங்கு', players='வீரரைத் தேர்வுசெய்',
+        press_start='START அழுத்து', starglow='நட்சத்திரப் பாதை', waterpark='நீர்ப்பூங்கா'),
     'ar': dict(
         menu=dict(start='ابدأ', copy='نسخ', erase='محو', score='النقاط', new='جديد', options='الإعدادات', yes='نعم', no='لا',
                   quit='خروج', rumble='الاهتزاز', sound='الصوت', subtitles='الترجمة', on='تشغيل', off='إيقاف', total='المجموع'),
@@ -321,8 +341,8 @@ def words(code):
     return w
 
 
-def fonts():
-    """Each family's parts merged into one font: full/<name>.ttf."""
+def fonts(only=None):
+    """Each family's parts merged into one font: full/<name>.ttf (only: these names)."""
     from fontTools.merge import Merger
     from fontTools.ttLib import TTFont
     from fontTools import subset
@@ -351,6 +371,12 @@ def fonts():
         'baloo2-800': part('baloo-2/baloo-2-devanagari-800-normal.ttf', 'baloo-2/baloo-2-latin-800-normal.ttf'),
         'baloo2-700': part('baloo-2/baloo-2-devanagari-700-normal.ttf', 'baloo-2/baloo-2-latin-700-normal.ttf'),
         'noto-700': part('noto-sans-devanagari/noto-sans-devanagari-devanagari-700-normal.ttf', 'noto-sans-devanagari/noto-sans-devanagari-latin-700-normal.ttf'),
+        'baloo-da-800': part('baloo-da-2/baloo-da-2-bengali-800-normal.ttf', 'baloo-da-2/baloo-da-2-latin-800-normal.ttf'),
+        'baloo-da-700': part('baloo-da-2/baloo-da-2-bengali-700-normal.ttf', 'baloo-da-2/baloo-da-2-latin-700-normal.ttf'),
+        'noto-bn-700': part('noto-sans-bengali/noto-sans-bengali-bengali-700-normal.ttf', 'noto-sans-bengali/noto-sans-bengali-latin-700-normal.ttf'),
+        'baloo-thambi-800': part('baloo-thambi-2/baloo-thambi-2-tamil-800-normal.ttf', 'baloo-thambi-2/baloo-thambi-2-latin-800-normal.ttf'),
+        'baloo-thambi-700': part('baloo-thambi-2/baloo-thambi-2-tamil-700-normal.ttf', 'baloo-thambi-2/baloo-thambi-2-latin-700-normal.ttf'),
+        'noto-ta-700': part('noto-sans-tamil/noto-sans-tamil-tamil-700-normal.ttf', 'noto-sans-tamil/noto-sans-tamil-latin-700-normal.ttf'),
         'lalezar': part('lalezar/lalezar-arabic-400-normal.ttf', 'lalezar/lalezar-latin-400-normal.ttf'),
         'grandstander-900': part(*('grandstander/grandstander-%s-900-normal.ttf' % x for x in ('latin', 'latin-ext', 'vietnamese'))),
         'nunito-vi-800': part(*('nunito/nunito-%s-800-normal.ttf' % x for x in ('latin', 'latin-ext', 'vietnamese'))),
@@ -358,6 +384,8 @@ def fonts():
         'mitr-500': part('mitr/mitr-thai-500-normal.ttf', 'mitr/mitr-latin-500-normal.ttf'),
         'cairo-700': part('cairo/cairo-arabic-700-normal.ttf', 'cairo/cairo-latin-700-normal.ttf'),
     }.items():
+        if only and name not in only:
+            continue
         m = Merger().merge(files) if len(files) > 1 else TTFont(files[0])
         m.save(os.path.join(FONTS, 'full', name + '.ttf'))
         print(name, len(files), 'parts,', len(m.getBestCmap()), 'letters')

@@ -24,7 +24,7 @@ if __import__('os').environ.get('PACK_LANG') in ('pl', 'tr', 'cs', 'hu', 'ro', '
 # Українська, Русский, 한국어, 日本語, हिन्दी, العربية: other fonts, a capital's height measured by a letter of theirs
 # (world_pictures.py), and letters that join drawn together
 WORLD = None
-if __import__('os').environ.get('PACK_LANG') in ('uk', 'ru', 'bg', 'el', 'ko', 'ja', 'zh', 'hi', 'ar', 'fa', 'vi', 'th'):
+if __import__('os').environ.get('PACK_LANG') in ('uk', 'ru', 'bg', 'el', 'ko', 'ja', 'zh', 'hi', 'bn', 'ta', 'ar', 'fa', 'vi', 'th'):
     import world_pictures as _w
     WORLD = __import__('os').environ['PACK_LANG']
     LUCKY, NUNITO, _P = [_w.path(n) for n in _w.STYLE[WORLD][:3]]
@@ -65,7 +65,7 @@ def world_units(text):
     """The pieces drawn (and tilted) by themselves: letters; words where letters join; an Arabic line whole."""
     if WORLD in ('ar', 'fa'):
         return [text]
-    if WORLD == 'hi':
+    if WORLD in ('hi', 'bn', 'ta'):
         out = []
         for i, w in enumerate(text.split(' ')):
             out += ([' '] if i else []) + [w]
@@ -99,7 +99,7 @@ def world_glyphs(text, font, cap, rnd, jitter, small_caps):
         bb = F.getbbox(u, anchor='ls', **kw)
         g = Image.new('L', (int(bb[2] - bb[0]) + 8 * S, gh), 0)
         ImageDraw.Draw(g).text((4 * S - bb[0], gh / 2 - mid), u, font=F, fill=255, anchor='ls', stroke_width=round(fs * BOLD.get(font, 0)), **kw)
-        a = rnd.uniform(-5, 5) * jitter * {'uk': 1.0, 'el': 1.0, 'ru': 1.0, 'ko': 0.8, 'ja': 0.8, 'zh': 0.8, 'hi': 0.3, 'ar': 0, 'fa': 0, 'vi': 1.0, 'th': 0.5}[WORLD]
+        a = rnd.uniform(-5, 5) * jitter * {'uk': 1.0, 'el': 1.0, 'ru': 1.0, 'ko': 0.8, 'ja': 0.8, 'zh': 0.8, 'hi': 0.3, 'bn': 0.3, 'ta': 0.5, 'bg': 1.0, 'ar': 0, 'fa': 0, 'vi': 1.0, 'th': 0.5}[WORLD]
         g = g.rotate(a, resample=Image.BICUBIC)
         if WORLD == 'vi' or WORLD == 'th' and '\u0e33' not in u:       # its place in the word: the letter's, not that of the marks beside it
             import unicodedata
