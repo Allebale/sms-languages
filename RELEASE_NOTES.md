@@ -1,3 +1,6 @@
+## 1.8.0
+- বাংলা (Bengali) and தமிழ் (Tamil): new translations of Super Mario Sunshine and Super Mario Eclipse, all the text, with their own menu pictures, HD pictures and HD letters.
+
 ## 1.7.1
 - Kiswahili and Nederlands: new translations of Super Mario Sunshine and Super Mario Eclipse, all the text, with their own menu pictures and HD pictures.
 
