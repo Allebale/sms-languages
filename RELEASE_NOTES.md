@@ -1,3 +1,6 @@
+## 1.7.0
+- Brainrot and Pirate English: Super Mario Sunshine and Super Mario Eclipse, all the text, with their own menu pictures and HD pictures.
+
 ## 1.6.0
 - Bahasa Indonesia, Türkçe, فارسی, Íslenska, Ελληνικά, Tiếng Việt, ไทย and Čeština: new translations of Super Mario Sunshine and Super Mario Eclipse, all the text, with their own menu pictures, HD pictures and HD letters.
 
