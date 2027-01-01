@@ -1,3 +1,6 @@
+## 1.7.1
+- Kiswahili and Nederlands: new translations of Super Mario Sunshine and Super Mario Eclipse, all the text, with their own menu pictures and HD pictures.
+
 ## 1.7.0
 - Brainrot and Pirate English: Super Mario Sunshine and Super Mario Eclipse, all the text, with their own menu pictures and HD pictures.
 
