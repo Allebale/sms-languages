@@ -30,6 +30,11 @@ LANGS = {
     'el': dict(font='greek-mplus-rounded-1c', std=(17.6, 17.6), sub=(23.6, 25.8)),
     'is': None,
     'id': None,
+    'en-rot': None,
+    'en-arr': None,
+    'sw': None,
+    'nl': None,
+    'et': None,
     'fa': dict(font='arabic-baloo-bhaijaan2', std=(17.0, 14.5), sub=(23.0, 20.5)),
     'th': dict(font='thai-mali', std=(16.6, 15.6), sub=(23.0, 22.5), two_byte=True),
     # the disc's own letters with marks on them (letters.py's "on"), in the places Windows-1254 has them

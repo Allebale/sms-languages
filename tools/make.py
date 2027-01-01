@@ -155,7 +155,7 @@ BANNERS = [(n, ST[n]) for n in ('bianco', 'corona', 'mamma', 'mare', 'monte', 'p
 JOBS += [('select/sc_map_%s' % n, '/data/select.szs', '/timg/sc_map_%s.bti' % n, 5, sv, 'banner', True) for n, sv in BANNERS]
 
 FREDOKA = '/tmp/fonts/fredoka/files/fredoka-latin-%d-normal.woff'
-if LANG in ('pl', 'tr', 'cs'):  # Fredoka has no ą ę ś ż, ğ ş, č ř...: Nunito, with the Latin Extended letters (render.py)
+if LANG in ('pl', 'tr', 'cs', 'hu', 'ro', 'sk', 'hr', 'et', 'sl'):  # Fredoka has no ą ę ś ż, ğ ş, č ř...: Nunito, with the Latin Extended letters (render.py)
     FREDOKA = '/tmp/fonts/full/nunito-latin-%d-normal.ttf' if LANG == 'pl' else '/tmp/fonts/full/nunito-latin-800-normal.ttf'
 
 

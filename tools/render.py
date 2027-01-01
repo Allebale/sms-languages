@@ -18,13 +18,13 @@ LUCKY = '/tmp/fonts/luckiest-guy/files/luckiest-guy-latin-400-normal.woff'
 CHEWY = '/tmp/fonts/chewy/files/chewy-latin-400-normal.woff'
 NUNITO = '/tmp/fonts/nunito/files/nunito-latin-%d-normal.woff'
 # Polish, Turkish and Czech need the fonts' Latin Extended letters too: latin and latin-ext merged (fontTools) into /tmp/fonts/full
-if __import__('os').environ.get('PACK_LANG') in ('pl', 'tr', 'cs'):
+if __import__('os').environ.get('PACK_LANG') in ('pl', 'tr', 'cs', 'hu', 'ro', 'sk', 'hr', 'et', 'sl'):
     LUCKY = '/tmp/fonts/full/luckiest-guy-latin-400-normal.ttf'
     NUNITO = '/tmp/fonts/full/nunito-latin-%d-normal.ttf'
 # Українська, Русский, 한국어, 日本語, हिन्दी, العربية: other fonts, a capital's height measured by a letter of theirs
 # (world_pictures.py), and letters that join drawn together
 WORLD = None
-if __import__('os').environ.get('PACK_LANG') in ('uk', 'ru', 'el', 'ko', 'ja', 'zh', 'hi', 'ar', 'fa', 'vi', 'th'):
+if __import__('os').environ.get('PACK_LANG') in ('uk', 'ru', 'bg', 'el', 'ko', 'ja', 'zh', 'hi', 'ar', 'fa', 'vi', 'th'):
     import world_pictures as _w
     WORLD = __import__('os').environ['PACK_LANG']
     LUCKY, NUNITO, _P = [_w.path(n) for n in _w.STYLE[WORLD][:3]]
@@ -87,7 +87,7 @@ def world_glyphs(text, font, cap, rnd, jitter, small_caps):
     """word()'s glyph pictures (each cap * 4 high, REF's middle at its middle) and the space's width."""
     fs, mid = world_size(font, cap)
     big, out = ImageFont.truetype(font, fs), []
-    small = ImageFont.truetype(font, int(fs * small_caps)) if small_caps != 1.0 and WORLD in ('uk', 'ru', 'el', 'vi') else big
+    small = ImageFont.truetype(font, int(fs * small_caps)) if small_caps != 1.0 and WORLD in ('uk', 'ru', 'bg', 'el', 'vi') else big
     gh = int(cap * 4)
     prev = ' '
     for u in world_units(text):
@@ -137,7 +137,7 @@ def word(text, size, cap_top, cap_bot, stops, outline=(0, 0, 0), r=2.0, shadow=(
         g = g.rotate(a, resample=Image.BICUBIC, center=(g.width / 2, fs // 2 + hb[3] / 2))
         glyphs.append((g, bb, rnd.uniform(-0.8, 0.8) * jitter * S))
     track = -0.3 * S; space = wspace if WORLD else fs * 0.28
-    if WORLD in ('uk', 'ru', 'el', 'ko', 'ja', 'zh', 'vi', 'th'):
+    if WORLD in ('uk', 'ru', 'bg', 'el', 'ko', 'ja', 'zh', 'vi', 'th'):
         track = 0.4 * S
     # lay out on a wide canvas, base line at y0
     over = lambda im: getattr(im, 'over', (0, 0))
