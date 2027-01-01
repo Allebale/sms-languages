@@ -44,6 +44,13 @@ LANGS = {
     # (Czech: in places of letters it has no use for)
     'cs': dict(marks={'č': 0xE8, 'Č': 0xC8, 'ď': 0xEF, 'Ď': 0xCF, 'ě': 0xEC, 'Ě': 0xCC, 'ň': 0xF2, 'Ň': 0xD2, 'ř': 0xF8, 'Ř': 0xD8,
                       'ť': 0xFB, 'Ť': 0xDB, 'ů': 0xF9, 'Ů': 0xD9}),
+    'hu': dict(marks={'ő': 0xF5, 'Ő': 0xD5, 'ű': 0xFB, 'Ű': 0xDB}),
+    'ro': dict(marks={'ă': 0xE3, 'Ă': 0xC3, 'ș': 0xBA, 'Ș': 0xAA, 'ț': 0xFE, 'Ț': 0xDE}),
+    'sk': dict(marks={'č': 0xE8, 'Č': 0xC8, 'ď': 0xEF, 'Ď': 0xCF, 'ň': 0xF2, 'Ň': 0xD2, 'ť': 0xFB, 'Ť': 0xDB, 'ľ': 0xBE, 'Ľ': 0xBC,
+                      'ĺ': 0xE5, 'Ĺ': 0xC5, 'ŕ': 0xE0, 'Ŕ': 0xC0}),
+    'hr': dict(marks={'č': 0xE8, 'Č': 0xC8, 'ć': 0xE6, 'Ć': 0xC6, 'đ': 0xF0, 'Đ': 0xD0}),
+    'sl': dict(marks={'č': 0xE8, 'Č': 0xC8}),
+    'bg': dict(font='cyrillic-balsamiq', std=(18.5, 18.0), sub=(24.5, 26.4)),
 }
 # Vietnamese: in the places its own letters that the disc has (àáâã...) leave; the seven capitals that hardly occur have none
 VIETNAMESE = 'ăắằẳẵặấầẩẫậảạđẻẽẹếềểễệỉĩịỏọốồổỗộơớờởỡợủũụưứừửữựỳỷỹỵ'
@@ -283,9 +290,30 @@ def _vietnamese_marks(key):
     return out
 
 
+def _more_marks(key):
+    """Hungarian's double acutes, Romanian's commas under s and t, Slovak's l and r, Croatian's c."""
+    P, M, out = PLACE[key], dict(MIDDLE[key], **({'l': 6.6, 'L': 5.6, 't': 7.4, 's': 8.0, 'S': 8.6} if key == 'std' else
+                                                 {'l': 12.2, 'L': 11.0, 't': 12.6, 's': 13.4, 'S': 14.2})), {}
+    z, thick, std = P['size'], P['thick'], key == 'std'
+    for u in 'őűŐŰ':
+        b = unicodedata.normalize('NFD', u)[0]
+        y = P['high'] if b.isupper() else P['low']
+        out[u] = (b, 0, 0, [l for dx in (-1.6, 1.7) for l in [(thick * 0.92, [(M[b] + dx * z - 0.7 * z, y + 1.0 * z), (M[b] + dx * z + 0.8 * z, y - 0.8 * z)])]])
+    for u in 'ćĆŕŔĺĹ':
+        b = unicodedata.normalize('NFD', u)[0]
+        out[u] = (b, 0, 0, _mark('acute', M[b], (P['high'] - (0.5 if b == 'l' else 0)) if b.isupper() or b == 'l' else P['low'], z, thick))
+    for u, b in (('ș', 's'), ('Ș', 'S'), ('ț', 't'), ('Ț', 'T')):
+        x, y = M[b], 18.2 if std else 25.6
+        out[u] = (b, 0, -2 if std else -3, [(thick, [(x + 0.3 * z, y - 0.3 * z), (x + 0.2 * z, y + 0.2 * z), (x - 0.6 * z, y + 1.0 * z)])])
+    for u, b, x, y in (('ľ', 'l', 9.6, 5.0), ('Ľ', 'L', 11.0, 5.0)) if std else (('ľ', 'l', 16.6, 8.8), ('Ľ', 'L', 18.0, 8.8)):
+        out[u] = (b, 0, 0, [(thick, [(x, y), (x - 0.1 * z, y + 0.8 * z), (x - 0.8 * z, y + 2.2 * z)])])
+    return out
+
+
 for _key in MARKS:
     MARKS[_key].update(_vietnamese_marks(_key))
     MARKS[_key].update(_czech_marks(_key))
+    MARKS[_key].update(_more_marks(_key))
 
 
 def mark_view(key, unit, cw, ch, S=SCALE):
